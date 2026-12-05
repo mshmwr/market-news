@@ -1,27 +1,603 @@
 [
   {
+    "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "description": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+    "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796505516
+  },
+  {
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796504562
+  },
+  {
+    "title": "Man United fans block team bus, delaying Coventry match",
+    "description": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796503922
+  },
+  {
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796503573
+  },
+  {
+    "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+    "description": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796502880
+  },
+  {
+    "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+    "description": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796502862
+  },
+  {
+    "title": "Hezbollah supporters block roads in protest over disarmament",
+    "description": "Hezbollah supporters block roads in protest over disarmament",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796502674
+  },
+  {
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796502655
+  },
+  {
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796501796
+  },
+  {
+    "title": "Is Iran’s influence weakening in Iraq?",
+    "description": "Drive for state control of oil and arms rises tension with Tehran.",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796501201
+  },
+  {
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "description": "“I’ve read that this strategy is not always as successful as it sounds.”",
+    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796500800
+  },
+  {
+    "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+    "description": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796500603
+  },
+  {
+    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "description": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+    "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796500430
+  },
+  {
+    "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+    "description": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796499777
+  },
+  {
+    "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+    "description": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796499640
+  },
+  {
+    "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+    "description": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration &#039;unwarranted and misplaced&#039;.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796499328
+  },
+  {
+    "title": "Doha Forum 2026: Can global trust be rebuilt?",
+    "description": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796499250
+  },
+  {
+    "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+    "description": "Hasan’s execution was the US military’s first by firing squad since 1945.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796498693
+  },
+  {
+    "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+    "description": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796498259
+  },
+  {
+    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+    "description": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+    "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796498189
+  },
+  {
+    "title": "Massive fire engulfs two warehouses in St Louis",
+    "description": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis&#039;s Near North Riverfront neighbourhood.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796497572
+  },
+  {
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796497455
+  },
+  {
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "description": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+    "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796497200
+  },
+  {
+    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796496901
+  },
+  {
+    "title": "台積電美國新廠動工 川普喊投資加碼到4,000億美元",
+    "description": "台積電亞利桑那州廠於美國時間4日（台灣時間5日凌晨）舉行動工典禮，董事長魏哲家致詞時指出，台積電鳳凰城廠已創下美國單一投資最大外商紀錄，累計投資金額上看2,650億美元；出席動工典禮的美國總統川普則在現場順勢將投資金額加碼喊價到3,650億美元，甚至說不如湊整數到4,000億美元。",
+    "link": "https://money.udn.com/money/story/5612/9922573",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796495906
+  },
+  {
+    "title": "美收緊管制 預估對鴻海、廣達影響不大",
+    "description": "市場傳出美國對中國大陸出口管制擴大，輝達（NVIDIA）AI供應鏈現階段出貨全面踩煞車？對此，供應鏈廠商表示，此為針對有疑慮客戶停止出貨，並進行檢視，其它沒問題的客戶正常出貨，並未造成影響。",
+    "link": "https://money.udn.com/money/story/5612/9922650",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796495481
+  },
+  {
+    "title": "台積在美茁壯 五大挑戰",
+    "description": "台積電美國亞利桑那州第五期擴廠工程動土，在美國總統川普親自見證下，台積電董事長魏哲家正逐步兌現對白宮的投資承諾，更首度明確揭露美國先進製程布局將由初始的4奈米，逐步延伸至1.4奈米（A14）世代，顯示台積電在美國的戰略布局，已由單純的先進製程產能移轉，提升至建構完整的先進半導體製造生態系。",
+    "link": "https://money.udn.com/money/story/5612/9922549",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796495023
+  },
+  {
+    "title": "紐時：美企未擺脫對台依賴",
+    "description": "紐約時報4日報導，台積電在亞利桑那州設廠，仍未顯著降低美企對台積電台灣廠的依賴。台積電亞利桑那廠目前最先進製程為4奈米。國際商業策略公司（IBS）執行長瓊斯估計，亞利桑那廠4奈米製程每月處理3萬片晶片，技術落後最先進製程約兩個世代。",
+    "link": "https://money.udn.com/money/story/5612/9922550",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796494971
+  },
+  {
+    "title": "科技 CEO 三天王向台積要產能 凸顯 AI 訂單需求強勁",
+    "description": "台積電4日舉行新廠動土典禮，超微執行長蘇姿丰、博通執行長陳福陽、高通執行長艾蒙等客戶上台致詞，直接開口向台積電董事長魏哲家「要產能」，顯示台積電先進製程、先進封裝產能相當搶手，AI帶來的訂單供不應求。",
+    "link": "https://money.udn.com/money/story/5612/9922558",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796494411
+  },
+  {
+    "title": "庫克：蘋果是台積新廠最大客戶",
+    "description": "台積電亞利桑那州Fab21於美國時間4日舉行P5新廠動土典禮，蘋果執行董事長庫克表示，蘋果是這座廠區第一個、也是目前最大客戶，預計今年將替蘋果生產超過1億顆先進晶片，持續供應全球市場。",
+    "link": "https://money.udn.com/money/story/5612/9922559",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796493995
+  },
+  {
+    "title": "川普出席台積新廠動土 把金鏟子帶走了",
+    "description": "美國總統川普4日前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮，與台積電董事長暨總裁魏哲家等人一同在指定位置挖土三下，代表正式動工。川普對現場的金色大鏟子愛不釋手，他離場時還把鏟子帶走。",
+    "link": "https://money.udn.com/money/story/5612/9922571",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796493946
+  },
+  {
+    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+    "description": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796493660
+  },
+  {
+    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "description": "“She had unmonitored access to their entire estate but denied taking anything.”",
+    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796493600
+  },
+  {
+    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "description": "",
+    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "source": "CoinDesk",
+    "category": "加密貨幣",
+    "published_ts": 1796493360
+  },
+  {
+    "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+    "description": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+    "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796492878
+  },
+  {
+    "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+    "description": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796490937
+  },
+  {
+    "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+    "description": "Economic hardship and stalled democratic reforms weigh on voters.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796490292
+  },
+  {
+    "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+    "description": "The incident marks the first reported threat against the country&#039;s opposition since Machado&#039;s return in October.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796490039
+  },
+  {
+    "title": "Trump renames California forest after film star John Wayne",
+    "description": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796489978
+  },
+  {
+    "title": "台積電董座魏哲家：沒有多餘晶圓了 幽默點名 ASML 、應材等給足設備",
+    "description": "面對AMD、博通、高通等客戶齊聲「要產能」，台積電董事長魏哲家4日直接點出，缺產能關鍵在於晶圓設備供給不足，同時點名艾司摩爾（ASML）、應用材料及科林研發等供應商，希望能提供足夠設備，讓台積電盡快供給更多產能給客戶。",
+    "link": "https://money.udn.com/money/story/5612/9922560",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796489918
+  },
+  {
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796489913
+  },
+  {
+    "title": "鳳凰城市長出席台積新廠動土 承諾給足資源全力支持",
+    "description": "台積電舉行亞利桑那州Fab21 P5新廠動土典禮，讓台積電成為全美最大投資的單一外商，鳳凰城市長Kate Gallego到場祝賀並向台積電表達感謝之意，同時承諾會給足資源全力支持，包含現已動工的新高速公路。",
+    "link": "https://money.udn.com/money/story/5612/9922567",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796489712
+  },
+  {
+    "title": "獲頒香港科大榮譽博士 張忠謀給年輕世代建議",
+    "description": "台積電創辦人張忠謀昨（5）日表示，「人生中發生的許多事情，其實都是運氣」。然而當運氣敲門時，一個人又該如何抓住機會？他說，有紀律的終身學習、獨立思考，以及最重要的誠信，是他給年輕世代的三個建議。",
+    "link": "https://money.udn.com/money/story/5612/9922570",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796489643
+  },
+  {
+    "title": "輝達查台廠牽動近兆元營收 將檢視受管制產品出貨是否符合美國法規",
+    "description": "輝達（NVIDIA）因內控重大缺失延後申報季報，並重查部分在台灣的受管制產品出貨是否符合美國法規，預估台廠約303億美元營收（約新台幣9,696億元）受影響。",
+    "link": "https://money.udn.com/money/story/5612/9922634",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796489544
+  },
+  {
+    "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+    "description": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796489471
+  },
+  {
+    "title": "台灣企業第一家！鴻海前11月營收站上10兆 本季有望寫季增、年增佳績",
+    "description": "鴻海昨（5）日公布11月營收1.26兆元，月減3.4%，年增49.33%，同期新高，今年前11月營收為10.23兆元，年增41.44%，同期新高，更是台灣企業史上首次年營收達到10兆元以上的公司。",
+    "link": "https://money.udn.com/money/story/5612/9922637",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796489192
+  },
+  {
+    "title": "大立光上月業績月減14% 預估12月出貨動能較11月下滑",
+    "description": "大立光昨（5）日公布11月合併營收49.78億元，月減14.83%，年減6.11%；大立光表示，已步入淡季，預估12月出貨動能較11月下滑。",
+    "link": "https://money.udn.com/money/story/5612/9922646",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1796489056
+  },
+  {
+    "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+    "description": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796488531
+  },
+  {
+    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "description": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+    "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796488200
+  },
+  {
+    "title": "ICE officers shoot and critically injure Texas man",
+    "description": "ICE officers shoot and critically injure Texas man",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796487721
+  },
+  {
+    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+    "description": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+    "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796487360
+  },
+  {
+    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "description": "",
+    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "source": "CoinDesk",
+    "category": "加密貨幣",
+    "published_ts": 1796487048
+  },
+  {
+    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+    "description": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796486460
+  },
+  {
+    "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+    "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1796486150
+  },
+  {
+    "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+    "description": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796484829
+  },
+  {
+    "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "description": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+    "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796484215
+  },
+  {
+    "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+    "description": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796484001
+  },
+  {
+    "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+    "description": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds&#039; Bradley Barcola sent off.",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796483965
+  },
+  {
+    "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+    "description": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796482919
+  },
+  {
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796482862
+  },
+  {
+    "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+    "description": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+    "link": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796482801
+  },
+  {
+    "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+    "description": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796482471
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "CoinTelegraph",
+    "category": "加密貨幣",
+    "published_ts": 1796481060
+  },
+  {
+    "title": "How new student loan limits could upend a growing healthcare profession",
+    "description": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
+    "link": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796481001
+  },
+  {
+    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "description": "",
+    "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "source": "CoinDesk",
+    "category": "加密貨幣",
+    "published_ts": 1796480931
+  },
+  {
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance announces post-quantum upgrade for blockchain security\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg\" /></p><p>The plan includes a cold-wallet migration and at least $10 million for blockchain security work.</p>",
+    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "CoinTelegraph",
+    "category": "加密貨幣",
+    "published_ts": 1796480580
+  },
+  {
+    "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+    "description": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
+    "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1796480148
+  },
+  {
+    "title": "AI notetakers are spreading at work. The legal risks are growing",
+    "description": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+    "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796479201
+  },
+  {
+    "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+    "description": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+    "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796478750
+  },
+  {
+    "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
+    "description": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
+    "link": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796477701
+  },
+  {
+    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+    "description": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+    "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796477460
+  },
+  {
+    "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+    "description": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+    "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796477400
+  },
+  {
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "description": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+    "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1796477040
+  },
+  {
+    "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+    "description": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
+    "link": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796475989
+  },
+  {
     "title": "AI is changing the labor market — even if it’s not killing jobs",
     "description": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
     "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
     "source": "CNBC",
     "category": "美股",
     "published_ts": 1796475601
-  },
-  {
-    "title": "These big stocks have enticing dividend yields — but are those payouts safe?",
-    "description": "A look at companies’ cash flow can provide comfort — or raise red flags for possible dividend cuts.",
-    "link": "https://www.marketwatch.com/story/these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe-a5be4526?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796475600
-  },
-  {
-    "title": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives",
-    "description": "After a wild week of congressional testimony, the disconnect between lawmakers and financiers could not be greater.",
-    "link": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796475600
   },
   {
     "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
@@ -32,70 +608,6 @@
     "published_ts": 1796475600
   },
   {
-    "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
-    "description": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points.",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796475424
-  },
-  {
-    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-    "description": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-    "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796475300
-  },
-  {
-    "title": "今彩539第115294期開獎",
-    "description": "今彩539第115294期開獎，中獎號碼17、39、01、22、18。3星彩中獎號碼252，4星彩中獎號碼8388",
-    "link": "https://money.udn.com/money/story/5612/9922459",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796475259
-  },
-  {
-    "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-    "description": "Shortage of vaccines and medication worsens Influenza outbreak.",
-    "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796475014
-  },
-  {
-    "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-    "description": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796474670
-  },
-  {
-    "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-    "description": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796473891
-  },
-  {
-    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-    "description": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796473800
-  },
-  {
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796473719
-  },
-  {
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "description": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
     "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
@@ -104,132 +616,12 @@
     "published_ts": 1796472949
   },
   {
-    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-    "description": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796472900
-  },
-  {
-    "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-    "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796472435
-  },
-  {
-    "title": "‘The public needs to know which voting records are AI’",
-    "description": "‘The public needs to know which voting records are AI’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796472390
-  },
-  {
-    "title": "Trump names Michael Waltz as White House press secretary",
-    "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-    "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796472075
-  },
-  {
     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
     "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
     "source": "CNBC",
     "category": "美股",
     "published_ts": 1796472001
-  },
-  {
-    "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
-    "description": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796471742
-  },
-  {
-    "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
-    "description": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season&#039;s first snowfall.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796471695
-  },
-  {
-    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796471171
-  },
-  {
-    "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-    "description": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796470170
-  },
-  {
-    "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-    "description": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796469083
-  },
-  {
-    "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-    "description": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
-    "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796468925
-  },
-  {
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796468380
-  },
-  {
-    "title": "Gaza families face winter storms in fragile, flooded tents",
-    "description": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796468053
-  },
-  {
-    "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
-    "description": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796467450
-  },
-  {
-    "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-    "description": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
-    "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796467341
-  },
-  {
-    "title": "Stopping war in Trump’s age of hard power | Episode 3",
-    "description": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
-    "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796467159
   },
   {
     "title": "鴻海獎學鯨十周年交流成長營溫暖登場 累計逾4.17億元助近1.5萬學子",
@@ -272,22 +664,6 @@
     "published_ts": 1796465048
   },
   {
-    "title": "荷莫茲油輪觸雷國際油價居高不下……中油：下周一汽柴油凍漲",
-    "description": "台灣中油公司5日宣布，自7日凌晨零時起至12月13日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
-    "link": "https://money.udn.com/money/story/5612/9922330",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796464260
-  },
-  {
-    "title": "Sandpapergate did not sway Bancroft selection, says Australia’s McDonald",
-    "description": "Cameron Bancroft, who was central in the Sandpapergate scandal, has a chance of a first Test for Australia since 2019.",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/bancroft-sandpapergate-australia-first-test-new-zealand-perth-mcdonald?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796464023
-  },
-  {
     "title": "傳輝達 AI 供應鏈出貨踩煞車？少數有疑慮客戶停止出貨 其他正常出貨",
     "description": "市場傳出，美國對中國大陸出口管制擴大，輝達（NVIDIA）AI供應鏈現階段出貨全面踩煞車？對此，供應鏈廠商5日表示，此為針對有疑慮的客戶停止出貨，並進行檢視，其它沒問題的客戶正常出貨，並未造成影響。",
     "link": "https://money.udn.com/money/story/5612/9922321",
@@ -296,44 +672,12 @@
     "published_ts": 1796463569
   },
   {
-    "title": "Chelsea vs Liverpool LIVE: Premier League",
-    "description": "Follow updates with live build-up and team news coverage before our text commentary stream as Cole Palmer headlines.",
-    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/5/chelsea-vs-liverpool-live-premier-league?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796463163
-  },
-  {
-    "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
-    "description": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796462849
-  },
-  {
-    "title": "中油：12/7起汽柴油價格不調整　累計吸收逾370億元",
-    "description": "台灣中油公司今天宣布，12月7日凌晨零時起至12月13日晚上12時止，汽、柴油價格維持不調整；統計2月28日至12月6日...",
-    "link": "https://money.udn.com/money/story/5612/9922312",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796462567
-  },
-  {
     "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
     "description": "",
     "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
     "source": "CoinDesk",
     "category": "加密貨幣",
     "published_ts": 1796461200
-  },
-  {
-    "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-    "description": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
-    "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796461079
   },
   {
     "title": "復刻20年前農村記憶！阿罩霧香米藝術節登場見證霧峰農業雙周年里程碑",
@@ -345,7 +689,7 @@
   },
   {
     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-    "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+    "description": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
     "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "category": "宏觀",
@@ -360,44 +704,12 @@
     "published_ts": 1796460343
   },
   {
-    "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
-    "description": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796459475
-  },
-  {
-    "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-    "description": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796459245
-  },
-  {
-    "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-    "description": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796458635
-  },
-  {
     "title": "台積電創辦人張忠謀 親揭改變他命運的三個習慣",
     "description": "台積電（2330）創辦人張忠謀5日表示，「人生中發生的許多事情，其實都是運氣。」然而，當運氣敲門時，一個人又該如何抓住機會？他說，有紀律的終身學習、獨立思考，以及最重要的誠信，是他給年輕世代的三個建議。",
     "link": "https://money.udn.com/money/story/5612/9922244",
     "source": "經濟日報",
     "category": "台股",
     "published_ts": 1796458621
-  },
-  {
-    "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-    "description": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796457718
   },
   {
     "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -408,84 +720,12 @@
     "published_ts": 1796456760
   },
   {
-    "title": "SpaceX、特斯拉傳醞釀世紀合併 昇達科卡位「星際 AI」大商機",
-    "description": "市場近期高度關注馬斯克（Elon Musk）旗下兩大旗艦企業SpaceX與特斯拉（Tesla）正洽談規模上看3.5兆美元的世紀合併案。儘管特斯拉董事會強調雙方合併仍處評估階段、尚未定案，但兩大巨頭在自駕車聯網、AI算力與軌道基礎設施的深度整合已成市場共識。法人指出，台灣低軌衛星高頻微波通訊元件大廠昇達科（3491）身為SpaceX核心供應鏈，將直接受惠於「車用＋太空 AI」生態系擴張帶來的長期訂單紅利。",
-    "link": "https://money.udn.com/money/story/5612/9922202",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796456092
-  },
-  {
-    "title": "Massive fire engulfs St. Louis warehouse in US",
-    "description": "Massive fire engulfs St. Louis warehouse in US",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796455908
-  },
-  {
-    "title": "穎崴通吃兩大 AI 晶片與四大 CSP 訂單 探針月產能明年上看1,400萬針",
-    "description": "半導體測試介面大廠穎崴（6515）受惠於AI與高效能運算（HPC）晶片需求強勁，今年營運表現亮眼，前三季營收突破百億大關，日前法說會也釋出樂觀的擴產與技術藍圖，引發市場關注籌碼回補力道。",
-    "link": "https://money.udn.com/money/story/5612/9922197",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796455886
-  },
-  {
-    "title": "中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成",
-    "description": "針對網傳台中電廠昨天「燃煤機組全開、減少燃氣發電」，台電今天澄清，燃煤機組配合降載，並未多發，反而減發，燃氣機組2號機則...",
-    "link": "https://money.udn.com/money/story/5612/9922192",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796455836
-  },
-  {
-    "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-    "description": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796453997
-  },
-  {
-    "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
-    "description": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1796453990
-  },
-  {
     "title": "Meet the face behind a viral AI chatbot",
     "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
     "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "category": "宏觀",
     "published_ts": 1796453785
-  },
-  {
-    "title": "輸銀3大核心業務成長　明年完成100億元增資計畫",
-    "description": "輸出入銀行表示，截至今年11月底，整體業務規模達新台幣5214億元，其中放款餘額相較去年同期成長25%，表現最亮眼。輸銀...",
-    "link": "https://money.udn.com/money/story/5612/9922142",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796453147
-  },
-  {
-    "title": "美光新制度爭議未歇 加班、季度獎金、薪資數字5大疑問一次看",
-    "description": "美光與桃園工會4日進行自9月以來的第8次調解，仍未達成協議，美光請工會於12月7日前就獎酬方案回覆。協商期間，同仁之間與網路上流傳不少關於新制度的說法。以下整理5個最常見的疑問，以及美光的說法、工會的關切與相關規定。疑問一：簽了協議，就不能拒絕加班？爭議來自協議中與加班有關的條款。美光表示，這項條款約束的是工會而非個人，目的是避免工會在已談定的事項上，以集體拒絕加班作為爭議手段；個人加班均須出於自願並經本人同意，公司不會、也不能用這項條款要求任何人加班。依《勞動基準法》第42條，勞工因健康或其他正當理由不能加班，雇主不得強制。工會方面關切的，則是條款對集體行動的限制範圍。疑問二：接受協議，等於放棄個人勞動權益？美光表示，協議不會減損或影響同仁依法享有的勞動權益，同仁表達意見、提出問題及行使勞動權益，不會因此受到不利對待；協議期間的承諾僅限雙方明確議定的事項，其他議題仍可依法提出及協商，公司也提出每月與工會召開勞資溝通會議。桃園工會3日的聲明則要求，文中「和平義務」、「協商冷卻期」、「言論自由」與「集會結社自由」等範圍，應回歸勞動三法與基本權保障的架構。雙方的分歧",
-    "link": "https://money.udn.com/money/story/5612/9921869",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796452862
-  },
-  {
-    "title": "金融業看央行12月升息機率高　專家點出3大底氣與挑戰",
-    "description": "市場關注台灣央行第4季理監事會議利率決策，各金控普遍預期升息在所難免。專家指出，基於台灣經濟成長強勁、市場資金並未緊縮、...",
-    "link": "https://money.udn.com/money/story/5612/9922111",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796451163
   },
   {
     "title": "Highway tunnel fire in China kills 26, state media reports",
@@ -520,38 +760,6 @@
     "published_ts": 1796450401
   },
   {
-    "title": "輝達內控風波　投顧：台股短線震盪長線看多",
-    "description": "輝達因內控重大缺失延後提交季度財報，股價4日挫逾7%。富邦投顧董事長陳奕光接受中央社記者訪問表示，預期下週一台股開盤將面...",
-    "link": "https://money.udn.com/money/story/5612/9922083",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796450066
-  },
-  {
-    "title": "台積電亞利桑那州廠擴建　專家：台灣研發、美國擴產互補模式成形",
-    "description": "台積電美國亞利桑那州廠第5期工程動土，專家表示，台積電全球化布局目前未見削弱台灣優勢，反而有助鞏固國際客戶訂單，未來有望...",
-    "link": "https://money.udn.com/money/story/5612/9922059",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796449575
-  },
-  {
-    "title": "公股銀衝刺信用卡收益　聚焦高端商務、旅遊族群",
-    "description": "8大公股銀行信用卡今年前3季累計刷近新台幣2661.6億元，年增7.7%，且簽帳手續費、循環信用利息收入、預借現金手續費...",
-    "link": "https://money.udn.com/money/story/5612/9921983",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796446486
-  },
-  {
-    "title": "海大攜手企業深化海洋波浪能發電 將推動海洋能源測試平台",
-    "description": "為加速海洋再生能源技術研發與產業應用，國立台灣海洋大學日前與富連海能源科技有限公司及天容寶節能科技股份有限公司簽署合作意向書（MOU），海大校長許泰文說，將結合學界科研實力與產業實務能量，深化海洋波浪能發電、智慧能源管理及綠能技術商品化等領域合作，開拓海洋能源永續發展。",
-    "link": "https://money.udn.com/money/story/5612/9921968",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1796445490
-  },
-  {
     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
     "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
@@ -568,52 +776,12 @@
     "published_ts": 1796442246
   },
   {
-    "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-    "description": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
-    "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796440020
-  },
-  {
-    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796438055
-  },
-  {
     "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
     "description": "",
     "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
     "source": "CoinDesk",
     "category": "加密貨幣",
     "published_ts": 1796436669
-  },
-  {
-    "title": "The biggest revelations of Jensen Huang's week in Washington",
-    "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796436506
-  },
-  {
-    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-    "description": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-    "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796436120
-  },
-  {
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "description": "“I’ve read that this strategy is not always as successful as it sounds.”",
-    "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796435100
   },
   {
     "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
@@ -640,20 +808,20 @@
     "published_ts": 1796434348
   },
   {
-    "title": "Second US judge blocks Trump's plan to build giant arch",
-    "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-    "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796434325
-  },
-  {
     "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
     "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
     "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "category": "宏觀",
     "published_ts": 1796429493
+  },
+  {
+    "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+    "description": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796429370
   },
   {
     "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -672,22 +840,6 @@
     "published_ts": 1796428300
   },
   {
-    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-    "description": "Cheniere Energy and Roivant Sciences will join the S&amp;P 500 on Dec. 21.",
-    "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796427480
-  },
-  {
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "description": "“She had unmonitored access to their entire estate but denied taking anything.”",
-    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1796427000
-  },
-  {
     "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
     "description": "",
     "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
@@ -704,20 +856,28 @@
     "published_ts": 1796425213
   },
   {
+    "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "description": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796424595
+  },
+  {
+    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+    "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+    "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1796424558
+  },
+  {
     "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Why Metaplanet might sell Bitcoin to buy back its stock\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg\" /></p><p>Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.</p>",
     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796424366
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "CoinTelegraph",
-    "category": "加密貨幣",
-    "published_ts": 1796423314
   },
   {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -728,36 +888,12 @@
     "published_ts": 1796421816
   },
   {
-    "title": "Trump posthumously pardons jazz legend Billie Holiday",
-    "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796421357
-  },
-  {
     "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png\" /></p><p>The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.</p>",
     "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796420913
-  },
-  {
-    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-    "description": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-    "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796420578
-  },
-  {
-    "title": "Bitcoin faces a race against time to prepare for quantum threat",
-    "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796419687
   },
   {
     "title": "Business leaders warn AI boom could be leaving Black Americans behind",
@@ -782,22 +918,6 @@
     "source": "CNBC",
     "category": "美股",
     "published_ts": 1796418706
-  },
-  {
-    "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-    "description": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-    "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796418359
-  },
-  {
-    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-    "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796417686
   },
   {
     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -832,14 +952,6 @@
     "published_ts": 1796416785
   },
   {
-    "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
-    "description": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796415904
-  },
-  {
     "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
     "description": "",
     "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
@@ -864,44 +976,12 @@
     "published_ts": 1796414592
   },
   {
-    "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-    "description": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
-    "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796414017
-  },
-  {
     "title": "Token Terminal to acquire Artemis’ crypto data business",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Token Terminal to acquire Artemis’ crypto data business\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png\" /></p><p>Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.</p>",
     "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796413930
-  },
-  {
-    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-    "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "link": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796413761
-  },
-  {
-    "title": "Potential government shutdown could derail holiday travel",
-    "description": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-    "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796413498
-  },
-  {
-    "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-    "description": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
-    "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796412532
   },
   {
     "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
@@ -920,22 +1000,6 @@
     "published_ts": 1796410939
   },
   {
-    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796409287
-  },
-  {
-    "title": "Five killed in explosion at Russian nuclear centre, officials say",
-    "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796408392
-  },
-  {
     "title": "CFTC sets out public-interest test for prediction markets",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"CFTC sets out public-interest test for prediction markets\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png\" /></p><p>The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.</p>",
     "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -952,28 +1016,12 @@
     "published_ts": 1796405915
   },
   {
-    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-    "description": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
-    "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796404807
-  },
-  {
     "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US economy loses 6,000 jobs in November ahead of Fed rate decision\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg\" /></p><p>The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.</p>",
     "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796404737
-  },
-  {
-    "title": "Chris Hemsworth charged at by man at Avengers event",
-    "description": "Australian police have charged a 27-year-old with causing public nuisance.",
-    "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1796404678
   },
   {
     "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
@@ -990,14 +1038,6 @@
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796403777
-  },
-  {
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "description": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-    "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796403000
   },
   {
     "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
@@ -1024,28 +1064,12 @@
     "published_ts": 1796400000
   },
   {
-    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "description": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796399540
-  },
-  {
     "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
     "description": "",
     "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
     "source": "CoinDesk",
     "category": "加密貨幣",
     "published_ts": 1796397031
-  },
-  {
-    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-    "description": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796396550
   },
   {
     "title": "What we know about deadly accident at Russian nuclear centre",
@@ -1070,14 +1094,6 @@
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796392140
-  },
-  {
-    "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-    "description": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
-    "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796391592
   },
   {
     "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
@@ -1110,14 +1126,6 @@
     "source": "CoinDesk",
     "category": "加密貨幣",
     "published_ts": 1796386646
-  },
-  {
-    "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-    "description": "CNBC’s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport’s 11 teams averaging $5.4 billion.",
-    "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796385457
   },
   {
     "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
@@ -1224,36 +1232,12 @@
     "published_ts": 1796364343
   },
   {
-    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-    "description": "",
-    "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-    "source": "CoinDesk",
-    "category": "加密貨幣",
-    "published_ts": 1796360035
-  },
-  {
     "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg\" /></p><p>Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.</p>",
     "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796359979
-  },
-  {
-    "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-    "description": "",
-    "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-    "source": "CoinDesk",
-    "category": "加密貨幣",
-    "published_ts": 1796357782
-  },
-  {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "description": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-    "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1796350428
   },
   {
     "title": "Trump signs law making data centers pay their own grid costs",
@@ -1288,14 +1272,6 @@
     "published_ts": 1796335104
   },
   {
-    "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-    "description": "",
-    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-    "source": "CoinDesk",
-    "category": "加密貨幣",
-    "published_ts": 1796334147
-  },
-  {
     "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg\" /></p><p>Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.</p>",
     "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1326,14 +1302,6 @@
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1796321217
-  },
-  {
-    "title": "Who gets paid when stablecoins reach Jamaica?",
-    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Who gets paid when stablecoins reach Jamaica?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg\" /></p><p>Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.</p>",
-    "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "CoinTelegraph",
-    "category": "加密貨幣",
-    "published_ts": 1796318509
   },
   {
     "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
