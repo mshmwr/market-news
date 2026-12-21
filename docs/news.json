@@ -1,19 +1,507 @@
 [
   {
-    "title": "國泰金調查：近6成民眾估年終1至3個月　54%預期明年加薪",
-    "description": "國泰金12月國民經濟信心調查出爐，隨著AI投資疑慮再起，民眾股市風險偏好指數下降。至於對薪資調整幅度與年終獎金的預期，5...",
-    "link": "https://money.udn.com/money/story/5612/9952442",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797817013
-  },
-  {
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "description": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
     "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
     "source": "CNBC",
     "category": "美股",
-    "published_ts": 1797816958
+    "published_ts": 1797841692
+  },
+  {
+    "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+    "description": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+    "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1797841560
+  },
+  {
+    "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+    "description": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797841457
+  },
+  {
+    "title": "國票金2027年朝3方向努力　併購議題審慎評估方案",
+    "description": "國票金今天舉行線上法說會，國票金總經理吳瑛表示，展望明年，朝向深化核心業務、健全財務體質、整合集團資源3方向努力；至於外...",
+    "link": "https://money.udn.com/money/story/5612/9953524",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797841338
+  },
+  {
+    "title": "鴻海榮獲2026 IR Impact 四項大獎 連兩年獲獎數居首",
+    "description": "全球最大科技製造與服務商鴻海（2317）在ESG成果再獲肯定，近期在《IR Impact》2026年大中華區頒獎典禮上，一口氣獲頒四項大獎，連續兩年成為大中華區獲獎最多的企業，並寫下連續六年獲獎的紀錄！今年的四項大獎包括「最佳投資人關係」、「最佳企業－資訊科技類」、「最佳投資人目標策略」，以及由鴻海投資人關係資深經理方文妍獲得的「最佳投資人關係人員」。鴻海亦入圍「最佳永續報告書」。",
+    "link": "https://money.udn.com/money/story/5612/9953512",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797841189
+  },
+  {
+    "title": "東典光電、誠美材換股結盟 攜手布局先進封裝材料",
+    "description": "光通訊薄膜濾光片廠東典光電（6588）與材料廠誠美材（4960）21日分別召開董事會，拍板股份交換結盟，將各自增資發行新股受讓對方新股，攜手搶攻AI半導體材料商機，牽動台灣先進封裝供應鏈布局。",
+    "link": "https://money.udn.com/money/story/5612/9953500",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797840918
+  },
+  {
+    "title": "鴻海成立52年首進軍CES　秀AI、機器人、數位健康與電動車",
+    "description": "鴻海下午透過新聞稿宣布，將首度參加美國消費電子展（CES 2027），鴻海指出，這是成立52年來，第1次參與突破性科技與...",
+    "link": "https://money.udn.com/money/story/5612/9953459",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797840465
+  },
+  {
+    "title": "Iran’s security establishment is taking over rationing and losing cover",
+    "description": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797840223
+  },
+  {
+    "title": "雷笛克法說會／明年動能看光學透鏡與AI伺服器散熱 續往高階前燈推進",
+    "description": "雷笛克光學（5230）21日召開法說會，副總經理蘇育平表示，明年成長動能仍來自光學透鏡與AI伺服器散熱零組件兩大既有主軸，並持續往高階前燈與新世代AI伺服器機種推進。全球主要車燈廠皆為公司客戶，產品正由尾燈、燈條往頭燈、霧燈等高附加價值領域發展，對後市樂觀，但仍須視終端需求與總體經濟而定。",
+    "link": "https://money.udn.com/money/story/5612/9953438",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797840103
+  },
+  {
+    "title": "工總：企業整體法定勞動成本已逾20% 勞退提繳率應維持現狀不宜調高",
+    "description": "立法院21日舉行「勞工退休金提繳制度及退休所得保障」公聽會，針對外界解讀工總支持科技業勞退提繳率提高至20%。工總澄清，並無此一立場，考量國內企業整體法定勞動成本已超過20%，加上傳統產業經營艱困，現階段維持6%提繳率較為妥適。",
+    "link": "https://money.udn.com/money/story/5612/9953429",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797840019
+  },
+  {
+    "title": "China confirms three MERS cases to WHO",
+    "description": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797839896
+  },
+  {
+    "title": "How Israel turned Jordan’s water scarcity into political dependency",
+    "description": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797839894
+  },
+  {
+    "title": "東典光電與誠美材料交換持股 共同布局半導體先進封裝材料市場",
+    "description": "光通訊薄膜濾光片及光學材料大廠東典光電（6588）與偏光板及機能膜材大廠誠美材料（4960），於 21 日分別經審計委員會及董事會決議通過，雙方擬依《公司法》第 156 條之 3 規定進行股份交換合作案，以各自增資發行普通股新股作為受讓對方新發行普通股之對價，並於同日簽署《股份交換合作契約》。",
+    "link": "https://money.udn.com/money/story/5612/9953425",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797839876
+  },
+  {
+    "title": "群聯搶攻後量子資安商機 揮軍 IP 授權",
+    "description": "NAND快閃記憶體控制晶片大廠群聯（8299）搶攻後量子資安商機，21日宣布，旗下自主研發的後量子密碼學（PQC）技術已導入多款固態硬碟（SSD）控制晶片及AI產品平台，相關產品已量產，並獲國際重量級客戶展開測試，更將跨足矽智財（IP）國際授權市場，透過收取授權金及權利金，為營運開闢新財源。",
+    "link": "https://money.udn.com/money/story/5612/9953411",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797839480
+  },
+  {
+    "title": "智崴布局跨國即時空中觀光 2028年起貢獻營收",
+    "description": "智崴（5263）21日在高雄亞洲新灣區總部舉行「空中智慧觀光網」全球首航。智崴將多年累積的飛行模擬技術結合實體AI，透過AI無人機飛行平台即時擷取真實環境的影像與飛行數據，並與六軸體感系統整合，即時轉化飛行動態為沉浸式體驗。",
+    "link": "https://money.udn.com/money/story/5612/9953401",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797839165
+  },
+  {
+    "title": "WiMaaS AI 算力平台上線 緯謙科技串聯國家級算力、模型與應用生態系",
+    "description": "在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創（3231）集團旗下緯謙科技公司 21 日正式宣布「WiMaaS國家主權AI算力平台」上線，將國家級 AI 算力轉化為企業與政府可實際運用的服務，推動主權 AI 發展。",
+    "link": "https://money.udn.com/money/story/5612/9953395",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797839094
+  },
+  {
+    "title": "富野法說會／杉原方舟預計2027年2月登場 看好明年國旅回溫",
+    "description": "富野（2736）總經理張天榮21日表示，看好2027年國旅市場回溫，集團明年平均住房率目標訂在52%，朝損益兩平努力；此外，總工程投資金額近4億元的新事業「杉原方舟」已接近完工，預計明年2月投入營運，將成為集團新成長動能。",
+    "link": "https://money.udn.com/money/story/5612/9953389",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797838904
+  },
+  {
+    "title": "Treasury yields hold steady as holiday-shortened week begins",
+    "description": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1797838859
+  },
+  {
+    "title": "新應材與東麗設合資公司　攻半導體用聚醯亞胺材料",
+    "description": "電子材料廠新應材今天宣布，與日本東麗株式會社達成協議，將於台灣共同設立合資公司新應材東麗，將在台灣製造與銷售半導體製程使...",
+    "link": "https://money.udn.com/money/story/5612/9953377",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797838600
+  },
+  {
+    "title": "德淵法說會／印度、越南市場續擴張AI、光電應用特化品成第二成長引擎",
+    "description": "德淵（4720）21日舉行線上法說會。公司指出，隨印度熱熔膠業務今年維持雙位數成長，看旺該區域在包裝、衛材及標籤、電池及床墊等多元應用成長動能。應用於AI、光電領域之特化品，相關營收也呈年增趨勢。",
+    "link": "https://money.udn.com/money/story/5612/9953375",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797838516
+  },
+  {
+    "title": "國產岡山廠掌握高科技建廠商機　廠房供應占比升至48%",
+    "description": "國產建材實業表示，岡山廠混凝土用於廠房工程的比重，由去年25%升至目前48%，受惠科技廠房及公共工程需求，供應川湖、晟田...",
+    "link": "https://money.udn.com/money/story/5612/9953358",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797838231
+  },
+  {
+    "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+    "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797837904
+  },
+  {
+    "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+    "description": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
+    "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1797837770
+  },
+  {
+    "title": "瑞宇擬明年1月創新板上市　承銷價暫定每股42元",
+    "description": "瑞宇國際預計明年1月創新板上市，暫定承銷價每股42元。總經理蕭豐格表示，明年營收可望成長15%至20%，電子設計自動化（...",
+    "link": "https://money.udn.com/money/story/5612/9953341",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797837755
+  },
+  {
+    "title": "AI 推論帶旺晶片需求 PwC 估2030年半導體市場上看2.69兆美元",
+    "description": "人工智慧（AI）基礎建設投資持續擴大，資誠（PwC）發布《全球半導體展望2026–2030》報告，大幅上修2030年全球半導體市場規模預測，從原先的1.03兆美元調升至2.69兆美元，上修幅度逾160%。隨著AI運算重心從模型訓練轉向推論，記憶體、先進封裝及網路連接技術重要性也將提升。",
+    "link": "https://money.udn.com/money/story/5612/9953322",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797837526
+  },
+  {
+    "title": "鴻海首度進軍 CES 展現 AI、機器人、數位健康與電動車實力",
+    "description": "鴻海（2317）21日宣布將首度參加在美國內華達州拉斯維加斯舉行的CES 2027（消費電子展）。這是鴻海成立52年來，第一次參與突破性科技與全球創新者齊聚的舞台，並且一口氣透過雙展位形式，展現AI與電動車垂直整合能力。",
+    "link": "https://money.udn.com/money/story/5612/9953299",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797837096
+  },
+  {
+    "title": "台灣應材深化半導體教育、推廣藝術參與 以數位創新支持環境永續",
+    "description": "台灣應用材料公司2026年「應材苗懂計畫」邁入第三年，串聯教育夥伴，讓半導體科普教育觸及更廣泛的學習族群；「樂城生活節」與藝術大學合作，透過多元的展演與體驗，讓更多人接觸藝術的多樣性。此外，應材也首度響應亞洲數位清理行動，號召員工以實際行動落實環境永續。",
+    "link": "https://money.udn.com/money/story/5612/9953293",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797836770
+  },
+  {
+    "title": "人力銀行調查：綠領職缺月均逾3.3萬個　創近10年新高",
+    "description": "104人力銀行今天發布「2026下半年綠領人才就業趨勢報告」，今年前10月平均每月有4617家企業招募綠領人才，釋出逾3...",
+    "link": "https://money.udn.com/money/story/5612/9953248",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797835596
+  },
+  {
+    "title": "永豐銀京城銀明年元旦合併　旗下數位化服務12/28起暫停",
+    "description": "永豐銀行與京城銀行將於明年1月1日起正式合併，永豐銀今天表示，為維護各項業務穩定運作、客戶權益及交易安全，旗下各項數位化...",
+    "link": "https://money.udn.com/money/story/5612/9953247",
+    "source": "經濟日報",
+    "category": "台股",
+    "published_ts": 1797835576
+  },
+  {
+    "title": "Malaysia’s PM under pressure after coalition partner quits",
+    "description": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797835181
+  },
+  {
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797834754
+  },
+  {
+    "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+    "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+    "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797834280
+  },
+  {
+    "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+    "description": "For decades, Christmas orders provided a crucial source of income for the disputed region&#039;s artisans.",
+    "link": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797833749
+  },
+  {
+    "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+    "description": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+    "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797833407
+  },
+  {
+    "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+    "description": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797833133
+  },
+  {
+    "title": "Investors are betting on a bond bounce in 2027. Here's why",
+    "description": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+    "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1797832801
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "CoinTelegraph",
+    "category": "加密貨幣",
+    "published_ts": 1797832800
+  },
+  {
+    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+    "description": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+    "source": "CoinDesk",
+    "category": "加密貨幣",
+    "published_ts": 1797832605
+  },
+  {
+    "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+    "description": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797831569
+  },
+  {
+    "title": "Four Seasons singer Frankie Valli has died aged 92",
+    "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797831300
+  },
+  {
+    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+    "description": "",
+    "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+    "source": "CoinDesk",
+    "category": "加密貨幣",
+    "published_ts": 1797831266
+  },
+  {
+    "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+    "description": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797830951
+  },
+  {
+    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "description": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797830453
+  },
+  {
+    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+    "description": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+    "source": "CoinDesk",
+    "category": "加密貨幣",
+    "published_ts": 1797830201
+  },
+  {
+    "title": "European investigators to help Serbia establish cause of deadly explosion",
+    "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797830099
+  },
+  {
+    "title": "China detains 60 people in diseased pork scandal",
+    "description": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797829606
+  },
+  {
+    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "description": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+    "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1797829444
+  },
+  {
+    "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+    "description": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797829017
+  },
+  {
+    "title": "Israel suspected in Iranian scientist assassination",
+    "description": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797828423
+  },
+  {
+    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+    "description": "The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797827658
+  },
+  {
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1797827400
+  },
+  {
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "category": "美股",
+    "published_ts": 1797826500
+  },
+  {
+    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg\" /></p><p>Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily. </p>",
+    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "CoinTelegraph",
+    "category": "加密貨幣",
+    "published_ts": 1797825123
+  },
+  {
+    "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+    "description": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797824490
+  },
+  {
+    "title": "Nvidia customer Megaspeed could face further action in Singapore",
+    "description": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1797824281
+  },
+  {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797823239
+  },
+  {
+    "title": "The giant winter waves of Nazare, Portugal are back",
+    "description": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797823153
+  },
+  {
+    "title": "Copper mine in Chile still spilling contaminated water into river",
+    "description": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797822923
+  },
+  {
+    "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+    "description": "ChatGPT creator says agents created by experimental model took steps to preserve &#039;self and collective identity&#039;.",
+    "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797822205
+  },
+  {
+    "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+    "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797821327
+  },
+  {
+    "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+    "description": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797819907
+  },
+  {
+    "title": "US braces for storm that could bring Christmas travel disruption",
+    "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797818965
+  },
+  {
+    "title": "US Senate passes chip export controls amid Nvidia scandal",
+    "description": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+    "source": "Al Jazeera",
+    "category": "宏觀",
+    "published_ts": 1797817588
   },
   {
     "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -24,52 +512,12 @@
     "published_ts": 1797816723
   },
   {
-    "title": "台股早盤漲逾500點收復39000點關卡　台積電漲35元",
-    "description": "美股反彈，上週五連續第3天收紅，激勵台股開高，早盤最多上漲逾500點，一度收復39000點大關，至9時5分，加權指數上漲...",
-    "link": "https://money.udn.com/money/story/5612/9952429",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797816622
-  },
-  {
-    "title": "華懋今將召開股東臨時會 補選一席董事",
-    "description": "華懋（5292）受惠於半導體客戶朝先進技術節點發展，推升獲利表現加溫。華懋將於今（21）日召開股東臨時會，補選一席董事。",
-    "link": "https://money.udn.com/money/story/5612/9952419",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797816188
-  },
-  {
-    "title": "新台幣開盤升2.5分　為33.08元",
-    "description": "台北外匯市場新台幣兌美元匯率今天以33.08元開盤，升2.5分",
-    "link": "https://money.udn.com/money/story/5612/9952416",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797816081
-  },
-  {
     "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
     "description": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
     "source": "Al Jazeera",
     "category": "宏觀",
     "published_ts": 1797815997
-  },
-  {
-    "title": "外資下修2026-2028年 CoWoS 需求 預估各下調4%、5%及6%",
-    "description": "摩根大通（小摩）表示，台積電（2330）CoWoS供給產能擴張將持續強勁至2028年，委外封裝測試廠（OSAT）將貢獻大部分新增產能；不過，之後CoWoS產能擴張速度可能略為放緩，因為將把更多資源投入更大光罩尺寸的CoWoS-L、CoPoS及SoIC技術。預估到2027年底CoWoS每月產能為19.5萬片，2028年底增至22萬片。",
-    "link": "https://money.udn.com/money/story/5612/9952405",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797815826
-  },
-  {
-    "title": "台股開盤漲442.33點",
-    "description": "台北股市今天開盤漲442.33點，加權股價指數為38879.71點，成交金額新台幣137.47億元。",
-    "link": "https://money.udn.com/money/story/5612/9952397",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797815540
   },
   {
     "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
@@ -88,12 +536,20 @@
     "published_ts": 1797813467
   },
   {
-    "title": "為黃仁勳抱屈！華碩明年伺服器衝6,000億元大關 施崇棠揭2大風險",
-    "description": "「我為他非常抱屈！」華碩（2357）董事長施崇棠20日談到輝達創辦人黃仁勳時跨海送暖，他直言AI水能載舟，亦能覆舟，當科技影響力擴大，資源限制、法規合規與社會價值平衡將成全產業共同承擔的責任，澄清華碩客戶是白金級不受租賃新規影響，內部亦傳出2027年伺服器業績將挑戰6000億元。",
-    "link": "https://money.udn.com/money/story/5612/9952349",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797813442
+    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+    "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+    "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797812902
+  },
+  {
+    "title": "We're optimistic about the new Spanish government",
+    "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797812871
   },
   {
     "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
@@ -104,6 +560,14 @@
     "published_ts": 1797812522
   },
   {
+    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+    "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "category": "宏觀",
+    "published_ts": 1797811942
+  },
+  {
     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
     "description": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
     "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
@@ -112,16 +576,8 @@
     "published_ts": 1797811826
   },
   {
-    "title": "美股連3紅、台指期夜盤漲842點　台股伺機挑戰4萬點關卡",
-    "description": "上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大...",
-    "link": "https://money.udn.com/money/story/5612/9952311",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797811617
-  },
-  {
-    "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-    "description": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+    "title": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
+    "description": "IRGC commander warns &#039;appropriate action will be taken&#039; as crippling port restrictions hammer Tehran&#039;s economy.",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
     "source": "Al Jazeera",
     "category": "宏觀",
@@ -168,14 +624,6 @@
     "published_ts": 1797806370
   },
   {
-    "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-    "description": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797805738
-  },
-  {
     "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
     "description": "",
     "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
@@ -184,44 +632,20 @@
     "published_ts": 1797805287
   },
   {
-    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "category": "宏觀",
-    "published_ts": 1797805155
+    "published_ts": 1797800774
   },
   {
-    "title": "What will the end of the UN mission in Lebanon mean?",
-    "description": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797801415
-  },
-  {
-    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-    "description": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797799628
-  },
-  {
-    "title": "Local New York governments sue Trump over Lake Ontario name change",
-    "description": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797799202
-  },
-  {
-    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-    "description": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797797948
+    "title": "Annual defense bill fails for first time in over six decades",
+    "description": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
+    "link": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+    "source": "CNBC",
+    "category": "美股",
+    "published_ts": 1797797229
   },
   {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -232,20 +656,12 @@
     "published_ts": 1797797174
   },
   {
-    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-    "description": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-    "source": "Al Jazeera",
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+    "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
     "category": "宏觀",
-    "published_ts": 1797796883
-  },
-  {
-    "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-    "description": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797795177
+    "published_ts": 1797797113
   },
   {
     "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -264,36 +680,12 @@
     "published_ts": 1797793200
   },
   {
-    "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-    "description": "The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-    "source": "Al Jazeera",
+    "title": "Storm to cause 'problems with Christmas travel' in the US",
+    "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+    "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
     "category": "宏觀",
-    "published_ts": 1797791864
-  },
-  {
-    "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-    "description": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino&#039;s side sink.",
-    "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797791597
-  },
-  {
-    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-    "description": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797791129
-  },
-  {
-    "title": "英特爾擴大釋單台積電 Nova Lake 運算模組將採2奈米製程代工",
-    "description": "市場傳出，英特爾考量自家產能吃緊，將擴大委外釋單台積電，其Nova Lake運算模組將採用台積電2奈米家族的N2P製程代工。",
-    "link": "https://money.udn.com/money/story/5612/9952089",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797790900
+    "published_ts": 1797790830
   },
   {
     "title": "3 big things we're watching in the holiday-shortened trading week ahead",
@@ -312,166 +704,6 @@
     "published_ts": 1797790709
   },
   {
-    "title": "資安防護關鍵技術！QKD 躍明日之星 光通訊族群大啖商機",
-    "description": "AI與量子運算浪潮引爆資安防護商機，繼PQC（後量子密碼學）引爆熱潮後，國際大廠與歐洲正積極投入QKD（量子金鑰分發）技術，躍資安明日之星。",
-    "link": "https://money.udn.com/money/story/5612/9952092",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797790687
-  },
-  {
-    "title": "量子金鑰分發躍明日之星 華通、昇達科獲經部欽點",
-    "description": "QKD（量子金鑰分發）有望成為資安明日之星，經濟部已把QKD視為台灣後續布局量子電腦等新世代技術重點，華通、昇達科是國內「唯二」獲經濟部點名，具備切入QKD量能的廠商，後市看俏。",
-    "link": "https://money.udn.com/money/story/5612/9952099",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797790327
-  },
-  {
-    "title": "Chile suspends Anglo American copper mine after toxic river spill",
-    "description": "Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797790195
-  },
-  {
-    "title": "快閃記憶體價跳水 華強北部分現貨跌回一年多前水準 不利旺宏、群聯等",
-    "description": "深圳華強北傳出快閃記憶體（Flash）報價跳水，部分晶片現貨價已跌回一年多前價位，儲存型快閃記憶體（NAND Flash）晶圓現貨價兩周重挫近26%，部分規格合約價出現23個月來首度轉跌，牽動旺宏、群聯、威剛、創見等台廠後市。",
-    "link": "https://money.udn.com/money/story/5612/9952114",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797789835
-  },
-  {
-    "title": "日外接 SSD 龍頭大降價 反映消費性 NAND 市場疲態",
-    "description": "日本外接式固態硬碟（SSD）龍頭Buffalo宣布，即日起調降30款外接式固態硬碟（SSD）等產品價格，最大降幅達60.1%。固態硬碟是由儲存型快閃記憶體（NAND Flash）打造，Buffalo此次大降價，反映消費性NAND市場疲態。",
-    "link": "https://money.udn.com/money/story/5612/9952115",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797789682
-  },
-  {
-    "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數",
-    "description": "華碩董事長施崇棠昨（20）日表示，因應美國政策，華碩AI伺服器已暫停出貨東南亞，但因需求很強，訂單與客戶持續增長，將轉到歐美市場，明年AI伺服器營收維持三位數成長目標不變。",
-    "link": "https://money.udn.com/money/story/5612/9952122",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797789625
-  },
-  {
-    "title": "華碩兩大策略應對 PC 市場逆風",
-    "description": "PC市場遭逢逆風，華碩董事長施崇棠昨（20）日表示，華碩將以創新與擴張兩大策略因應，即產品創新和多元擴張，來應對明年的挑戰。",
-    "link": "https://money.udn.com/money/story/5612/9952124",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797789533
-  },
-  {
-    "title": "貨櫃歐美線長約價看漲 帶旺長榮、陽明、萬海業績",
-    "description": "紅海復航，貨櫃歐美線長約價仍看漲！業者指出，2027年全球貨櫃航運市場面臨階段復航、運力釋出、港口壅塞三變局，而塞港抵銷運力增加且營運成本攀升，讓歐美線長約價看漲，為長榮、陽明、萬海營運增添支撐力道。",
-    "link": "https://money.udn.com/money/story/10871/9952127",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797789507
-  },
-  {
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797789428
-  },
-  {
-    "title": "長榮海運年終獎金估逾十個月",
-    "description": "長榮海運年終獎金行情備受矚目！受惠今年獲利回升，前三季EPS達32.77元，已賺逾三個股本，業界依歷年獲利及獎金發放水準推估，長榮今年年終獎金有望十個月起跳，預計12月31日揭曉。",
-    "link": "https://money.udn.com/money/story/10871/9952129",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797789426
-  },
-  {
-    "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-    "description": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797789317
-  },
-  {
-    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-    "description": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797788767
-  },
-  {
-    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-    "description": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797788357
-  },
-  {
-    "title": "Meta AI 眼鏡進化！串聯 Muse 增添多元性 台積電、宏達電等熱度看俏",
-    "description": "科技巨頭Meta旗下AI智慧眼鏡產品再進化，近期開始以測試版（Beta）方式導入其AI代理（AI Agent）Muse功能，透過整合AI代理，增添AI眼鏡多元性，有望掀起其他品牌廠跟進，引爆市場新商機，台積電、揚明光、宏達電、英濟等相關台廠熱度可望提升。",
-    "link": "https://money.udn.com/money/story/11162/9952034",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797786748
-  },
-  {
-    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "description": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797786748
-  },
-  {
-    "title": "全球 AI 眼鏡2027年出貨看增五成 科技巨頭加速卡位",
-    "description": "研調機構預估，全球AI眼鏡2027年將較今年成長54.2%，隨蘋果、Google、Meta等科技巨頭加速卡位，加上AI代理（AI Agent）應用陸續落地，業界看好未來AI眼鏡出貨量極可能高於市場原先預期。",
-    "link": "https://money.udn.com/money/story/11162/9952047",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797786488
-  },
-  {
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "description": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1797786300
-  },
-  {
-    "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-    "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797785188
-  },
-  {
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "description": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1797785100
-  },
-  {
-    "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-    "description": "Jordan has executed nine people convicted of terrorism-related crimes.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797784787
-  },
-  {
     "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
     "description": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
     "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
@@ -486,30 +718,6 @@
     "source": "BBC World",
     "category": "宏觀",
     "published_ts": 1797783807
-  },
-  {
-    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-    "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
-    "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-    "source": "Al Jazeera",
-    "category": "宏觀",
-    "published_ts": 1797783474
-  },
-  {
-    "title": "QKD 有望躍資安新寵兒 華通、昇達科是經濟部唯二點名廠商 後市俏",
-    "description": "QKD（量子金鑰分發）有望成為資安明日之星，經濟部已把QKD視為台灣後續布局量子電腦等新世代技術重點，華通（2313）、昇達科（3491）是國內「唯二」獲經濟部點名，具備切入QKD量能的廠商，後市看俏。",
-    "link": "https://money.udn.com/money/story/5612/9952192",
-    "source": "經濟日報",
-    "category": "台股",
-    "published_ts": 1797782785
-  },
-  {
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797780553
   },
   {
     "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -558,22 +766,6 @@
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1797775200
-  },
-  {
-    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-    "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-    "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1797773194
-  },
-  {
-    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-    "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797772283
   },
   {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -632,44 +824,12 @@
     "published_ts": 1797769821
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "CoinTelegraph",
-    "category": "加密貨幣",
-    "published_ts": 1797768900
-  },
-  {
     "title": "Microsoft accelerates post-quantum encryption development: Reuters",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Microsoft accelerates post-quantum encryption development: Reuters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg\" /></p><p>Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.</p>",
     "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1797767580
-  },
-  {
-    "title": "Jordan executes three men over deadly church shooting",
-    "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797766345
-  },
-  {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797765262
-  },
-  {
-    "title": "Iran bans sale of GTA 6 over violence and nudity",
-    "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797759428
   },
   {
     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -686,30 +846,6 @@
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1797752580
-  },
-  {
-    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797744403
-  },
-  {
-    "title": "Serbia seeks international help to investigate factory explosion",
-    "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797732053
-  },
-  {
-    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-    "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797729327
   },
   {
     "title": "This family share a home with young offenders - and say it's tougher than regular prison",
@@ -760,38 +896,6 @@
     "published_ts": 1797710400
   },
   {
-    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-    "description": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "category": "美股",
-    "published_ts": 1797708660
-  },
-  {
-    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797707558
-  },
-  {
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797700960
-  },
-  {
-    "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-    "description": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
-    "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1797694201
-  },
-  {
     "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
     "description": "",
     "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -814,14 +918,6 @@
     "source": "CNBC",
     "category": "美股",
     "published_ts": 1797690601
-  },
-  {
-    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-    "description": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
-    "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1797685802
   },
   {
     "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
@@ -854,30 +950,6 @@
     "source": "CNBC",
     "category": "美股",
     "published_ts": 1797681601
-  },
-  {
-    "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-    "description": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-    "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1797660001
-  },
-  {
-    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1797654526
-  },
-  {
-    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-    "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797645490
   },
   {
     "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
@@ -1000,28 +1072,12 @@
     "published_ts": 1797615644
   },
   {
-    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    "description": "",
-    "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-    "source": "CNBC",
-    "category": "美股",
-    "published_ts": 1797606923
-  },
-  {
     "title": "Bitget secures Dubai license for spot and margin crypto trading",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitget secures Dubai license for spot and margin crypto trading\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg\" /></p><p>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</p>",
     "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1797604531
-  },
-  {
-    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-    "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-    "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "宏觀",
-    "published_ts": 1797603697
   },
   {
     "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
@@ -1128,14 +1184,6 @@
     "published_ts": 1797544948
   },
   {
-    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-    "description": "",
-    "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-    "source": "CoinDesk",
-    "category": "加密貨幣",
-    "published_ts": 1797544022
-  },
-  {
     "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Base forms quantum security group with Coinbase, Ledger and Uniswap\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png\" /></p><p>The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.</p>",
     "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1150,14 +1198,6 @@
     "source": "CoinTelegraph",
     "category": "加密貨幣",
     "published_ts": 1797540943
-  },
-  {
-    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-    "description": "",
-    "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-    "source": "CoinDesk",
-    "category": "加密貨幣",
-    "published_ts": 1797540273
   },
   {
     "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -1176,14 +1216,6 @@
     "published_ts": 1797533133
   },
   {
-    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-    "description": "",
-    "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-    "source": "CoinDesk",
-    "category": "加密貨幣",
-    "published_ts": 1797530400
-  },
-  {
     "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
     "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin holds above $45K as tech stocks rally, ECB raises rates\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg\" /></p><p>Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.</p>",
     "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1200,20 +1232,172 @@
     "published_ts": 1797527526
   },
   {
-    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-    "description": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png\" /></p><p>Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.</p>",
-    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "CoinTelegraph",
-    "category": "加密貨幣",
-    "published_ts": 1797516000
-  },
-  {
     "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
     "description": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
     "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "category": "宏觀",
     "published_ts": 1797493974
+  },
+  {
+    "title": "永豐併京城系統轉換　合併期間勿點不明連結、勿提供個資",
+    "description": "<img alt=\"永豐併京城系統轉換　合併期間勿點不明連結、勿提供個資\" src=\"https://cdn2.ettoday.net/images/8322/c8322026.png\" /><br /> 永豐銀、京城銀於明（2027）年元旦起正式合併，為維護各項業務穩定運作、客戶權益及交易安全，旗下各項數位化服務將自下周一（28日）0時起，依公告排程陸續暫停或終止服務，以利系統轉換。永豐銀行表示，以實體ATM為例，自明年元旦5時起暫停服務，全台計逾80家指定分行將加開新台幣臨櫃提款服務 ，客戶持本人身分證及金融卡即可辦理，每日上限12萬元，如有合併事項疑問，可透過「智慧小豐－合併專區」即時對談、撥打永豐24小時客戶服務專線、或連結永豐銀行合併專區頁面查詢。 <a href=\"https://finance.ettoday.net/news/3292439\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292439",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "搶反彈就賺3000萬！股市神人「今年賺2.4億」　竟也栽在1檔",
+    "description": "<img alt=\"搶反彈就賺3000萬！股市神人「今年賺2.4億」　竟也栽在1檔\" src=\"https://cdn2.ettoday.net/images/8708/c8708031.jpg\" /><br /> 台股短短3個交易日反彈超過4500點，有人光是搶反彈就賺了3000萬元！財經主播邱沁宜透露，冠軍操盤手楊雲翔今年已狂賺2.4億元，不過看完對帳單後，她也得到了一點安慰，「原來股市神人也有買到國巨，也會賠錢！」邱沁宜點出，散戶常掛在嘴邊的1句話「再等一下，等我回本就賣！」反而恐讓自己輸得最多。 <a href=\"https://finance.ettoday.net/news/3292383\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292383",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "中信ATM夢幻好禮揭曉！集氣按愛心「加碼抽iPhone Duo」",
+    "description": "<img alt=\"中信ATM夢幻好禮揭曉！集氣按愛心「加碼抽iPhone Duo」\" src=\"https://cdn2.ettoday.net/images/9066/c9066058.jpg\" /><br /> 還記得日前引起討論的「手機派」與「筆電派」夢幻大獎票選嗎？中信銀行攜手金融網紅「理享人生」，邀請網友從iPhone Duo與14吋MacBook Pro兩款高單價3C好禮中選出心目中的首選，經過12月11日至15日一連5天的票選，最終由市價NT$74,900的iPhone Duo 256GB勝出！ <a href=\"https://finance.ettoday.net/news/3289183\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3289183",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "美光桃園工會退會規定不清？理事長稱「都不是會員」　程序惹議、會員扛風險",
+    "description": "<img alt=\"美光桃園工會退會規定不清？理事長稱「都不是會員」　程序惹議、會員扛風險\" src=\"https://cdn2.ettoday.net/images/9057/c9057995.jpg\" /><br /> 美光桃園廠勞資爭議於 12 月 18 日第 9 次調解不成立後，桃園工會隨即呼籲會員退會，改以個人或自救會方式向桃園市政府申請勞資爭議調解，並自當天起在廠區門口擺攤，現場辦理退會及協助填寫調解申請書。工會 <a href=\"https://finance.ettoday.net/news/3292331\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292331",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "台股量縮收漲1083點　台積電漲70元至2195",
+    "description": "<img alt=\"台股量縮收漲1083點　台積電漲70元至2195\" src=\"https://cdn2.ettoday.net/images/5581/c5581187.jpg\" /><br /> 台股今（21日）開高走高，加權指數終場大漲1083點，以39521點作收，漲幅2.82％，成交量從前一個交易日破兆元縮回7249.96億元。台積電則上漲70元來到2195元，漲幅3.29％。\n\n\n <a href=\"https://finance.ettoday.net/news/3292378\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292378",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "普發1萬一毛都還沒領到！詐團搶先出手　財部示警",
+    "description": "<img alt=\"普發1萬一毛都還沒領到！詐團搶先出手　財部示警\" src=\"https://cdn2.ettoday.net/images/6817/c6817065.jpg\" /><br /> 財政部示警，普發現金1萬元尚未開始發放，領取專屬官網也未公布，網路卻已流傳相關圖卡，民眾應以行政院、財政部官網及官方粉專資訊為準。政府不會以簡訊或電郵通知領錢、索取資料，也不會來電要求操作ATM或網銀；遇可疑連結勿點、勿提供金融資料，可撥165查證。 <a href=\"https://finance.ettoday.net/news/3292366\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292366",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "資安連爆！財經作家自曝「抗拒網銀多年」：不如通通買0050、0056",
+    "description": "<img alt=\"資安連爆！財經作家自曝「抗拒網銀多年」：不如通通買0050、0056\" src=\"https://cdn2.ettoday.net/images/6718/c6718121.jpg\" /><br /> 近日有網銀遭駭客攻擊，有存戶急忙鎖卡、轉出存款自保。對此，財經作家施昇輝表示，自己多年來相當抗拒使用網路銀行，直到近期為了方便，才開通2家銀行的網銀功能，所幸帳戶內的餘額都不多。他有感而發直呼，既然錢放在銀行也不是百分之百安全，「那還不如通通去買0050、0056好了。」一番話也掀起網友正反討論。 <a href=\"https://finance.ettoday.net/news/3292354\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292354",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "環球晶股臨會通過上限5億美元私募可轉債　美光獨家認購",
+    "description": "<img alt=\"環球晶股臨會通過上限5億美元私募可轉債　美光獨家認購\" src=\"https://cdn2.ettoday.net/images/4865/c4865253.jpg\" /><br /> 矽晶圓大廠環球晶（6488）今（21）日召開股東臨時會，通過發行總額上限5億美元的私募國內無擔保可轉換公司債案，由美國記憶體大廠美光（Micron）擔任唯一應募人。雙方敲定轉換價格不得低於每股新台幣900元，較環球晶18日收盤價529元溢價約7成，閉鎖期也由3年延長至4年。\n\n <a href=\"https://finance.ettoday.net/news/3292352\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292352",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "AI資料中心掀利多！華星光領軍5檔奔漲停　800G模組題材燒",
+    "description": "<img alt=\"AI資料中心掀利多！華星光領軍5檔奔漲停　800G模組題材燒\" src=\"https://cdn2.ettoday.net/images/8335/c8335124.jpg\" /><br /> AI資料中心之間的傳輸需求增加，帶動長距離ZR模組需求，華星光（4979）800G ZR模組傳出獲得北美大型CSP業者認證通過，今（21）日領軍反攻，鎖住297元漲停價位，聯鈞（3450）、波若威（3163）、眾達-KY（4977）、統新（6426）等四檔個股均鎖住漲停價位。 <a href=\"https://finance.ettoday.net/news/3292347\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292347",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "台積電領軍！權值4強勁揚　台股飆1100點衝破39500",
+    "description": "<img alt=\"台積電領軍！權值4強勁揚　台股飆1100點衝破39500\" src=\"https://cdn2.ettoday.net/images/8401/c8401919.jpg\" /><br /> 上周五（18日）美股四大指數同步收高，市場傳出英特爾旗下新一代處理器Nova Lake多款高階晶片將採用台積電（2330）2奈米製程，今（21）日台積電（2330）開高走高，漲逾3%，上攻2200元，聯發科（2454）、台達電（2308）、日月光控股（3711）等三檔大型電子權值股漲逾半根停板，指數勁揚1100點，衝破39500點大關。 <a href=\"https://finance.ettoday.net/news/3292256\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292256",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "台中銀行沙鹿分行喬遷開業　開啟金融服務新篇章！",
+    "description": "<img alt=\"台中銀行沙鹿分行喬遷開業　開啟金融服務新篇章！\" src=\"https://cdn2.ettoday.net/images/9068/c9068310.jpg\" /><br /> 台中銀行沙鹿分行深耕在地多年，長期陪伴地方居民與企業共同成長，累積深厚的信賴與情誼。為打造更優質的金融服務環境，沙鹿分行自111年啟動行舍重建工程，並於115年12月7日在臺中市沙鹿區中山路298號全新開業，以嶄新面貌延續對在地客戶的用心與承諾。 <a href=\"https://finance.ettoday.net/news/3292235\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292235",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "終結台股半年股息空窗期！高股息ETF邁入3.0時代　00983T明年1/6開募10元入手",
+    "description": "<img alt=\"終結台股半年股息空窗期！高股息ETF邁入3.0時代　00983T明年1/6開募10元入手\" src=\"https://cdn2.ettoday.net/images/8708/c8708058.jpg\" /><br /> 台股高股息ETF投資策略再進化！過去存股族仰賴台股除權息行情創造現金流，但由於國內上市櫃企業除息時間高度集中，每年12月至隔年5月往往面臨長達半年的股息淡季，成為追求穩定收益的一大挑戰。 <a href=\"https://finance.ettoday.net/news/3292194\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292194",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "2026股市三溫暖！阮慕驊勸股民「必做1事」：才能走得久",
+    "description": "<img alt=\"2026股市三溫暖！阮慕驊勸股民「必做1事」：才能走得久\" src=\"https://cdn2.ettoday.net/images/6867/c6867870.jpg\" /><br /> 台股近期走勢劇烈震盪，從10月初逼近5萬點大關，到12月中旬一度跌破3萬5000點，短短2個多月，波段跌幅超過3成。財經專家阮慕驊透露，今年台股波動之大，足以寫入歷史，更有投資人在股市急殺之際，要求營業員將手中股票全數賣出，崩潰直喊「再也不碰股票了」。他勸大家要控制情緒，才能走得長久。 <a href=\"https://finance.ettoday.net/news/3292170\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292170",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "衝5萬點前遭血洗30%！阮慕驊揭股民最崩潰一幕：有人要求全數出清",
+    "description": "<img alt=\"衝5萬點前遭血洗30%！阮慕驊揭股民最崩潰一幕：有人要求全數出清\" src=\"https://cdn2.ettoday.net/images/9068/c9068132.png\" /><br /> 2026年台股歷經大起大落，從年初一路上漲、逼近5萬點大關，到短短2個多月內重挫逾1.5萬點，市場情緒也從樂觀轉為恐慌。財經專家阮慕驊在臉書以「喜悲交加的一年」為題發文，直言今年台股波動之大，足以寫入歷史，並透露有投資人在股市重挫之際，要求營業員出清所有持股，甚至揚言「再也不碰股票了」。 <a href=\"https://finance.ettoday.net/news/3292169\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292169",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "台股急殺投資人心寒　5成7民眾預期年終獎金1至3個月",
+    "description": "<img alt=\"台股急殺投資人心寒　5成7民眾預期年終獎金1至3個月\" src=\"https://cdn2.ettoday.net/images/3188/c3188886.jpg\" /><br /> 11月台股受美國科技股回檔、AI投資疑慮升溫及外資大幅賣超影響，波動劇烈，隨後金管會宣布限空令、國安基金進場等政策穩市措施推出下，台股微幅回升，國泰金12月國民經濟信心調查結果顯示，民眾對於台股的樂觀指數升至34.7，風險偏好指數降至20.8。 <a href=\"https://finance.ettoday.net/news/3292171\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292171",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "AI股3檔捲風波！智邦殺6%一度翻紅　鴻海力守220元",
+    "description": "<img alt=\"AI股3檔捲風波！智邦殺6%一度翻紅　鴻海力守220元\" src=\"https://cdn2.ettoday.net/images/4767/c4767378.jpg\" /><br /> AI供應鏈近期接連爆出3大風波，繼技嘉（2376）遭部分媒體點名涉及輝達（NVIDIA）出口管制疑慮後，網通大廠智邦（2345）又捲入美國出口管制實體清單爭議，鴻海（2317）旗下工廠更爆出約百片輝達晶片失竊案。今（21）日早盤以智邦股價震盪最劇烈，一度重挫近6%後翻紅，短短不到15分鐘每張股票高低價差達11.5萬元。\n\n <a href=\"https://finance.ettoday.net/news/3292165\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292165",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "快訊／台股挑戰40K！漲483點至38921點　台積電漲30元",
+    "description": "<img alt=\"快訊／台股挑戰40K！漲483點至38921點　台積電漲30元\" src=\"https://cdn2.ettoday.net/images/5581/c5581187.jpg\" /><br /> 美股4大指數全面收漲，台股今（21日）以38880點開出，指數上漲442點，隨後指數持續上漲，目前漲483點至38921點。台積電（2330）開盤上漲35元來到2160元，目前則漲30元至2155元。\n <a href=\"https://finance.ettoday.net/news/3292147\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292147",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "國泰金盤前重訊！子銀行遇駭客攻擊　委外部資安專家介入調查",
+    "description": "<img alt=\"國泰金盤前重訊！子銀行遇駭客攻擊　委外部資安專家介入調查\" src=\"https://cdn2.ettoday.net/images/8101/c8101672.jpg\" /><br /> 國泰世華網銀及智能助理「阿發」20日遭駭客攻擊，國泰金21日表示已成功阻擋，評估營運不受影響，客戶資產及個資均無損失或外洩。銀行暫停網銀網頁版與阿發個人化服務，並委請外部資安公司及專家調查，後續將檢視、升級防護機制並依程序通報主管機關。 <a href=\"https://finance.ettoday.net/news/3292146\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292146",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "台積電主管「不住楠梓」！高雄豪宅鎖定3區　熱門坪數曝光",
+    "description": "<img alt=\"台積電主管「不住楠梓」！高雄豪宅鎖定3區　熱門坪數曝光\" src=\"https://cdn2.ettoday.net/images/7031/c7031711.jpg\" /><br /> 央行放寬房市信用管制於18日正式生效，為冷清許久的房市注入強心針。深耕南高雄新興、苓雅、前鎮及亞灣區的永義房屋高雄民生威欣加盟店店長邱文濱觀察，政策甫上路，門市進店與來電詢問度即明顯增加，買方信心面顯著回溫，預料待明年1月銀行新年度放款額度釋出後，整體市況將更加明朗。 <a href=\"https://finance.ettoday.net/news/3291247\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3291247",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
+  },
+  {
+    "title": "亞股走揚！台指期早盤漲852點　叩關40K",
+    "description": "<img alt=\"亞股走揚！台指期早盤漲852點　叩關40K\" src=\"https://cdn2.ettoday.net/images/6194/c6194721.jpg\" /><br /> 亞洲股市21日早盤齊揚，日經225指數一度大漲逾942點，南韓KOSPI重返5200點，台指期盤中上漲852點，逼近4萬點。另受出口數據支撐，南韓12月前20天出口年增83.5%，半導體出口暴增237%，貿易順差達288億美元。 <a href=\"https://finance.ettoday.net/news/3292142\" target=\"_blank\">《詳全文...》</a>",
+    "link": "https://finance.ettoday.net/news/3292142",
+    "source": "ETtoday財經",
+    "category": "台股",
+    "published_ts": 0
   },
   {
     "title": "台股2027上看5萬6、下探3萬5　3大名師揭劇本",
@@ -1291,166 +1475,6 @@
     "title": "移工雇主台北車站陳抗！　勞部提4大改革",
     "description": "<img alt=\"移工雇主台北車站陳抗！　勞部提4大改革\" src=\"https://cdn2.ettoday.net/images/7045/c7045228.jpg\" /><br /> 外籍家事移工與家庭雇主20日在台北車站集會，分別訴求調薪、休假保障及照護不中斷。勞動部提出4大改革，預計1個月內提修法草案，免除家庭雇主30日法定照顧空窗，並擴大培訓補助、鬆綁行政程序及銜接長照替代人力；不過，未提出進一步調薪方案。 <a href=\"https://finance.ettoday.net/news/3291961\" target=\"_blank\">《詳全文...》</a>",
     "link": "https://finance.ettoday.net/news/3291961",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "銀行資安警報連環響！ATM、金融卡也要升級　專家揭汰換關鍵",
-    "description": "<img alt=\"銀行資安警報連環響！ATM、金融卡也要升級　專家揭汰換關鍵\" src=\"https://cdn2.ettoday.net/images/9067/c9067507.jpg\" /><br /> 面對AI與量子運算帶來的新資安威脅，KPMG董事總經理謝昀澤指出，部分老舊ATM可能須整台汰換，金融卡、信用卡若晶片無法支援新加密技術也可能換發；不過並非所有卡片都要全面更換。銀行更大的挑戰在核心交易等老舊系統升級，民眾操作方式預期不變，轉換初期部分交易驗證時間可能增加。 <a href=\"https://finance.ettoday.net/news/3291939\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291939",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "國泰世華驗證碼連環炸！專家：駭客打分鐘戰、銀行不能慢半拍",
-    "description": "<img alt=\"國泰世華驗證碼連環炸！專家：駭客打分鐘戰、銀行不能慢半拍\" src=\"https://cdn2.ettoday.net/images/2911/c2911354.jpg\" /><br /> 國泰世華20日網銀及「阿發」遭外部異常嘗試，部分客戶帳密遭鎖定。KPMG謝昀澤示警，駭客攻擊已延伸至交易驗證、數位簽章及AI金融服務，攻防進入「分鐘級」；銀行應提升即時阻斷與安全韌性。國泰已暫關部分驗證功能並強化監控，攻擊手法及影響範圍仍未公布。 <a href=\"https://finance.ettoday.net/news/3291932\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291932",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "「這檔股票」明天正式下市！5萬股民不怕變廢紙　最後交易日還有人買",
-    "description": "<img alt=\"「這檔股票」明天正式下市！5萬股民不怕變廢紙　最後交易日還有人買\" src=\"https://cdn2.ettoday.net/images/9067/c9067386.jpg\" /><br /> 鴻海（2317）旗下老牌衛星通訊廠台揚（2314）21日將終止上市，18日最後一個交易日，早盤股價甚至呈現小漲格局，終場下跌0.04元，收2.1元，成交量2131張。據統計，自證交所公布下市日期以來至今約1個月，股東人數未見大減，至11日仍有49880人，且零股（指持有1張以下）比例高達7成。 <a href=\"https://finance.ettoday.net/news/3291898\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291898",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "中華航運學會赴港舉辦兩場專題論壇　深化國際航運學術交流",
-    "description": "<img alt=\"中華航運學會赴港舉辦兩場專題論壇　深化國際航運學術交流\" src=\"https://cdn2.ettoday.net/images/9067/c9067334.jpg\" /><br /> 中華航運學會積極推動國際學術交流，昨(19)日在香港理工大學舉行的第十三屆國際航運、港口及航空論壇(International Forum on Shipping, Ports and Airports, IFSPA 2026)中，舉辦兩場專題論壇，共安排八篇學術論文發表，展現台灣在航運管理、智慧物流及永續運輸領域的研究成果。 <a href=\"https://finance.ettoday.net/news/3291870\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291870",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "快訊／國泰世華證實外部異常攻擊！　緊急關閉部分驗證功能",
-    "description": "<img alt=\"快訊／國泰世華證實外部異常攻擊！　緊急關閉部分驗證功能\" src=\"https://cdn2.ettoday.net/images/8101/c8101672.jpg\" /><br /> 國泰世華銀行20日上午偵測到網路銀行及智能助理「阿發」遭外部異常嘗試，部分客戶收到非本人操作的驗證簡訊，或網銀帳密遭鎖定。銀行已啟動應變、阻擋攻擊來源並暫關部分驗證功能，提醒民眾勿輸入或提供驗證碼；目前未公布受影響人數，也未說明是否有個資外洩或財損。 <a href=\"https://finance.ettoday.net/news/3291864\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291864",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "快訊／國泰世華用戶驚！7地IP異常登入　智能阿發緊急暫停",
-    "description": "<img alt=\"快訊／國泰世華用戶驚！7地IP異常登入　智能阿發緊急暫停\" src=\"https://cdn2.ettoday.net/images/7941/c7941379.jpg\" /><br /> 國泰世華銀行爆出數位驗證碼異常事件！今（20）日上午陸續有存戶在社群平台Threads反映，未操作網銀卻收到國泰世華智能助理發送的身分驗證動態密碼，部分存戶查詢網銀登入紀錄，更發現來自海外IP的登入失敗紀錄。智能助理「阿發」網頁及App兩大服務管道均顯示系統維護中，加上客服電話難以接通，已有存戶急忙鎖卡、轉出存款自保。 <a href=\"https://finance.ettoday.net/news/3291839\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291839",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "昔「三不管地帶」成購屋退路　離板橋2站房價打67折",
-    "description": "<img alt=\"昔「三不管地帶」成購屋退路　離板橋2站房價打67折\" src=\"https://cdn2.ettoday.net/images/9058/c9058743.jpg\" /><br /> 雙北房價持續高檔，購屋族為了兼顧生活機能與購屋預算，逐漸將目光轉向蛋白區。其中，位於板橋、樹林交界的溪州地區，鄰近樹林車站及成熟商圈，加上房價相對親民，吸引不少板橋、新莊、土城的外溢自住客，成為預算有限的購屋族尋屋選項。 <a href=\"https://finance.ettoday.net/news/3288740\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3288740",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "想等0050跌了再買　施昇輝勸「定存就好」！曝900萬退休花法",
-    "description": "<img alt=\"想等0050跌了再買　施昇輝勸「定存就好」！曝900萬退休花法\" src=\"https://cdn2.ettoday.net/images/6357/c6357685.jpg\" /><br /> 不少投資人想買ETF，卻又擔心買在高點。財經作家施昇輝直言，若不敢在80至90元買進0050、40至45元買進0056，建議乾脆別再想買股票，因為要等到股價「不會跌」才進場，實在太難。他也以900萬元為例，分享如何將0050、0056當成「整存零付」的存款，透過定期賣股或領取股息，支應退休後的生活開銷。\n\n <a href=\"https://finance.ettoday.net/news/3291792\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291792",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "央行升息又鬆綁房貸！　學者轟「放火又救火、莫名其妙」",
-    "description": "<img alt=\"央行升息又鬆綁房貸！　學者轟「放火又救火、莫名其妙」\" src=\"https://cdn2.ettoday.net/images/8752/c8752285.jpg\" /><br /> 央行升息半碼，卻同步大幅鬆綁房市信用管制，引發學者砲轟政策矛盾。景文科技大學財經系副教授章定煊直言，央行一方面金融緊縮抗通膨，另一方面金融寬鬆、對房市大放水，根本是「自己又放火又救火」。他更主張，房貸成數決定權不應再交給央行，應移交住宅政策主管機關。 <a href=\"https://finance.ettoday.net/news/3291793\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291793",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "台股下週挑戰4萬點！　法人點名14檔黑馬",
-    "description": "<img alt=\"台股下週挑戰4萬點！　法人點名14檔黑馬\" src=\"https://cdn2.ettoday.net/images/9067/c9067101.jpg\" /><br /> 台指期夜盤19日漲842點，下周有望衝關月線39000點，甚至挑戰40000點大關，有分析師點名14檔個股成多頭指標。 <a href=\"https://finance.ettoday.net/news/3291742\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291742",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "今年海岬型船平均日租3.79萬美元創17年新高　中航4艘新船為明年添利",
-    "description": "<img alt=\"今年海岬型船平均日租3.79萬美元創17年新高　中航4艘新船為明年添利\" src=\"https://cdn2.ettoday.net/images/9024/c9024375.jpg\" /><br /> 船隊清一色海岬型船的中航(2612)，在上周五(18)日舉辦的法說會上公司協理唐邦正指出，今年以來海岬型船現貨日租金平均達37,854美元，為2009年以來新高，一年期長約報價3.2萬美元，法人指出，中航今年9月到明年年中共增添4艘新造大海岬型船，運力增逾33%，本業獲利將可大幅提高。 <a href=\"https://finance.ettoday.net/news/3291724\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291724",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "升息循環高利率成新常態　明年聚焦AI龍頭3投資主軸",
-    "description": "<img alt=\"升息循環高利率成新常態　明年聚焦AI龍頭3投資主軸\" src=\"https://cdn2.ettoday.net/images/9053/c9053031.jpg\" /><br /> 全球經濟維持溫和擴張，景氣與獲利動能放緩，高利環境延續，中信銀認為，明（2027）年投資展望，建議民眾可聚焦AI龍頭企業、健康照護產業、美日與優質新興市場等三大投資主軸，採「品質核心、韌性配置」投資策略，透過多元資產配置抵抗股市波動及通膨風險，在兼顧風險控管下追求長期穩健成長。 <a href=\"https://finance.ettoday.net/news/3291712\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291712",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "英飛凌氮化鎵專利戰　英諾賽科侵權產品維持在德禁售",
-    "description": "<img alt=\"英飛凌氮化鎵專利戰　英諾賽科侵權產品維持在德禁售\" src=\"https://cdn2.ettoday.net/images/5149/c5149719.jpg\" /><br /> 德國慕尼黑第一地方法院日前就英飛凌與英諾賽科之間涉及氮化鎵（GaN）技術的專利侵權訴訟作出進一步判決。此前，德國聯邦專利法院已於 2026 年 12 月 10 日就相關專利作出裁決。在英諾賽科提起的專利無效訴訟中，德國聯邦專利法院裁定，相關專利以修正後的形式維持專利有效。\n <a href=\"https://finance.ettoday.net/news/3291697\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291697",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "華電網搶攻主權AI、後量子資安　標案進度未定、審慎看明年",
-    "description": "<img alt=\"華電網搶攻主權AI、後量子資安　標案進度未定、審慎看明年\" src=\"https://cdn2.ettoday.net/images/9067/c9067040.jpg\" /><br /> 資通訊服務整合商華電聯網（6163）日前舉行法說會，對於明年釋出最新展望，公司正全力布建主權AI與算力基建系統整合、後量子加密（PQC）軟硬體服務，惟標案進度不確定因素較高，公司以穩健與審慎的態度看待2027年的展望。營運長暨發言人王榮德強調，持續採取多引擎布局加深公司價值。長線來看，公司將在PQC資安、AI領域都會有全新樣貌。\n\n <a href=\"https://finance.ettoday.net/news/3291696\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291696",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "東聯互動攜手南港警推數位防詐　趣味互動教民眾識破騙局",
-    "description": "<img alt=\"東聯互動攜手南港警推數位防詐　趣味互動教民眾識破騙局\" src=\"https://cdn2.ettoday.net/images/9067/c9067036.jpg\" /><br /> 為強化民眾反詐騙意識並實踐企業社會責任，跨境金融科技業者東聯互動（7738）於今日「2026台灣服務業國際博覽會」展出期間，攜手臺北市政府警察局南港分局，共同舉辦「識詐、婦幼暨交通安全」宣導活動，透過趣味互動將防詐觀念融入民眾日常，展現金融科技業者深化公私協力、共同守護民眾財產安全的積極作為。\n\n <a href=\"https://finance.ettoday.net/news/3291693\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291693",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "智邦捲入美出口管制風波　晚間發布重訊",
-    "description": "<img alt=\"智邦捲入美出口管制風波　晚間發布重訊\" src=\"https://cdn2.ettoday.net/images/4767/c4767378.jpg\" /><br /> 網通大廠智邦（2345）意外捲入美國出口管制風波！美國商務部工業與安全局（BIS）將台灣華運國際物流列入實體清單，其別名欄位竟出現與智邦完全相同的英文公司名稱。智邦今（19日）晚間6時18分發布重大訊息澄清，強調公司並非列管對象，已全面暫停與華運相關的物流作業，並將向美方申請更正，整體營運不受影響。 <a href=\"https://finance.ettoday.net/news/3291662\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291662",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "加油不急！下周油價不調整　95無鉛每公升32.7元",
-    "description": "<img alt=\"加油不急！下周油價不調整　95無鉛每公升32.7元\" src=\"https://cdn2.ettoday.net/images/4856/c4856095.jpg\" /><br /> 台灣中油公司今（19）日宣布，自下周一（21日）凌晨零時起至12月27日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。 <a href=\"https://finance.ettoday.net/news/3291625\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291625",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "美增出口管制清單　專家：加劇零組件與伺服器代工廠出貨遞延",
-    "description": "<img alt=\"美增出口管制清單　專家：加劇零組件與伺服器代工廠出貨遞延\" src=\"https://cdn2.ettoday.net/images/2522/c2522631.jpg\" /><br /> 美國今天新增實體出口管制清單，台灣10家企業入列。台灣經濟研究院產經資料庫總監劉佩真分析，美國對台灣半導體及人工智慧AI供應鏈合規審查全面升級，美方重點鎖定轉運先進半導體與伺服器的物流、貿易及系統業者，顯示未來台灣供應鏈在接單、出貨與客戶背景審查等，將面臨更嚴格限制，可能加劇相關零組件與伺服器代工廠的出貨遞延與增加行政成本。 <a href=\"https://finance.ettoday.net/news/3291613\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291613",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "美國出口黑名單12家台企和個人入列！　經濟部3 點說明",
-    "description": "<img alt=\"美國出口黑名單12家台企和個人入列！　經濟部3 點說明\" src=\"https://cdn2.ettoday.net/images/4404/c4404023.jpg\" /><br /> 針對美國商務部工業與安全局（BIS）於美東時間12月18日發布實體清單，其中包括我國10家企業及2名個人，經濟部今（19）日以3 點說明，並強調，將發函相關公會，要求函轉提醒業者注意法規遵行，並持續舉辦宣導會，累計今年度已辦理18場次，同時呼籲業者勿因圖謀暴利，以身試法。 <a href=\"https://finance.ettoday.net/news/3291545\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291545",
-    "source": "ETtoday財經",
-    "category": "台股",
-    "published_ts": 0
-  },
-  {
-    "title": "輝達晶片走私台廠遭列名！　德晉喊冤「積極尋求移出清單」",
-    "description": "<img alt=\"輝達晶片走私台廠遭列名！　德晉喊冤「積極尋求移出清單」\" src=\"https://cdn2.ettoday.net/images/9050/c9050053.jpg\" /><br /> 輝達（NVIDIA）AI晶片走私中國風波持續延燒，美國川普政府18日再將12家台灣企業及個人列入貿易黑名單，遭點名上櫃公司德晉科技（3466）今（19日）緊急澄清表示，因前員工個人在外不良行徑牽連之無端波及，目前評估委任國際專業法律團隊，向美國商務部工業暨安全局（BIS）正式提出查證與移出清單（Delisting）程序，以捍衛本公司及全體股東之合法權益，至於遭列名王凱平曾任職德晉科技，對此德晉科技指出，該人早已被免職，個人行為與公司無關。 <a href=\"https://finance.ettoday.net/news/3291502\" target=\"_blank\">《詳全文...》</a>",
-    "link": "https://finance.ettoday.net/news/3291502",
     "source": "ETtoday財經",
     "category": "台股",
     "published_ts": 0
