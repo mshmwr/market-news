@@ -2,7 +2,7 @@
 title: market-news — System Overview
 type: reference
 tags: [market-news, Architecture]
-updated: 2026-05-09 (MN-006)
+updated: 2026-12-22
 ---
 
 ## Summary
@@ -14,7 +14,7 @@ runs locally on demand. The Next.js frontend on Vercel is production; GH Pages s
 ## Tech Stack
 
 - **News fetch:** Python 3, feedparser
-- **Signal analysis:** Python 3, yfinance, pandas, Gemini API (via OpenAI-compat SDK), pydantic, python-dotenv
+- **Signal analysis:** Python 3, yfinance, pandas, Gemini API (REST via requests), pydantic, python-dotenv
 - **Optional social:** praw (PRAW Reddit API)
 - **Optional notify:** requests (Telegram Bot API)
 - **Frontend PWA (legacy):** Vanilla HTML/JS/CSS (static, no build step) — `docs/index.html`
@@ -29,7 +29,8 @@ market-news/
 ├── fetch_news.py          # RSS fetch → docs/news.json (8 feeds)
 ├── analyze_stock.py       # CLI entry: python3 analyze_stock.py [--output-json PATH] TSLA AAPL
 ├── models.py              # Pydantic signal models
-├── synthesizer.py         # Gemini API synthesis (via OpenAI-compat endpoint)
+├── llm.py                 # Shared Gemini client — call_json() with pacing + retry
+├── synthesizer.py         # Batched signal synthesis — one LLM call for all tickers
 ├── notifier.py            # Console ANSI + optional Telegram
 ├── signals/
 │   ├── news.py            # NewsSignal — fetch_all() + ticker filter
@@ -86,8 +87,8 @@ GitHub Actions (cron 30 min) — update-news.yml
   └─ fetch_news.py → docs/news.json (committed to main)
 
 GitHub Actions (cron 06:00 UTC daily) — update-signals.yml  [MN-002]
-  └─ analyze_stock.py --output-json docs/signals.json <12 tickers>
-       └─ synthesizer.py → SignalResult (Gemini API)
+  └─ analyze_stock.py --output-json docs/signals.json <tickers>
+       └─ synthesizer.py → list[SignalResult] (Gemini API, 1 batched call)
             └─ docs/signals.json (committed to main)
 
 Vercel (Next.js ISR — MN-004 PRODUCTION)
@@ -104,7 +105,8 @@ GitHub Actions (cron 00:00,12:00 UTC) — daily-digest.yml  [MN-006]
        ├─ fetch_news.fetch_all()         → geopolitical filter (Al Jazeera + BBC World)
        ├─ feedparser → Fed RSS           → FOMC filter (latest 2)
        ├─ requests → Alternative.me API  → Crypto Fear & Greed Index
-       ├─ docs/signals.json              → top 5 by confidence (BUY-first)
+       ├─ docs/signals.json              → top 5 by confidence (BUY-first) + rationale_zh
+       ├─ llm.call_json()                → all narratives (Gemini API, 1 combined call)
        └─ resend.Emails.send()           → HTML email → rsp93050420@gmail.com
 
 Local CLI
@@ -113,7 +115,7 @@ Local CLI
        ├─ signals/technical.py → TechnicalSignal (yfinance OHLCV)
        ├─ signals/fundamentals.py → FundamentalsSignal (yfinance .info)
        └─ signals/social.py    → SocialSignal    (PRAW, optional)
-            └─ synthesizer.py  → SignalResult    (Gemini API)
+            └─ synthesizer.py  → list[SignalResult] (Gemini API, 1 batched call)
                  └─ notifier.py → console + Telegram (optional)
 ```
 
@@ -121,7 +123,8 @@ Local CLI
 
 | Variable | Required | Purpose |
 |----------|----------|---------|
-| `NVIDIA_API_KEY` | Yes (for analysis) | NIM API auth via OpenAI-compat endpoint (`synthesizer.py`) |
+| `GEMINI_API_KEY` | Yes (for analysis; digest skips narratives without it) | Gemini API auth (`llm.py`) |
+| `LLM_MODEL` | No | Gemini model override; default `gemini-2.5-flash-lite`. In CI, set as a repo variable |
 | `RESEND_API_KEY` | Yes (for daily digest) | Resend email API auth (`daily-digest.yml`) |
 | `TELEGRAM_BOT_TOKEN` | No | Telegram notification |
 | `TELEGRAM_CHAT_ID` | No | Telegram notification target |
@@ -134,6 +137,8 @@ Local CLI
 _None at project init._
 
 ## Changelog
+
+**2026-12-22 — Move LLM calls from NVIDIA NIM to Gemini; ~3 calls/day (1 batched signals call + 1 combined call per digest run). A failed signals call leaves `docs/signals.json` untouched; tickers missing from a response keep their old values. `rationale_zh` added to signals.**
 
 **2026-05-09 — MN-006 — Daily Digest Email Scheduler: digest.py orchestrator + Resend + GitHub Actions cron (00:00/12:00 UTC = 08:00/20:00 TW); F&G + Fed RSS + geopolitical pulse + signals shortlist.**
 Design doc: [docs/designs/MN-006-design.md](../docs/designs/MN-006-design.md)

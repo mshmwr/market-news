@@ -9,8 +9,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+from llm import LLMError
 from models import SignalBundle, SignalResult
-from synthesizer import synthesize
+from synthesizer import synthesize_batch
 from notifier import notify_console, notify_telegram
 from signals.news import fetch_news_signal
 from signals.technical import fetch_technical_signal
@@ -40,15 +41,13 @@ def _load_bundle(ticker: str, directory: str) -> SignalBundle | None:
         return None
 
 
-def analyze_ticker(ticker: str, bundle: SignalBundle | None = None) -> SignalResult:
-    if bundle is None:
-        bundle = SignalBundle(
-            news=fetch_news_signal(ticker),
-            technical=fetch_technical_signal(ticker),
-            fundamentals=fetch_fundamentals_signal(ticker),
-            social=fetch_social_signal(ticker),
-        )
-    return synthesize(ticker, bundle)
+def _fetch_bundle(ticker: str) -> SignalBundle:
+    return SignalBundle(
+        news=fetch_news_signal(ticker),
+        technical=fetch_technical_signal(ticker),
+        fundamentals=fetch_fundamentals_signal(ticker),
+        social=fetch_social_signal(ticker),
+    )
 
 
 def _write_signals_json(path: str, results: list[SignalResult]) -> None:
@@ -78,37 +77,43 @@ def main(
     save_bundles: str | None = None,
     load_bundles: str | None = None,
 ) -> int:
-    successful_results: list[SignalResult] = []
-    failed: list[str] = []
+    bundles: dict[str, SignalBundle] = {}
     for ticker in tickers:
-        print(f"\n{'=' * 40}")
-        print(f"=== {ticker} ===")
-        print(f"{'=' * 40}")
         try:
             bundle = _load_bundle(ticker, load_bundles) if load_bundles else None
             if bundle:
                 print(f"[bundle] Loaded {ticker} from cache")
             else:
-                bundle = SignalBundle(
-                    news=fetch_news_signal(ticker),
-                    technical=fetch_technical_signal(ticker),
-                    fundamentals=fetch_fundamentals_signal(ticker),
-                    social=fetch_social_signal(ticker),
-                )
+                bundle = _fetch_bundle(ticker)
                 if save_bundles:
                     _save_bundle(bundle, ticker, save_bundles)
-            result = analyze_ticker(ticker, bundle=bundle)
-            notify_console(result)
-            notify_telegram(result)
-            successful_results.append(result)
+            bundles[ticker] = bundle
         except Exception as exc:
             print(f"ERROR [{ticker}]: {exc}")
-            failed.append(ticker)
 
-    if output_json is not None and successful_results:
-        _write_signals_json(output_json, successful_results)
+    if not bundles:
+        print("ERROR: no ticker data could be fetched; signals left unchanged")
+        return 1
 
-    return 1 if len(failed) == len(tickers) else 0
+    try:
+        results = synthesize_batch(bundles)
+    except LLMError as exc:
+        print(f"ERROR: analysis failed, signals left unchanged: {exc}")
+        return 1
+
+    # Write before notifying so a notifier error cannot lose the day's analysis.
+    if output_json is not None:
+        _write_signals_json(output_json, results)
+
+    for result in results:
+        notify_console(result)
+        notify_telegram(result)
+
+    analyzed = {r.ticker for r in results}
+    skipped = [t for t in dict.fromkeys(tickers) if t not in analyzed]
+    if skipped:
+        print(f"WARNING: no new result for {len(skipped)} ticker(s), previous values kept: {' '.join(skipped)}")
+    return 0
 
 
 if __name__ == "__main__":
