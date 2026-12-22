@@ -124,7 +124,7 @@ Local CLI
 | Variable | Required | Purpose |
 |----------|----------|---------|
 | `GEMINI_API_KEY` | Yes (for analysis; digest skips narratives without it) | Gemini API auth (`llm.py`) |
-| `LLM_MODEL` | No | Gemini model override; default `gemini-2.5-flash-lite`. In CI, set as a repo variable |
+| `LLM_MODEL` | No | Gemini model override; default `gemini-3.5-flash-lite`. In CI, set as a repo variable |
 | `RESEND_API_KEY` | Yes (for daily digest) | Resend email API auth (`daily-digest.yml`) |
 | `TELEGRAM_BOT_TOKEN` | No | Telegram notification |
 | `TELEGRAM_CHAT_ID` | No | Telegram notification target |
@@ -137,6 +137,8 @@ Local CLI
 _None at project init._
 
 ## Changelog
+
+**2026-12-22 — Default LLM model is now `gemini-3.5-flash-lite`; Google does not offer `gemini-2.5-flash-lite` to new API users.**
 
 **2026-12-22 — Move LLM calls from NVIDIA NIM to Gemini; ~3 calls/day (1 batched signals call + 1 combined call per digest run). A failed signals call leaves `docs/signals.json` untouched; tickers missing from a response keep their old values. `rationale_zh` added to signals.**
 

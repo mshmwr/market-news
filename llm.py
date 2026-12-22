@@ -2,7 +2,7 @@
 
 Env vars:
   GEMINI_API_KEY  — required
-  LLM_MODEL       — optional model override (default: gemini-2.5-flash-lite)
+  LLM_MODEL       — optional model override (default: gemini-3.5-flash-lite)
 """
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ import time
 import requests
 
 API_BASE = "https://generativelanguage.googleapis.com/v1beta"
-DEFAULT_MODEL = "gemini-2.5-flash-lite"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 TIMEOUT_S = 300
 MAX_OUTPUT_TOKENS = 65536
 MAX_ATTEMPTS = 4
