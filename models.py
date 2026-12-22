@@ -58,6 +58,7 @@ class SignalResult(BaseModel):
     signal: Literal["BUY", "HOLD", "SELL"]
     confidence: int = Field(ge=0, le=100)
     rationale: str
+    rationale_zh: str | None = None
     ticker: str
     name: str | None = None
     bull_case: str | None = None

@@ -1,3 +1,9 @@
+## 2026-12-22 — NVIDIA NIM → Gemini, ~3 LLM Calls/Day
+
+**What went well:** One shared `llm.py` (`call_json`: pacing, retry, response schema) replaced two separate NIM clients. A local mock of the Gemini endpoint covered partial responses, 429 with server delay, truncation, 4xx and a missing key, confirming `signals.json` stays untouched on failure.
+**What went wrong:** The NIM key had been failing daily since 2026-07-26 while the digest stayed green, because narrative failures degrade silently. The switch is not yet verified against the live Gemini API (no key in the dev environment).
+**Next time improvement:** Batching all tickers deliberately reverses the 2026-05-10 "always chunk" lesson, which was about NIM disconnects. If Gemini responses start truncating, check the `[llm]` token counts in the log before splitting the batch.
+
 ## 2026-05-10 — Restore Feedback Button (Lazy Firebase)
 
 **What went well:** Source of truth was the legacy `docs/index.html` script block — copied the Firebase config + Firestore write shape verbatim, only translated to React state + Tailwind. Lazy-imported `firebase/firestore` and `@/lib/firebase` inside the submit handler so initial First Load JS only grew +0.9kB (vs +77kB with eager import). `npx next build` confirmed both the bundle delta and the dynamic chunk split.
