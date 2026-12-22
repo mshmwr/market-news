@@ -1,0 +1,40 @@
+{
+  "news": {
+    "articles": [],
+    "ticker": "INTC"
+  },
+  "technical": {
+    "rsi": 44.8362509902464,
+    "macd_line": -2.587672030301171,
+    "macd_signal": -3.7514778409281195,
+    "macd_histogram": 1.1638058106269487,
+    "ma50": 66.58639999389648,
+    "volume_ratio": 0.3050692489752677,
+    "ticker": "INTC"
+  },
+  "fundamentals": {
+    "pe_ratio": null,
+    "forward_pe": 31.193806,
+    "price_to_book": 2.5859249,
+    "revenue_growth": 0.209,
+    "profit_margin": -0.20089,
+    "debt_to_equity": 38.108,
+    "target_mean_price": 86.80952,
+    "current_price": 55.95,
+    "fifty_two_week_low": 34.95,
+    "fifty_two_week_high": 142.35,
+    "trailing_eps": -2.36,
+    "book_value": 21.641,
+    "peg_ratio": null,
+    "short_name": "Intel Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 42,
+    "sector": "Technology",
+    "ticker": "INTC"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "INTC",
+    "available": false
+  }
+}

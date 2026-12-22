@@ -1,0 +1,49 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "description": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+        "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1797899525
+      }
+    ],
+    "ticker": "AMZN"
+  },
+  "technical": {
+    "rsi": 62.02826352017789,
+    "macd_line": 2.0178355563693344,
+    "macd_signal": 0.21974024543285833,
+    "macd_histogram": 1.7980953109364761,
+    "ma50": 256.978798828125,
+    "volume_ratio": 0.18809248608050336,
+    "ticker": "AMZN"
+  },
+  "fundamentals": {
+    "pe_ratio": 21.959177,
+    "forward_pe": 24.849174,
+    "price_to_book": 4.7859297,
+    "revenue_growth": 0.121,
+    "profit_margin": 0.16900998,
+    "debt_to_equity": 49.681,
+    "target_mean_price": 327.2036,
+    "current_price": 271.635,
+    "fifty_two_week_low": 196.0,
+    "fifty_two_week_high": 287.2,
+    "trailing_eps": 12.37,
+    "book_value": 56.757,
+    "peg_ratio": 0.57,
+    "short_name": "Amazon.com, Inc.",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 61,
+    "sector": "Consumer Cyclical",
+    "ticker": "AMZN"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "AMZN",
+    "available": false
+  }
+}

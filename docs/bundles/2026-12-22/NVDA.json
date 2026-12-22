@@ -1,0 +1,49 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+        "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+        "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1797883754
+      }
+    ],
+    "ticker": "NVDA"
+  },
+  "technical": {
+    "rsi": 43.18459062038417,
+    "macd_line": -9.74054050262373,
+    "macd_signal": -12.732408824940528,
+    "macd_histogram": 2.9918683223167974,
+    "ma50": 170.36876724243163,
+    "volume_ratio": 0.2792564394235312,
+    "ticker": "NVDA"
+  },
+  "fundamentals": {
+    "pe_ratio": 14.616541,
+    "forward_pe": 8.186528,
+    "price_to_book": 12.279372,
+    "revenue_growth": 1.032,
+    "profit_margin": 0.62535,
+    "debt_to_equity": 14.517,
+    "target_mean_price": 231.21103,
+    "current_price": 136.09,
+    "fifty_two_week_low": 118.25,
+    "fifty_two_week_high": 243.37,
+    "trailing_eps": 9.31,
+    "book_value": 11.082,
+    "peg_ratio": 0.15,
+    "short_name": "NVIDIA Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 58,
+    "sector": "Technology",
+    "ticker": "NVDA"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "NVDA",
+    "available": false
+  }
+}
