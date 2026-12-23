@@ -1,0 +1,73 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+        "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+        "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1797981872
+      },
+      {
+        "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+        "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+        "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "category": "美股",
+        "published_ts": 1797979500
+      },
+      {
+        "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+        "description": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+        "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "category": "美股",
+        "published_ts": 1797974280
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+        "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+        "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1797883754
+      }
+    ],
+    "ticker": "NVDA"
+  },
+  "technical": {
+    "rsi": 42.57270550010107,
+    "macd_line": -9.831826666707173,
+    "macd_signal": -12.750091179700782,
+    "macd_histogram": 2.918264512993609,
+    "ma50": 170.34576705932616,
+    "volume_ratio": 0.7130261111406814,
+    "ticker": "NVDA"
+  },
+  "fundamentals": {
+    "pe_ratio": 14.493017,
+    "forward_pe": 8.117344,
+    "price_to_book": 12.1756,
+    "revenue_growth": 1.032,
+    "profit_margin": 0.62535,
+    "debt_to_equity": 14.517,
+    "target_mean_price": 231.21103,
+    "current_price": 134.93,
+    "fifty_two_week_low": 118.25,
+    "fifty_two_week_high": 243.37,
+    "trailing_eps": 9.31,
+    "book_value": 11.082,
+    "peg_ratio": 0.16,
+    "short_name": "NVIDIA Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 58,
+    "sector": "Technology",
+    "ticker": "NVDA"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "NVDA",
+    "available": false
+  }
+}
