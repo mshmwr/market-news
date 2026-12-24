@@ -1,0 +1,57 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+        "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798061832
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+        "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798045838
+      }
+    ],
+    "ticker": "NVDA"
+  },
+  "technical": {
+    "rsi": 47.4424473018131,
+    "macd_line": -7.5915488548809265,
+    "macd_signal": -11.066388162912062,
+    "macd_histogram": 3.474839308031136,
+    "ma50": 167.01652267456055,
+    "volume_ratio": 0.4438358279522534,
+    "ticker": "NVDA"
+  },
+  "fundamentals": {
+    "pe_ratio": 15.234157,
+    "forward_pe": 8.523114,
+    "price_to_book": 12.798232,
+    "revenue_growth": 1.032,
+    "profit_margin": 0.62535,
+    "debt_to_equity": 14.517,
+    "target_mean_price": 233.3939,
+    "current_price": 141.83,
+    "fifty_two_week_low": 118.25,
+    "fifty_two_week_high": 243.37,
+    "trailing_eps": 9.31,
+    "book_value": 11.082,
+    "peg_ratio": 0.16,
+    "short_name": "NVIDIA Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 59,
+    "sector": "Technology",
+    "ticker": "NVDA"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "NVDA",
+    "available": false
+  }
+}

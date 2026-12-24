@@ -1,0 +1,57 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+        "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798128719
+      },
+      {
+        "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+        "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "category": "宏觀",
+        "published_ts": 1797986186
+      }
+    ],
+    "ticker": "AMZN"
+  },
+  "technical": {
+    "rsi": 63.69558395102589,
+    "macd_line": 3.681787330021052,
+    "macd_signal": 1.3642511959019952,
+    "macd_histogram": 2.317536134119057,
+    "ma50": 257.6981985473633,
+    "volume_ratio": 0.3476697180782353,
+    "ticker": "AMZN"
+  },
+  "fundamentals": {
+    "pe_ratio": 22.203238,
+    "forward_pe": 25.084734,
+    "price_to_book": 4.8312984,
+    "revenue_growth": 0.121,
+    "profit_margin": 0.16900998,
+    "debt_to_equity": 49.681,
+    "target_mean_price": 327.2036,
+    "current_price": 274.21,
+    "fifty_two_week_low": 196.0,
+    "fifty_two_week_high": 287.2,
+    "trailing_eps": 12.35,
+    "book_value": 56.757,
+    "peg_ratio": 0.59,
+    "short_name": "Amazon.com, Inc.",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 61,
+    "sector": "Consumer Cyclical",
+    "ticker": "AMZN"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "AMZN",
+    "available": false
+  }
+}
