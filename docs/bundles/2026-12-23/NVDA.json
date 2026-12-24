@@ -2,61 +2,61 @@
   "news": {
     "articles": [
       {
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "description": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+        "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798061832
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+        "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798045838
+      },
+      {
+        "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+        "description": "The chip giant has been given the nickname the \"central bank of AI.\"",
+        "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798015575
+      },
+      {
         "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
         "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
         "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
         "source": "CNBC",
         "category": "美股",
         "published_ts": 1797981872
-      },
-      {
-        "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-        "description": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-        "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "category": "美股",
-        "published_ts": 1797979500
-      },
-      {
-        "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-        "description": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
-        "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "category": "美股",
-        "published_ts": 1797974280
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-        "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-        "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-        "source": "CNBC",
-        "category": "美股",
-        "published_ts": 1797883754
       }
     ],
     "ticker": "NVDA"
   },
   "technical": {
-    "rsi": 42.57270550010107,
-    "macd_line": -9.831826666707173,
-    "macd_signal": -12.750091179700782,
-    "macd_histogram": 2.918264512993609,
-    "ma50": 170.34576705932616,
-    "volume_ratio": 0.7130261111406814,
+    "rsi": 45.90008977055243,
+    "macd_line": -9.362707430446847,
+    "macd_signal": -12.65619234663119,
+    "macd_histogram": 3.293484916184344,
+    "ma50": 170.46336715698243,
+    "volume_ratio": 0.6909475917771294,
     "ticker": "NVDA"
   },
   "fundamentals": {
-    "pe_ratio": 14.493017,
-    "forward_pe": 8.117344,
-    "price_to_book": 12.1756,
+    "pe_ratio": 15.856981,
+    "forward_pe": 8.471084,
+    "price_to_book": 12.70619,
     "revenue_growth": 1.032,
     "profit_margin": 0.62535,
     "debt_to_equity": 14.517,
     "target_mean_price": 231.21103,
-    "current_price": 134.93,
+    "current_price": 140.81,
     "fifty_two_week_low": 118.25,
     "fifty_two_week_high": 243.37,
-    "trailing_eps": 9.31,
+    "trailing_eps": 8.88,
     "book_value": 11.082,
     "peg_ratio": 0.16,
     "short_name": "NVIDIA Corporation",

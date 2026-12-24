@@ -2,34 +2,50 @@
   "news": {
     "articles": [
       {
-        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "description": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-        "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+        "description": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+        "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "category": "美股",
+        "published_ts": 1798059840
+      },
+      {
+        "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+        "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "category": "宏觀",
+        "published_ts": 1797986186
+      },
+      {
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+        "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
         "source": "CNBC",
         "category": "美股",
-        "published_ts": 1797899525
+        "published_ts": 1797983811
       }
     ],
     "ticker": "AMZN"
   },
   "technical": {
-    "rsi": 62.76265156231554,
-    "macd_line": 2.1118964707482064,
-    "macd_signal": 0.23846405342654667,
-    "macd_histogram": 1.8734324173216597,
-    "ma50": 257.0023986816406,
-    "volume_ratio": 0.926599932562901,
+    "rsi": 63.011232728184794,
+    "macd_line": 2.1445942099942386,
+    "macd_signal": 0.2449920320288777,
+    "macd_histogram": 1.899602177965361,
+    "ma50": 257.01059875488284,
+    "volume_ratio": 0.5388899252670223,
     "ticker": "AMZN"
   },
   "fundamentals": {
-    "pe_ratio": 22.055779,
-    "forward_pe": 24.95849,
-    "price_to_book": 4.806984,
+    "pe_ratio": 22.088924,
+    "forward_pe": 24.995996,
+    "price_to_book": 4.8142076,
     "revenue_growth": 0.121,
     "profit_margin": 0.16900998,
     "debt_to_equity": 49.681,
     "target_mean_price": 327.2036,
-    "current_price": 272.83,
+    "current_price": 273.24,
     "fifty_two_week_low": 196.0,
     "fifty_two_week_high": 287.2,
     "trailing_eps": 12.37,

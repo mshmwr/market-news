@@ -1,26 +1,35 @@
 {
   "news": {
-    "articles": [],
+    "articles": [
+      {
+        "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+        "description": "The artificial-intelligence company has returned to a $2 trillion valuation",
+        "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "category": "美股",
+        "published_ts": 1798062240
+      }
+    ],
     "ticker": "INTC"
   },
   "technical": {
-    "rsi": 46.005449559116634,
-    "macd_line": -2.5138255391866835,
-    "macd_signal": -3.7361287528900053,
-    "macd_histogram": 1.2223032137033218,
-    "ma50": 66.60479995727539,
-    "volume_ratio": 0.868576179259253,
+    "rsi": 47.52660962211613,
+    "macd_line": -2.4236471511022657,
+    "macd_signal": -3.718047522053013,
+    "macd_histogram": 1.2944003709507474,
+    "ma50": 66.6273999786377,
+    "volume_ratio": 0.6453970429216189,
     "ticker": "INTC"
   },
   "fundamentals": {
     "pe_ratio": null,
-    "forward_pe": 31.699934,
-    "price_to_book": 2.627882,
+    "forward_pe": 32.329807,
+    "price_to_book": 2.6800978,
     "revenue_growth": 0.209,
     "profit_margin": -0.20089,
     "debt_to_equity": 38.108,
     "target_mean_price": 86.80952,
-    "current_price": 56.87,
+    "current_price": 58.0,
     "fifty_two_week_low": 34.95,
     "fifty_two_week_high": 142.35,
     "trailing_eps": -2.36,

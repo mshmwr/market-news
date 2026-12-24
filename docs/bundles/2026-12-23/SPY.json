@@ -1,26 +1,35 @@
 {
   "news": {
-    "articles": [],
+    "articles": [
+      {
+        "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+        "description": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+        "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798044033
+      }
+    ],
     "ticker": "SPY"
   },
   "technical": {
-    "rsi": 52.70295167236361,
-    "macd_line": -4.994079090272521,
-    "macd_signal": -8.31029726798032,
-    "macd_histogram": 3.3162181777077997,
-    "ma50": 737.8057727050781,
-    "volume_ratio": 0.7382463472332614,
+    "rsi": 55.20275800387681,
+    "macd_line": -4.536168892080582,
+    "macd_signal": -8.218690783536049,
+    "macd_histogram": 3.682521891455467,
+    "ma50": 737.9205725097656,
+    "volume_ratio": 0.607304854252018,
     "ticker": "SPY"
   },
   "fundamentals": {
-    "pe_ratio": 22.105698,
+    "pe_ratio": 22.279825,
     "forward_pe": null,
-    "price_to_book": 1.6977308,
+    "price_to_book": 1.7111039,
     "revenue_growth": null,
     "profit_margin": null,
     "debt_to_equity": null,
     "target_mean_price": null,
-    "current_price": 728.7,
+    "current_price": 734.44,
     "fifty_two_week_low": 629.28,
     "fifty_two_week_high": 781.62,
     "trailing_eps": null,

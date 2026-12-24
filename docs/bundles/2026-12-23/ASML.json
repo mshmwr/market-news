@@ -1,27 +1,36 @@
 {
   "news": {
-    "articles": [],
+    "articles": [
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "description": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+        "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798045838
+      }
+    ],
     "ticker": "ASML"
   },
   "technical": {
-    "rsi": 47.62951644247697,
-    "macd_line": -20.329078090809162,
-    "macd_signal": -39.914244681924444,
-    "macd_histogram": 19.585166591115282,
-    "ma50": 1451.3913134765626,
-    "volume_ratio": 0.8228023410893985,
+    "rsi": 48.918545235796685,
+    "macd_line": -19.13080782799966,
+    "macd_signal": -39.67345910714662,
+    "macd_histogram": 20.54265127914696,
+    "ma50": 1451.691513671875,
+    "volume_ratio": 0.6206764894661884,
     "ticker": "ASML"
   },
   "fundamentals": {
-    "pe_ratio": 33.31688,
-    "forward_pe": 21.089048,
-    "price_to_book": 1159.1761,
+    "pe_ratio": 33.687313,
+    "forward_pe": 21.323528,
+    "price_to_book": 1172.0645,
     "revenue_growth": 0.552,
     "profit_margin": 0.34135,
     "debt_to_equity": 8.897,
-    "target_mean_price": 1969.7687,
-    "current_price": 1350.0,
-    "fifty_two_week_low": 1055.69,
+    "target_mean_price": 1964.5116,
+    "current_price": 1365.01,
+    "fifty_two_week_low": 1057.44,
     "fifty_two_week_high": 1999.96,
     "trailing_eps": 40.52,
     "book_value": 1.1646203,

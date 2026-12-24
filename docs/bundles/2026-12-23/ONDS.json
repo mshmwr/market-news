@@ -1,35 +1,26 @@
 {
   "news": {
-    "articles": [
-      {
-        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "description": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-        "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-        "source": "CNBC",
-        "category": "美股",
-        "published_ts": 1797907712
-      }
-    ],
+    "articles": [],
     "ticker": "ONDS"
   },
   "technical": {
-    "rsi": 53.147455799863785,
-    "macd_line": -0.12963537213500853,
-    "macd_signal": -0.30421695904583507,
-    "macd_histogram": 0.17458158691082654,
-    "ma50": 5.044700002670288,
-    "volume_ratio": 1.0559836831222325,
+    "rsi": 53.0003972340731,
+    "macd_line": -0.13038473883213797,
+    "macd_signal": -0.304305372174716,
+    "macd_histogram": 0.173920633342578,
+    "ma50": 5.044499998092651,
+    "volume_ratio": 0.9349716000602365,
     "ticker": "ONDS"
   },
   "fundamentals": {
     "pe_ratio": null,
-    "forward_pe": -30.387096,
-    "price_to_book": 1.1742707,
+    "forward_pe": -30.322578,
+    "price_to_book": 1.1717775,
     "revenue_growth": 15.586,
     "profit_margin": 0.3393,
     "debt_to_equity": 2.649,
     "target_mean_price": 16.675,
-    "current_price": 4.71,
+    "current_price": 4.7,
     "fifty_two_week_low": 3.48,
     "fifty_two_week_high": 15.28,
     "trailing_eps": -0.14,
