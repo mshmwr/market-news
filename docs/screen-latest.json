@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "filters": {
     "top_n": 10,
     "min_upside_pct": 10.0,
@@ -18,7 +18,7 @@
       "upside_pct": 53.6,
       "week52_pos": 8.4,
       "relative_pe": 0.5,
-      "peg_ratio": 0.31,
+      "peg_ratio": 0.32,
       "score": 117.5,
       "reason": "分析師共識漲幅 +54%；近52週最低點（8%）；本益比低於產業均值 50%；PEG 0.3（成長價值兼具）；軟體應用龍頭。"
     },
@@ -59,9 +59,9 @@
       "market_cap": 99557015552,
       "upside_pct": 152.1,
       "week52_pos": 21.9,
-      "relative_pe": 0.21,
-      "score": 96.6,
-      "reason": "分析師共識漲幅 +152%；位於52週低點區（22%）；本益比低於產業均值 79%；電腦硬體大型股。"
+      "relative_pe": 0.2,
+      "score": 96.9,
+      "reason": "分析師共識漲幅 +152%；位於52週低點區（22%）；本益比低於產業均值 80%；電腦硬體大型股。"
     },
     {
       "ticker": "AMAT",
@@ -72,10 +72,10 @@
       "market_cap": 234186178560,
       "upside_pct": 81.4,
       "week52_pos": 8.6,
-      "relative_pe": 0.85,
-      "peg_ratio": 1.73,
-      "score": 93.6,
-      "reason": "分析師共識漲幅 +81%；近52週最低點（9%）；本益比低於產業均值 15%；半導體設備龍頭。"
+      "relative_pe": 0.84,
+      "peg_ratio": 1.62,
+      "score": 93.8,
+      "reason": "分析師共識漲幅 +81%；近52週最低點（9%）；本益比低於產業均值 16%；半導體設備龍頭。"
     },
     {
       "ticker": "GOOG",
@@ -86,10 +86,10 @@
       "market_cap": 3555424731136,
       "upside_pct": 34.6,
       "week52_pos": 22.5,
-      "relative_pe": 0.68,
-      "peg_ratio": 0.5,
-      "score": 92.2,
-      "reason": "分析師共識漲幅 +35%；位於52週低點區（22%）；本益比低於產業均值 32%；PEG 0.5（成長價值兼具）；網路搜尋與內容龍頭。"
+      "relative_pe": 0.69,
+      "peg_ratio": 0.51,
+      "score": 91.6,
+      "reason": "分析師共識漲幅 +35%；位於52週低點區（22%）；本益比低於產業均值 31%；PEG 0.5（成長價值兼具）；網路搜尋與內容龍頭。"
     },
     {
       "ticker": "ORCL",
@@ -101,23 +101,9 @@
       "upside_pct": 70.2,
       "week52_pos": 17.6,
       "relative_pe": 0.73,
-      "peg_ratio": 1.87,
+      "peg_ratio": 1.85,
       "score": 91.2,
       "reason": "分析師共識漲幅 +70%；位於52週低點區（18%）；本益比低於產業均值 27%；系統軟體龍頭。"
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc.",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "price": 292.91,
-      "market_cap": 3601035427840,
-      "upside_pct": 33.7,
-      "week52_pos": 22.7,
-      "relative_pe": 0.69,
-      "peg_ratio": 0.51,
-      "score": 90.8,
-      "reason": "分析師共識漲幅 +34%；位於52週低點區（23%）；本益比低於產業均值 31%；PEG 0.5（成長價值兼具）；網路搜尋與內容龍頭。"
     },
     {
       "ticker": "COF",
@@ -129,9 +115,23 @@
       "upside_pct": 43.9,
       "week52_pos": 9.8,
       "relative_pe": 0.75,
-      "peg_ratio": 1.42,
+      "peg_ratio": 1.44,
       "score": 90.5,
       "reason": "分析師共識漲幅 +44%；近52週最低點（10%）；本益比低於產業均值 25%；信用卡與支付龍頭。"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "price": 292.91,
+      "market_cap": 3601035427840,
+      "upside_pct": 33.7,
+      "week52_pos": 22.7,
+      "relative_pe": 0.7,
+      "peg_ratio": 0.51,
+      "score": 90.5,
+      "reason": "分析師共識漲幅 +34%；位於52週低點區（23%）；本益比低於產業均值 30%；PEG 0.5（成長價值兼具）；網路搜尋與內容龍頭。"
     },
     {
       "ticker": "CVS",
@@ -143,7 +143,7 @@
       "upside_pct": 35.8,
       "week52_pos": 26.5,
       "relative_pe": 0.42,
-      "peg_ratio": 1.08,
+      "peg_ratio": 1.1,
       "score": 82.2,
       "reason": "分析師共識漲幅 +36%；本益比低於產業均值 58%；健保計畫龍頭。"
     }

@@ -1,0 +1,40 @@
+{
+  "news": {
+    "articles": [],
+    "ticker": "AMZN"
+  },
+  "technical": {
+    "rsi": 63.69558395102589,
+    "macd_line": 3.681787330021052,
+    "macd_signal": 1.3642511959019952,
+    "macd_histogram": 2.317536134119057,
+    "ma50": 257.6981985473633,
+    "volume_ratio": 0.3476690078792397,
+    "ticker": "AMZN"
+  },
+  "fundamentals": {
+    "pe_ratio": 22.16734,
+    "forward_pe": 25.084734,
+    "price_to_book": 4.8312984,
+    "revenue_growth": 0.121,
+    "profit_margin": 0.16900998,
+    "debt_to_equity": 49.681,
+    "target_mean_price": 327.2036,
+    "current_price": 274.21,
+    "fifty_two_week_low": 196.0,
+    "fifty_two_week_high": 287.2,
+    "trailing_eps": 12.37,
+    "book_value": 56.757,
+    "peg_ratio": 0.6,
+    "short_name": "Amazon.com, Inc.",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 61,
+    "sector": "Consumer Cyclical",
+    "ticker": "AMZN"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "AMZN",
+    "available": false
+  }
+}
