@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T23:27:02Z",
+  "generated_at": "2026-12-27T23:32:38Z",
   "signals": [
     {
       "signal": "BUY",
       "confidence": 85,
-      "rationale": "The bull case wins decisively due to exceptional earnings growth, incredible valuation discounts with a forward PE of 8.52, and a massive 64.6% upside.",
-      "rationale_zh": "由於極佳的盈餘成長、前瞻PE僅8.52的極具吸引力估值，以及高達64.6%的潛在漲幅，多方論點壓倒性勝出。",
+      "rationale": "The overwhelmingly low valuation metrics including a forward PE of 8.52 and PEG of 0.16 vastly outweigh the technical headwinds, presenting a compelling asymmetric buying opportunity.",
+      "rationale_zh": "極低的估值指標（包含 8.52 的 forward PE 以及 0.16 的 PEG）遠遠大於技術面的阻力，呈現出極具吸引力的不對稱買入機會。",
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "bull_case": "Nvidia trades at an extremely low forward PE of 8.52 and a PEG ratio of 0.16, accompanied by a massive revenue growth of 103.2% and a profit margin of 62.53%. Strong analyst backing yields an upside of 64.6% to the target mean price of 233.39.",
-      "bear_case": "The stock sits near its 52-week low position at 18.8% with negative MACD lines indicating lingering technical pressure. Geopolitical headwinds and regulatory scrutiny on chip exports to China pose significant risk.",
+      "bull_case": "Nvidia trades at an exceptionally low forward PE of 8.5231 and a bargain peg_ratio of 0.16, alongside massive revenue_growth of 1.032 and a profit_margin of 0.6253. With an upside_pct of 64.6 and consensus target_mean_price of 233.3939, institutional buyers are recognizing the stock is too cheap to ignore.",
+      "bear_case": "The weekly technical position sits at a depressed week52_position_pct of 18.8 with a negative MACD line of -7.5915, reflecting persistent downward momentum. Furthermore, regulatory pushback and potential geopolitical friction involving chip export limits create near-term earnings risk.",
       "sources": [
         {
           "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -63,12 +63,12 @@
     {
       "signal": "SELL",
       "confidence": 90,
-      "rationale": "The bear case easily dominates because the extraordinarily high PE of 437.24 and negative revenue growth make the current price entirely unjustifiable.",
-      "rationale_zh": "由於高達437.24的極端PE以及負營收成長無法支撐目前股價，空方論點輕鬆勝出。",
+      "rationale": "An extreme PE ratio of 432.44 combined with a negative revenue growth of -0.2% and a prohibitive PEG ratio of 38.79 makes the bear case insurmountable.",
+      "rationale_zh": "高達 432.44 的 PE、-0.2% 的負營收成長率，以及高達 38.79 的禁忌級 PEG，使得看空論點無懈可擊。",
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "bull_case": "Tesla holds strong analyst support with a target mean price of 407.37 and positive momentum with a RSI of 55.28 and bullish MACD histogram of 2.65.",
-      "bear_case": "The valuation is extraordinarily stretched with a trailing PE of 437.24 and a forward PE of 181.76, combined with negative revenue growth of -0.2% and a razor-thin profit margin of 3.11%.",
+      "bull_case": "Tesla holds a healthy RSI of 55.2751 and positive MACD histogram of 2.6534, backed by a strong analyst recommendation_key of buy. The stock trades near its 52-week position midpoint at 55.9% with a target_mean_price of 407.3733.",
+      "bear_case": "Tesla exhibits extreme overvaluation with a sky-high pe_ratio of 432.4395, forward PE of 182.159, and an indefensible peg_ratio of 38.79. Revenue growth is stagnant at -0.002 while profit margin is razor-thin at 0.0311.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -80,8 +80,8 @@
         "volume_ratio": 0.4075724388055728
       },
       "fundamentals_data": {
-        "pe_ratio": 437.24445,
-        "forward_pe": 181.76527,
+        "pe_ratio": 432.43954,
+        "forward_pe": 182.15903,
         "price_to_book": 17.42164,
         "revenue_growth": -0.002,
         "profit_margin": 0.031070001,
@@ -90,7 +90,7 @@
         "current_price": 393.52,
         "fifty_two_week_low": 297.38,
         "fifty_two_week_high": 469.4,
-        "trailing_eps": 0.9,
+        "trailing_eps": 0.91,
         "book_value": 22.588,
         "peg_ratio": 38.79,
         "short_name": "Tesla, Inc.",
@@ -101,35 +101,29 @@
       "undervaluation_data": {
         "upside_pct": 3.5,
         "week52_position_pct": 55.9,
-        "graham_number": 21.39,
-        "price_vs_graham_pct": 1740.0,
-        "relative_pe": 21.86,
+        "graham_number": 21.51,
+        "price_vs_graham_pct": 1729.9,
+        "relative_pe": 21.62,
         "sector_pe_avg": 20.0,
         "peg_ratio": 38.79
       }
     },
     {
-      "signal": "SELL",
-      "confidence": 80,
-      "rationale": "The bear case wins clearly because a rich valuation and only 1.3% remaining upside offer poor reward for the risk.",
-      "rationale_zh": "由於高昂的估值且僅剩1.3%的漲幅空間，風險報酬比不佳，空方論點勝出。",
+      "signal": "HOLD",
+      "confidence": 65,
+      "rationale": "Stellar profitability and strong technical momentum are neutralized by a premium valuation and virtually zero remaining upside to consensus targets.",
+      "rationale_zh": "優異的獲利能力與強勁的技術動能，被偏高的估值以及幾乎為零的剩餘上漲空間所抵消。",
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "bull_case": "Apple maintains strong fundamental health with a robust profit margin of 27.6% and positive analyst price targets averaging 350.33.",
-      "bear_case": "Valuation is quite rich with a trailing PE of 38.49, forward PE of 32.69, and a high debt-to-equity ratio of 84.29, leaving a meager 1.3% upside.",
-      "sources": [
-        {
-          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-          "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-          "published_ts": 1798128719
-        }
-      ],
+      "bull_case": "Apple maintains world-class profitability with a profit_margin of 0.276 and steady revenue_growth of 0.117. RSI is healthy at 53.0843 and the stock trades near its highs at an 87.1% week52_position_pct.",
+      "bear_case": "The stock trades at a demanding pe_ratio of 38.4933 and forward_pe of 32.6938, with an upside_pct of only 1.3 relative to the current price of 345.67. Debt-to-equity is elevated at 84.286.",
+      "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 53.08429570188479,
-        "macd_line": -1.9797245453301002,
-        "macd_signal": -2.3963550782599006,
-        "macd_histogram": 0.41663053292980035,
+        "rsi": 53.084295693024906,
+        "macd_line": -1.9797245466747881,
+        "macd_signal": -2.3963550802377065,
+        "macd_histogram": 0.41663053356291835,
         "ma50": 345.58386657714846,
         "volume_ratio": 0.2995234112482451
       },
@@ -164,25 +158,25 @@
     },
     {
       "signal": "BUY",
-      "confidence": 85,
-      "rationale": "The bull case wins overwhelmingly due to a low PE of 15.31, high profit margins, and a compelling 33.7% upside.",
-      "rationale_zh": "憑藉15.31的低PE、高利潤率以及33.7%的吸引人漲幅，多方論點壓倒性勝出。",
+      "confidence": 80,
+      "rationale": "An attractive PE of 15.3, robust 50% profit margins, and a low PEG ratio of 0.51 make Alphabet a compelling buy despite soft near-term technicals.",
+      "rationale_zh": "具有吸引力的 15.3 PE、高達 50% 的強勁利潤率以及 0.51 的低 PEG，使 Alphabet 成為引人注目的買進標的。",
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
-      "bull_case": "Alphabet presents an exceptionally attractive entry with a trailing PE of just 15.31, strong revenue growth of 24.7%, and a 50.03% profit margin. Analysts project a 33.7% upside.",
-      "bear_case": "The stock sits at a relatively low 52-week position of 22.7% and exhibits a negative MACD line of -1.25.",
+      "bull_case": "Alphabet presents an exceptional value proposition with a low pe_ratio of 15.2956, strong revenue_growth of 0.247, and a massive profit_margin of 0.5003. The peg_ratio is highly attractive at 0.51 with an upside_pct of 33.7.",
+      "bear_case": "The stock trades at a week52_position_pct of 22.7 with a negative MACD line of -1.2472, reflecting sluggish intermediate price action. Forward PE is slightly higher at 18.9385.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 56.0205625314476,
-        "macd_line": -1.247220226326192,
-        "macd_signal": -4.265678644757522,
-        "macd_histogram": 3.0184584184313303,
+        "rsi": 56.02056257147834,
+        "macd_line": -1.2472202173919982,
+        "macd_signal": -4.265678631655696,
+        "macd_histogram": 3.018458414263698,
         "ma50": 292.4583978271484,
         "volume_ratio": 0.3872355588710826
       },
       "fundamentals_data": {
-        "pe_ratio": 15.311553,
+        "pe_ratio": 15.295562,
         "forward_pe": 18.938486,
         "price_to_book": 5.460053,
         "revenue_growth": 0.247,
@@ -192,7 +186,7 @@
         "current_price": 292.91,
         "fifty_two_week_low": 259.0,
         "fifty_two_week_high": 408.61,
-        "trailing_eps": 19.13,
+        "trailing_eps": 19.15,
         "book_value": 53.646,
         "peg_ratio": 0.51,
         "short_name": "Alphabet Inc.",
@@ -203,8 +197,8 @@
       "undervaluation_data": {
         "upside_pct": 33.7,
         "week52_position_pct": 22.7,
-        "graham_number": 151.96,
-        "price_vs_graham_pct": 92.8,
+        "graham_number": 152.04,
+        "price_vs_graham_pct": 92.7,
         "relative_pe": 0.7,
         "sector_pe_avg": 22.0,
         "peg_ratio": 0.51
@@ -213,12 +207,12 @@
     {
       "signal": "BUY",
       "confidence": 85,
-      "rationale": "The bull case wins decisively based on exceptional earnings quality, high growth, and a massive 70.1% upside.",
-      "rationale_zh": "基於卓越的盈餘品質、高成長以及高達70.1%的潛在漲幅，多方論點決定性勝出。",
+      "rationale": "A compelling forward PE of 14.86, 51% profit margins, and 70% implied upside heavily outweigh temporary technical weakness.",
+      "rationale_zh": "極具吸引力的 14.86 forward PE、51% 的利潤率以及 70% 的潛在上漲空間，大大超越了暫時的技術面弱勢。",
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufactur",
-      "bull_case": "Taiwan Semiconductor features staggering profitability with a 51.12% profit margin, 50.9% revenue growth, and an attractive forward PE of 14.86, pointing to a 70.1% upside.",
-      "bear_case": "The price-to-book ratio is elevated at 66.87 and the stock trades at 26.2% of its 52-week range with a negative MACD line.",
+      "bull_case": "Taiwan Semiconductor presents a powerhouse bull case with a forward_pe of 14.8609, stellar revenue_growth of 0.509, and a massive profit_margin of 0.5112. Upside_pct is highly attractive at 70.1 toward a target of 592.093.",
+      "bear_case": "Price-to-book is elevated at 66.8655 and the stock sits at a week52_position_pct of 26.2 with a negative MACD line of -7.3095, reflecting ongoing correction pressure.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -261,21 +255,21 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "A low relative position is balanced against persistent negative MACD momentum.",
-      "rationale_zh": "相對低檔的位置與持續為負的MACD動能相互平衡。",
+      "rationale": "Improving MACD momentum is balanced by a depressed position relative to its 52-week high.",
+      "rationale_zh": "改善的 MACD 動能與相對於 52 週高點處於低檔的位置相互平衡。",
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "bull_case": "Bitcoin trades at a discounted 52-week position of 14.7% with a positive MACD histogram of 1192.11, suggesting potential accumulation.",
-      "bear_case": "The MACD line remains deeply negative at -2034.80, indicating ongoing macro volatility and downside pressure.",
+      "bull_case": "Bitcoin shows positive MACD histogram of 1151.1838, indicating building bullish momentum after recovering from lower ranges.",
+      "bear_case": "The week52_position_pct sits low at 14.3, reflecting a steep correction from its 52-week high of 97860.6.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 47.58426720754524,
-        "macd_line": -2034.802036001107,
-        "macd_signal": -3226.9128668182875,
-        "macd_histogram": 1192.1108308171806,
-        "ma50": 56074.474921875,
-        "volume_ratio": 0.5908210395634966
+        "rsi": 47.002931785835564,
+        "macd_line": -1787.0067869201957,
+        "macd_signal": -2938.1905992668717,
+        "macd_histogram": 1151.183812346676,
+        "ma50": 55541.10703125,
+        "volume_ratio": 0.6321475019271698
       },
       "fundamentals_data": {
         "pe_ratio": null,
@@ -285,7 +279,7 @@
         "profit_margin": null,
         "debt_to_equity": null,
         "target_mean_price": null,
-        "current_price": 49253.77,
+        "current_price": 49021.13,
         "fifty_two_week_low": 40863.93,
         "fifty_two_week_high": 97860.6,
         "trailing_eps": null,
@@ -297,18 +291,18 @@
         "sector": null
       },
       "undervaluation_data": {
-        "week52_position_pct": 14.7
+        "week52_position_pct": 14.3
       }
     },
     {
       "signal": "HOLD",
       "confidence": 55,
-      "rationale": "Healthy ETF momentum and stable positioning are moderated by a slightly elevated PE ratio.",
-      "rationale_zh": "健康的ETF動能與穩健的部位，受到微幅偏高的PE比率所調節。",
+      "rationale": "Solid macro technical strength is tempered by moderate valuation levels and political headline risks.",
+      "rationale_zh": "穩健的宏觀技術強度被適度的估值水準與政治頭條風險所調節。",
       "ticker": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "bull_case": "SPY demonstrates a solid technical setup with an RSI of 57.49 and a positive MACD histogram of 4.70, trading comfortably at 72.8% of its 52-week range.",
-      "bear_case": "The PE ratio of 22.46 is relatively elevated and the MACD line sits in negative territory at -1.42.",
+      "bull_case": "SPY maintains solid technical strength with an RSI of 57.4933 and a healthy week52_position_pct of 72.8, supported by broad macroeconomic resilience.",
+      "bear_case": "Price-to-book stands at 1.7246 with a PE ratio of 22.4555, while political scrutiny surrounding related crypto investments introduces policy uncertainty.",
       "sources": [
         {
           "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -318,10 +312,10 @@
       ],
       "social_posts": [],
       "technical_data": {
-        "rsi": 57.49333775042736,
-        "macd_line": -1.4237056779445538,
-        "macd_signal": -6.1269046825712525,
-        "macd_histogram": 4.703199004626699,
+        "rsi": 57.49333775941671,
+        "macd_line": -1.423705629264532,
+        "macd_signal": -6.1269046111509615,
+        "macd_histogram": 4.7031989818864295,
         "ma50": 736.44755859375,
         "volume_ratio": 0.5360104853012801
       },
@@ -351,19 +345,19 @@
     {
       "signal": "HOLD",
       "confidence": 55,
-      "rationale": "Strong technology leadership and momentum are balanced against a moderately high valuation.",
-      "rationale_zh": "強大的科技股領導地位與動能，被偏高的估值所平衡。",
+      "rationale": "Strong tech-driven momentum is balanced by a moderately high index PE ratio and mid-range positioning.",
+      "rationale_zh": "強勁的科技驅動動能被中等偏高的指數 PE 與中段區間的位置所平衡。",
       "ticker": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "bull_case": "QQQ exhibits strong technical momentum with a positive MACD histogram of 5.97 and an RSI of 56.88, reflecting solid tech-sector strength.",
-      "bear_case": "The PE ratio stands at 25.57, representing a full valuation relative to historical market averages.",
+      "bull_case": "QQQ demonstrates solid bullish technicals with an RSI of 56.8763 and a positive MACD histogram of 5.9735, reflecting strong technology sector leadership.",
+      "bear_case": "The ETF trades at a week52_position_pct of 60.4 with a PE ratio of 25.5718, leaving it vulnerable to any rotation out of mega-cap tech.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 56.876258263915844,
-        "macd_line": 1.5390871620585358,
-        "macd_signal": -4.434449632271583,
-        "macd_histogram": 5.973536794330119,
+        "rsi": 56.876258258902205,
+        "macd_line": 1.5390871437809892,
+        "macd_signal": -4.434449659128091,
+        "macd_histogram": 5.97353680290908,
         "ma50": 671.7640905761718,
         "volume_ratio": 0.41682902156039076
       },
@@ -393,19 +387,19 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "An appealing range position is offset by low trading volume and negative trend lines.",
-      "rationale_zh": "具吸引力的區間位置被低成交量與負面的趨勢線所抵銷。",
+      "rationale": "Technical stabilization is offset by weak positioning relative to its 52-week high.",
+      "rationale_zh": "技術面回穩被相對於 52 週高點偏弱的位階所抵消。",
       "ticker": "SOXX",
       "name": "iShares PHLX SOX Semiconductor ",
-      "bull_case": "SOXX trades at an attractive 35.0% of its 52-week range with a positive MACD histogram of 1.84, offering exposure to recovering semiconductor demand.",
-      "bear_case": "The MACD line is negative at -0.61 and volume is exceptionally low with a ratio of 0.30.",
+      "bull_case": "SOXX holds a stable RSI of 50.3256 with a positive MACD histogram of 1.8398, indicating stabilization within the semiconductor space.",
+      "bear_case": "Week52 position is depressed at 35.0%, remaining well below its high of 218.65 as cyclical chip demand faces varied sentiment.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 50.32557386651277,
-        "macd_line": -0.6121804413207315,
-        "macd_signal": -2.451961064110935,
-        "macd_histogram": 1.8397806227902036,
+        "rsi": 50.32557386108985,
+        "macd_line": -0.6121804471427765,
+        "macd_signal": -2.451961072666157,
+        "macd_histogram": 1.8397806255233804,
         "ma50": 146.29542678833008,
         "volume_ratio": 0.30474935781381174
       },
@@ -434,13 +428,13 @@
     },
     {
       "signal": "HOLD",
-      "confidence": 55,
-      "rationale": "Strong momentum metrics are balanced by a high range position and lingering negative MACD lines.",
-      "rationale_zh": "強勁的動能指標被高區間位置與揮之不去的負MACD線所平衡。",
+      "confidence": 50,
+      "rationale": "Strong technical momentum is counterbalanced by subdued trading volume and rich index valuations.",
+      "rationale_zh": "強勁的技術動能被低迷的成交量與偏高的指數估值所抗衡。",
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "bull_case": "The S&P 500 shows robust technical momentum with a large positive MACD histogram of 47.09 and an RSI of 57.07.",
-      "bear_case": "The index rests near the upper bounds of its 52-week range at 72.9% with a negative MACD line.",
+      "bull_case": "The S&P 500 exhibits robust technical momentum with an RSI of 57.0659 and a large positive MACD histogram of 47.092, trading near 72.9% of its yearly range.",
+      "bear_case": "Index valuation is elevated and volume ratios remain subdued at 0.3865, pointing to low conviction during the advance.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -477,12 +471,12 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "Low market fear is balanced against the risk of an unexpected volatility rebound.",
-      "rationale_zh": "市場恐慌度低，但同時面臨未預期波動反彈的風險。",
+      "rationale": "Low market volatility supports equities, but extreme complacency leaves the index vulnerable to sudden spikes.",
+      "rationale_zh": "低市場波動率有利於股市，但極度的樂觀使指數容易受到突發暴衝的影響。",
       "ticker": "^VIX",
       "name": "CBOE Volatility Index",
-      "bull_case": "The volatility index sits low at 14.82, near its 52-week low of 13.80 (3.9% position), reflecting a calm market environment favorable for equities.",
-      "bear_case": "An RSI of 38.47 and negative MACD histogram indicate that complacency is high and a volatility spike could occur unexpectedly.",
+      "bull_case": "The VIX trades at a low level of 14.82 near its 52-week low position of 3.9%, reflecting extreme market complacency and favorable conditions for equity bulls.",
+      "bear_case": "An RSI of 38.4739 and negative MACD histogram of -1.0072 signal potential volatility mean-reversion if macro shocks emerge.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -519,12 +513,12 @@
     {
       "signal": "HOLD",
       "confidence": 55,
-      "rationale": "Both arguments balance out as the high percentage upside and revenue growth are offset by persistent unprofitability and negative forward earnings.",
-      "rationale_zh": "由於高潛在漲幅與營收成長被持續的虧損與負前瞻PE所抵銷，雙方論點勢均力敵。",
+      "rationale": "The high upside potential and revenue growth are balanced by persistent unprofitability and negative forward earnings, justifying a neutral hold stance.",
+      "rationale_zh": "高上漲潛力與營收成長被持續的虧損及負的預期盈餘所抵銷，因此採取中立的觀望態度。",
       "ticker": "LWLG",
       "name": "Lightwave Logic, Inc.",
-      "bull_case": "Lightwave Logic shows healthy revenue growth of 28.6% and a high upside potential of 97.4% to the target mean price of 6.0.",
-      "bear_case": "The company suffers from a negative forward PE of -15.2 and zero profit margin alongside negative trailing EPS of -0.08, showing continued unprofitability.",
+      "bull_case": "Lightwave Logic demonstrates solid revenue_growth of 0.286 and offers an enormous upside_pct of 97.4 toward the analyst target_mean_price of 6.0. The stock is heavily depressed at a week52_position_pct of 3.9, offering deep recovery potential.",
+      "bear_case": "The company produces zero profit margin and features a negative forward_pe of -15.2, reflecting persistent unprofitability and ongoing cash burn. Trailing EPS is negative at -0.08 and volume ratio remains muted at 0.2828.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -562,12 +556,12 @@
     {
       "signal": "BUY",
       "confidence": 90,
-      "rationale": "The bull case overwhelmingly wins thanks to a stellar forward PE of 2.47, triple-digit revenue growth, and a massive 152.1% upside.",
-      "rationale_zh": "受惠於2.47的前瞻PE、三位數的營收成長以及152.1%的巨大潛在漲幅，多方論點壓倒性勝出。",
+      "rationale": "Unmatched fundamentals including a PE of 5.85, forward PE of 2.48, and 377% revenue growth completely overshadow minor technical lag.",
+      "rationale_zh": "無與倫比的基本面（包含 5.85 的 PE、2.48 的 forward PE 以及 377% 的營收成長）完全掩蓋了微小的技術面落後。",
       "ticker": "SNDK",
       "name": "Sandisk Corporation",
-      "bull_case": "Sandisk presents an outstanding buying opportunity with a trailing PE of 5.59, forward PE of 2.47, and staggering revenue growth of 377.9%. Analysts project a massive 152.1% upside to the target mean price of 220.45.",
-      "bear_case": "The stock trades at a weak 52-week position of 21.9% with a negative MACD line and a volume ratio of 0.47 indicating muted near-term accumulation.",
+      "bull_case": "Sandisk presents an extraordinary bull case featuring an astonishing revenue_growth of 3.779 and a high profit_margin of 0.6704. Valuation is exceptionally attractive with a pe_ratio of 5.8502, forward_pe of 2.4764, peg_ratio of 0.09, and an upside_pct of 152.1.",
+      "bear_case": "The stock trades at a week52_position_pct of 21.9 with a negative MACD line of -6.509, showing that broader momentum has yet to confirm the fundamental strength. Price-to-book stands at an elevated 5.5562 relative to historical norms.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -579,7 +573,7 @@
         "volume_ratio": 0.472375044593359
       },
       "fundamentals_data": {
-        "pe_ratio": 5.5920715,
+        "pe_ratio": 5.8501673,
         "forward_pe": 2.476396,
         "price_to_book": 5.5561905,
         "revenue_growth": 3.779,
@@ -589,7 +583,7 @@
         "current_price": 87.46,
         "fifty_two_week_low": 29.405,
         "fifty_two_week_high": 294.29874,
-        "trailing_eps": 15.64,
+        "trailing_eps": 14.95,
         "book_value": 15.741,
         "peg_ratio": null,
         "short_name": "Sandisk Corporation",
@@ -600,21 +594,21 @@
       "undervaluation_data": {
         "upside_pct": 152.1,
         "week52_position_pct": 21.9,
-        "graham_number": 74.43,
-        "price_vs_graham_pct": 17.5,
-        "relative_pe": 0.2,
+        "graham_number": 72.77,
+        "price_vs_graham_pct": 20.2,
+        "relative_pe": 0.21,
         "sector_pe_avg": 28.0
       }
     },
     {
       "signal": "HOLD",
-      "confidence": 55,
-      "rationale": "The trade-off between explosive revenue growth and severe unprofitability keeps the decision balanced.",
-      "rationale_zh": "爆發性的營收成長與嚴重的虧損互相抵銷，使得決策呈現中立。",
+      "confidence": 50,
+      "rationale": "Rapid revenue growth and positive momentum are offset by severe bottom-line losses and negative profit margins.",
+      "rationale_zh": "快速的營收成長與正向動能被嚴重的淨利虧損與負利潤率所抵銷。",
       "ticker": "LITE",
       "name": "Lumentum Holdings Inc.",
-      "bull_case": "Lumentum exhibits phenomenal revenue growth of 136.5% and a strong upside of 62.4% toward the target mean price of 1027.07, supported by a positive MACD histogram of 13.06.",
-      "bear_case": "The company registers a deeply negative profit margin of -1.76 and a trailing EPS of -90.42, signaling severe ongoing losses.",
+      "bull_case": "Lumentum showcases stellar revenue_growth of 1.365 and strong upside_pct of 62.4 toward the target_mean_price of 1027.074. Positive MACD histogram of 13.0629 points to expanding bullish momentum.",
+      "bear_case": "The company suffers from a deeply negative profit_margin of -1.7578 and negative trailing_eps of -88.57, highlighting significant operational headwinds. Debt-to-equity of 31.278 adds balance sheet risk.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -627,7 +621,7 @@
       },
       "fundamentals_data": {
         "pe_ratio": null,
-        "forward_pe": 15.770445,
+        "forward_pe": 15.744595,
         "price_to_book": 12.528829,
         "revenue_growth": 1.365,
         "profit_margin": -1.75777,
@@ -636,7 +630,7 @@
         "current_price": 632.33,
         "fifty_two_week_low": 317.44,
         "fifty_two_week_high": 1143.0,
-        "trailing_eps": -90.42,
+        "trailing_eps": -88.57,
         "book_value": 50.47,
         "peg_ratio": null,
         "short_name": "Lumentum Holdings Inc.",
@@ -651,13 +645,13 @@
     },
     {
       "signal": "HOLD",
-      "confidence": 60,
-      "rationale": "Strong profit margins and momentum are heavily tempered by an extreme valuation, resulting in a neutral hold.",
-      "rationale_zh": "強勁的利潤率與動能被極高的估值嚴重壓抑，因此維持中立持有。",
+      "confidence": 55,
+      "rationale": "While fundamental performance and momentum are top-tier, the triple-digit PE ratio and minimal remaining upside restrict further immediate gains.",
+      "rationale_zh": "雖然基本面表現與動能均屬頂尖，但三位數的 PE 比率與微幅的剩餘上漲空間限制了進一步的短期漲幅。",
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "bull_case": "Palantir commands robust fundamental momentum with 95.9% revenue growth and a strong profit margin of 50.34%, pushing near its 52-week high at a position of 95.5%.",
-      "bear_case": "Valuation is exceptionally expensive with a trailing PE of 136.95, forward PE of 81.12, and price-to-book ratio of 44.66, leaving only 8.0% upside to the target price.",
+      "bull_case": "Palantir exhibits remarkable revenue_growth of 0.959 alongside a robust profit_margin of 0.5034, underlining its dominant software positioning. RSI sits strong at 68.7393 with a positive MACD histogram of 3.2081, pushing near 52-week highs at 95.5% position.",
+      "bear_case": "Palantir is excessively overvalued with a pe_ratio of 139.7047, forward_pe of 81.795, and a steep price_to_book of 44.6599. The upside_pct is narrow at only 8.0% relative to the current price of 208.16.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -669,8 +663,8 @@
         "volume_ratio": 0.4004353481068306
       },
       "fundamentals_data": {
-        "pe_ratio": 136.94737,
-        "forward_pe": 81.11763,
+        "pe_ratio": 139.7047,
+        "forward_pe": 81.79497,
         "price_to_book": 44.659946,
         "revenue_growth": 0.959,
         "profit_margin": 0.50343,
@@ -679,7 +673,7 @@
         "current_price": 208.16,
         "fifty_two_week_low": 106.37,
         "fifty_two_week_high": 212.94,
-        "trailing_eps": 1.52,
+        "trailing_eps": 1.49,
         "book_value": 4.661,
         "peg_ratio": 1.41,
         "short_name": "Palantir Technologies Inc.",
@@ -690,42 +684,27 @@
       "undervaluation_data": {
         "upside_pct": 8.0,
         "week52_position_pct": 95.5,
-        "graham_number": 12.63,
-        "price_vs_graham_pct": 1548.7,
-        "relative_pe": 4.89,
+        "graham_number": 12.5,
+        "price_vs_graham_pct": 1565.2,
+        "relative_pe": 4.99,
         "sector_pe_avg": 28.0,
         "peg_ratio": 1.41
       }
     },
     {
       "signal": "BUY",
-      "confidence": 85,
-      "rationale": "The bull case easily wins on the back of extraordinary revenue growth, massive margins, and a cheap forward PE of 3.69.",
-      "rationale_zh": "憑藉非凡的營收成長、巨大的利潤率以及3.69的便宜前瞻PE，多方論點輕易勝出。",
+      "confidence": 90,
+      "rationale": "An ultra-low forward PE of 3.69 paired with nearly 366% revenue growth provides an undeniable margin of safety and upside.",
+      "rationale_zh": "極低的 3.69 forward PE 搭配近 366% 的營收成長，提供了無可否認的安全邊際與上漲空間。",
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "bull_case": "Micron Technology demonstrates immense fundamental strength with 366.3% revenue growth, a 69.31% profit margin, and an ultra-low forward PE of 3.69 alongside an upside of 69.3%.",
-      "bear_case": "The volume ratio sits low at 0.41 and the stock occupies 49.3% of its 52-week range, indicating a lack of immediate buying catalyst.",
+      "bull_case": "Micron delivers staggering revenue_growth of 3.663 and an exceptional profit_margin of 0.6931, supported by a dirt-cheap forward_pe of 3.6949 and a peg_ratio of 0.09. Upside_pct is highly compelling at 69.3 with a consensus price target of 1287.3696.",
+      "bear_case": "Technical indicators show a moderate week52_position_pct of 49.3 and volume ratio at 0.4128, indicating some investor hesitation. Geopolitical supply chain risks in the Hormuz strait region could disrupt operations.",
       "sources": [
         {
-          "title": "Halal butchery in France faces online Islamophobic attacks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-          "published_ts": 1798321493
-        },
-        {
-          "title": "Peruvians fight on Christmas Day to settle disputes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-          "published_ts": 1798305870
-        },
-        {
-          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-          "published_ts": 1798304129
-        },
-        {
-          "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-          "published_ts": 1798297529
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "published_ts": 1798383962
         },
         {
           "title": "Business is booming in the year-round Christmas town",
@@ -736,16 +715,6 @@
           "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
           "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
           "published_ts": 1798062901
-        },
-        {
-          "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-          "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-          "published_ts": 1798033898
-        },
-        {
-          "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-          "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-          "published_ts": 1798001119
         }
       ],
       "social_posts": [],
@@ -788,14 +757,25 @@
     },
     {
       "signal": "HOLD",
-      "confidence": 55,
-      "rationale": "Solid technical positioning and high range placement are balanced against moderate valuation and a lack of aggressive growth drivers.",
-      "rationale_zh": "穩健的技術面與高區間位置，被適度的估值及缺乏積極成長驅動力所平衡。",
+      "confidence": 50,
+      "rationale": "Solid near-term technical strength is balanced by lack of specific catalyst data and an elevated P/E ratio.",
+      "rationale_zh": "穩健的短期技術強度與缺乏具體催化劑數據及偏高的 P/E 比率相互抵消。",
       "ticker": "IBB",
       "name": "iShares Biotechnology ETF",
-      "bull_case": "IBB shows strong technical health with an RSI of 55.50 and sits high in its 52-week range at 88.8%, reflecting resilient sector momentum.",
-      "bear_case": "The ETF carries a moderate PE ratio of 25.92 with limited near-term breakout catalysts relative to high-growth tech sectors.",
-      "sources": [],
+      "bull_case": "IBB shows strong technical strength with an RSI of 55.5038 and a robust week52_position_pct of 88.8, trading near the top of its range. The biotech sector is gaining defensive appeal amid rising geopolitical tensions.",
+      "bear_case": "The ETF carries a relatively high pe_ratio of 25.915 with limited fundamental visibility at the aggregate fund level. Macro uncertainty and potential regulatory pressures weigh on sentiment.",
+      "sources": [
+        {
+          "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+          "published_ts": 1798399239
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published_ts": 1798360391
+        }
+      ],
       "social_posts": [],
       "technical_data": {
         "rsi": 55.503783939840254,
@@ -808,7 +788,7 @@
       "fundamentals_data": {
         "pe_ratio": 25.91501,
         "forward_pe": null,
-        "price_to_book": 1.373608,
+        "price_to_book": null,
         "revenue_growth": null,
         "profit_margin": null,
         "debt_to_equity": null,
@@ -817,7 +797,7 @@
         "fifty_two_week_low": 159.68,
         "fifty_two_week_high": 229.9,
         "trailing_eps": null,
-        "book_value": 161.64,
+        "book_value": null,
         "peg_ratio": null,
         "short_name": "iShares Biotechnology ETF",
         "recommendation_key": null,
@@ -830,20 +810,14 @@
     },
     {
       "signal": "BUY",
-      "confidence": 80,
-      "rationale": "The extraordinary triple-digit revenue growth and 222.5% upside potential outweigh concerns over negative forward earnings.",
-      "rationale_zh": "驚人的三位數營收成長與222.5%的潛在漲幅，勝過了對負前瞻盈餘的疑慮。",
+      "confidence": 75,
+      "rationale": "Triple-digit implied upside and explosive revenue growth outweigh near-term negative forward earnings.",
+      "rationale_zh": "三位數的潛在漲幅與爆炸性的營收成長大於近期的負預期盈餘。",
       "ticker": "ONDS",
       "name": "Ondas Inc",
-      "bull_case": "Ondas delivers explosive revenue growth of 1558.6% and a massive target upside of 222.5% to the mean price of 16.68, backed by a healthy profit margin of 33.93%.",
-      "bear_case": "The forward PE is negative at -33.35 and trailing EPS sits at -0.14, highlighting that profitability remains unproven on a forward basis.",
-      "sources": [
-        {
-          "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-          "published_ts": 1798299965
-        }
-      ],
+      "bull_case": "Ondas delivers blistering revenue_growth of 15.586 and a strong profit_margin of 0.3393, signaling explosive business expansion. Analysts project a massive upside_pct of 222.5 with a target mean price of 16.675.",
+      "bear_case": "The company reports a negative forward_pe of -33.3548 and negative trailing_eps of -0.14, indicating ongoing earnings instability. Debt-to-equity of 2.649 requires continuous monitoring.",
+      "sources": [],
       "social_posts": [],
       "technical_data": {
         "rsi": 59.189287912389794,
@@ -879,13 +853,13 @@
     },
     {
       "signal": "SELL",
-      "confidence": 85,
-      "rationale": "The bear case wins firmly due to an astronomical trailing PE of 2163.67 and negative projected upside.",
-      "rationale_zh": "由於高達2163.67的天價PE以及負的預期漲幅，空方論點堅定勝出。",
+      "confidence": 95,
+      "rationale": "A staggering PE ratio above 2100 and negative upside to consensus targets make this an unambiguous sell.",
+      "rationale_zh": "高達 2100 以上的驚人 PE 比率以及對目標價的負成長空間，使其成為明確的賣出標的。",
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings, Inc.",
-      "bull_case": "CrowdStrike trades at a high 52-week position of 86.4% with positive MACD metrics and solid revenue growth of 28.3%.",
-      "bear_case": "Valuation is extremely prohibitive with a trailing PE of 2163.67, forward PE of 156.44, and a negative upside of -0.7% against the target price.",
+      "bull_case": "CrowdStrike benefits from robust institutional buying with an RSI of 58.7747 and a week52_position_pct of 86.4. Revenue growth remains healthy at 0.283 with strong consensus backing from 50 analysts.",
+      "bear_case": "Valuation is completely detached from reality with a pe_ratio of 2163.6667, forward_pe of 156.4379, and an upside_pct of -0.7. Price-to-book sits at an extreme 45.2571.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -926,13 +900,13 @@
     },
     {
       "signal": "HOLD",
-      "confidence": 55,
-      "rationale": "Attractive forward valuation and upside potential are counterbalanced by a high trailing PE and a very expensive PEG ratio.",
-      "rationale_zh": "具吸引力的前瞻估值與潛在漲幅，被偏高的歷史PE與昂貴的PEG比率所平衡。",
+      "confidence": 60,
+      "rationale": "Attractive forward valuation and upside are offset by low profit margins and an unfavorable PEG ratio.",
+      "rationale_zh": "具吸引力的預期估值與上漲空間，被低利潤率與不利的 PEG 比率所抵銷。",
       "ticker": "NOK",
       "name": "Nokia Corporation Sponsored",
-      "bull_case": "Nokia offers a compelling upside of 68.0% to the target mean price of 13.91, paired with positive revenue growth of 9.7% and an attractive forward PE of 17.23.",
-      "bear_case": "The stock trades at a high trailing PE of 51.75 and a demanding PEG ratio of 12.01, with a low volume ratio of 0.31.",
+      "bull_case": "Nokia offers an attractive forward_pe of 17.2274 and a solid upside_pct of 68.0 toward the target mean price of 13.9083. Revenue growth is positive at 0.097 with a stable debt-to-equity ratio of 15.815.",
+      "bear_case": "Trailing PE is high at 48.7059 and profit margin remains thin at 0.0375. The peg_ratio of 12.01 indicates expensive pricing relative to its earnings growth rate.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -944,7 +918,7 @@
         "volume_ratio": 0.3109397772764378
       },
       "fundamentals_data": {
-        "pe_ratio": 51.75,
+        "pe_ratio": 48.70588,
         "forward_pe": 17.227388,
         "price_to_book": 1.963856,
         "revenue_growth": 0.097,
@@ -954,7 +928,7 @@
         "current_price": 8.28,
         "fifty_two_week_low": 6.06,
         "fifty_two_week_high": 17.45,
-        "trailing_eps": 0.16,
+        "trailing_eps": 0.17,
         "book_value": 4.216195,
         "peg_ratio": 12.01,
         "short_name": "Nokia Corporation Sponsored",
@@ -965,9 +939,9 @@
       "undervaluation_data": {
         "upside_pct": 68.0,
         "week52_position_pct": 19.5,
-        "graham_number": 3.9,
-        "price_vs_graham_pct": 112.5,
-        "relative_pe": 1.85,
+        "graham_number": 4.02,
+        "price_vs_graham_pct": 106.2,
+        "relative_pe": 1.74,
         "sector_pe_avg": 28.0,
         "peg_ratio": 12.01
       }
@@ -975,21 +949,21 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "Stable positioning is neutralized by lackluster momentum indicators.",
-      "rationale_zh": "穩健的部位被疲軟的動能指標所抵消。",
+      "rationale": "Lack of fundamental data and ultra-low trading volume prevent a high-conviction directional stance.",
+      "rationale_zh": "缺乏基本面數據且交易量極低，無法形成高確信度的方向性判斷。",
       "ticker": "CL=F",
       "name": "Crude Oil Feb 27",
-      "bull_case": "Crude oil futures hold a solid technical foundation with an RSI of 45.16 and trading near the middle of its 52-week range at 39.0%, reflecting stable commodity demand.",
-      "bear_case": "The MACD line is negative at -1.58 and the volume ratio near 0.96 points to lack of robust bullish momentum.",
+      "bull_case": "Crude oil futures show a constructive technical setup with a MACD histogram of 0.5011 and an RSI of 44.0856, indicating potential stabilization near support.",
+      "bear_case": "Price sits at a mid-range week52_position_pct of 38.7, well below its 52-week high of 119.48. Volume ratio is extremely thin at 0.0083, signalling lack of major institutional participation.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 45.156452969992046,
-        "macd_line": -1.579778193729311,
-        "macd_signal": -2.163254410217143,
-        "macd_histogram": 0.5834762164878322,
-        "ma50": 88.33380035400391,
-        "volume_ratio": 0.9594140991805045
+        "rsi": 44.08559226488764,
+        "macd_line": -1.5367337099676064,
+        "macd_signal": -2.0378800793035374,
+        "macd_histogram": 0.501146369335931,
+        "ma50": 87.98240036010742,
+        "volume_ratio": 0.008293281982655918
       },
       "fundamentals_data": {
         "pe_ratio": null,
@@ -999,7 +973,7 @@
         "profit_margin": null,
         "debt_to_equity": null,
         "target_mean_price": null,
-        "current_price": 80.63,
+        "current_price": 80.4,
         "fifty_two_week_low": 55.76,
         "fifty_two_week_high": 119.48,
         "trailing_eps": null,
@@ -1011,18 +985,18 @@
         "sector": null
       },
       "undervaluation_data": {
-        "week52_position_pct": 39.0
+        "week52_position_pct": 38.7
       }
     },
     {
       "signal": "BUY",
       "confidence": 80,
-      "rationale": "Strong fundamentals, robust margins, and a 36.2% upside outweigh short-term technical consolidation.",
-      "rationale_zh": "強勁的基本面、穩健的利潤率以及36.2%的潛在漲幅，勝過了短期的技術面盤整。",
+      "rationale": "Strong revenue growth, high profit margins, and a 36% upside to analyst targets outweigh a neutral short-term technical trend.",
+      "rationale_zh": "強勁的營收成長、高利潤率以及對分析師目標價 36% 的上漲空間，大於中性的短期技術趨勢。",
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "bull_case": "Microsoft boasts solid revenue growth of 18.8%, a healthy profit margin of 41.17%, and a reasonable forward PE of 19.28 with an attractive upside of 36.2% to the target price of 635.32.",
-      "bear_case": "The MACD line remains negative at -11.33 and the stock is trading near the middle of its 52-week range at 55.9%, indicating ongoing consolidation.",
+      "bull_case": "Microsoft boasts outstanding fundamentals with a profit_margin of 0.4117, revenue_growth of 0.188, and a compelling forward_pe of 19.2601. Consensus analyst targets imply a robust upside_pct of 36.2 toward 635.3247.",
+      "bear_case": "The MACD line remains negative at -11.3251 and RSI is neutral at 49.7965, pointing to persistent consolidation. Trailing PE is 24.3544 with a peg_ratio of 1.48.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1035,7 +1009,7 @@
       },
       "fundamentals_data": {
         "pe_ratio": 24.354385,
-        "forward_pe": 19.279236,
+        "forward_pe": 19.2601,
         "price_to_book": 7.3657875,
         "revenue_growth": 0.188,
         "profit_margin": 0.41169998,
@@ -1065,19 +1039,13 @@
     {
       "signal": "BUY",
       "confidence": 75,
-      "rationale": "The bull case wins due to strong technical momentum, healthy revenue growth, and a solid 19.3% upside.",
-      "rationale_zh": "由於強勁的技術動能、健康的營收成長以及19.3%的穩健漲幅，多方論點勝出。",
+      "rationale": "Strong bullish technical momentum, solid revenue growth, and an attractive PEG ratio of 0.6 justify a buy recommendation.",
+      "rationale_zh": "強勁的多頭技術動能、穩健的營收成長以及 0.6 的吸引人 PEG 比率，支持了買進建議。",
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
-      "bull_case": "Amazon demonstrates strong momentum with an RSI of 63.70 and positive price action, alongside a robust upside of 19.3% to a mean target of 327.20 and strong revenue growth of 12.1%.",
-      "bear_case": "The trailing PE of 22.17 and forward PE of 25.08 trade slightly above sector norms, with debt-to-equity at 49.68.",
-      "sources": [
-        {
-          "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-          "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-          "published_ts": 1798128719
-        }
-      ],
+      "bull_case": "Amazon delivers strong performance with an RSI of 63.6956, positive MACD histogram of 2.3175, and a week52_position_pct of 85.8. Revenue growth is solid at 0.121 with an attractive peg_ratio of 0.6.",
+      "bear_case": "The stock trades at a forward_pe of 25.0847 with a debt-to-equity ratio of 49.681, reflecting a leveraged capital structure. Upside to the mean target is moderate at 19.3%.",
+      "sources": [],
       "social_posts": [],
       "technical_data": {
         "rsi": 63.69558395102589,
@@ -1119,12 +1087,12 @@
     {
       "signal": "HOLD",
       "confidence": 55,
-      "rationale": "Strong growth and upside potential are balanced by a steep trailing PE and a high PEG ratio.",
-      "rationale_zh": "強勁的成長與潛在漲幅，被高聳的歷史PE與昂貴的PEG比率所平衡。",
+      "rationale": "Strong revenue growth and analyst support are balanced by an expensive trailing PE of 102.8 and an unfavorable PEG ratio.",
+      "rationale_zh": "強勁的營收成長與分析師支持，被高達 102.8 的昂貴 trailing PE 與不利的 PEG 比率所平衡。",
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "bull_case": "AMD exhibits robust revenue growth of 44.7% and a target mean price of 643.33, offering a compelling 33.7% upside.",
-      "bear_case": "Valuation is aggressive with a trailing PE of 102.80 and a very high PEG ratio of 13.59, coupled with a high debt-to-equity ratio.",
+      "bull_case": "AMD showcases strong revenue_growth of 0.447 and a favorable forward_pe of 27.2533, supported by strong buy recommendations from 49 analysts. Target mean price implies an upside_pct of 33.7.",
+      "bear_case": "Trailing PE is exceptionally high at 102.7991 and the peg_ratio reaches 13.59, signaling an expensive valuation relative to near-term earnings. Price-to-book is elevated at 11.5369.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1137,7 +1105,7 @@
       },
       "fundamentals_data": {
         "pe_ratio": 102.79915,
-        "forward_pe": 27.272253,
+        "forward_pe": 27.253344,
         "price_to_book": 11.536894,
         "revenue_growth": 0.447,
         "profit_margin": 0.16769,
@@ -1165,14 +1133,14 @@
       }
     },
     {
-      "signal": "BUY",
-      "confidence": 80,
-      "rationale": "Exceptional revenue growth, strong margins, and a 46.5% upside outweigh book-value valuation concerns.",
-      "rationale_zh": "非凡的營收成長、強勁的利潤率以及46.5%的潛在漲幅，勝過了對帳面價值估值的疑慮。",
+      "signal": "HOLD",
+      "confidence": 60,
+      "rationale": "Strong fundamental growth and high price targets are tempered by regulatory risks and an exceptionally high price-to-book ratio.",
+      "rationale_zh": "強勁的基本面成長與高目標價，受到監管風險與極高的市淨率所壓抑。",
       "ticker": "ASML",
       "name": "ASML Holding N.V. - New York Re",
-      "bull_case": "ASML showcases phenomenal revenue growth of 55.2%, a solid profit margin of 34.13%, an attractive forward PE of 21.00, and a 46.5% upside to the target mean price of 1969.90.",
-      "bear_case": "The price-to-book ratio is exceptionally high at 1154.49 and the stock rests at 30.2% of its 52-week range with a negative MACD line.",
+      "bull_case": "ASML delivers robust revenue_growth of 0.552 and a solid profit_margin of 0.3413, backed by a forward_pe of 20.9871. Consensus target implies a 46.5% upside_pct toward 1969.2628.",
+      "bear_case": "The stock trades at an extreme price_to_book of 1154.4879 and a trailing PE of 33.0842, while facing potential U.S. restrictions and lobbying headwinds in China.",
       "sources": [
         {
           "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -1190,17 +1158,17 @@
         "volume_ratio": 0.41361972309132117
       },
       "fundamentals_data": {
-        "pe_ratio": 33.182133,
-        "forward_pe": 21.003756,
+        "pe_ratio": 33.084156,
+        "forward_pe": 20.987112,
         "price_to_book": 1154.4879,
         "revenue_growth": 0.552,
         "profit_margin": 0.34135,
         "debt_to_equity": 8.897,
-        "target_mean_price": 1969.895,
+        "target_mean_price": 1969.2628,
         "current_price": 1344.54,
         "fifty_two_week_low": 1061.07,
         "fifty_two_week_high": 1999.96,
-        "trailing_eps": 40.52,
+        "trailing_eps": 40.64,
         "book_value": 1.1646203,
         "peg_ratio": 1.54,
         "short_name": "ASML Holding N.V. - New York Re",
@@ -1211,22 +1179,22 @@
       "undervaluation_data": {
         "upside_pct": 46.5,
         "week52_position_pct": 30.2,
-        "graham_number": 32.59,
-        "price_vs_graham_pct": 4026.3,
-        "relative_pe": 1.19,
+        "graham_number": 32.63,
+        "price_vs_graham_pct": 4020.2,
+        "relative_pe": 1.18,
         "sector_pe_avg": 28.0,
         "peg_ratio": 1.54
       }
     },
     {
       "signal": "HOLD",
-      "confidence": 50,
-      "rationale": "Substantial upside potential and revenue growth are completely countered by negative profit margins and ongoing net losses.",
-      "rationale_zh": "可觀的潛在漲幅與營收成長，完全被負的利潤率與持續的淨損所抵銷。",
+      "confidence": 55,
+      "rationale": "High upside potential and revenue growth are offset by ongoing unprofitability and negative profit margins.",
+      "rationale_zh": "高上漲潛力與營收成長被持續的虧損與負利潤率所抵消。",
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "bull_case": "Intel delivers solid revenue growth of 20.9% and an impressive upside potential of 52.1% to the target mean price of 86.81.",
-      "bear_case": "The company suffers from a negative profit margin of -20.09% and negative trailing EPS of -2.36, highlighting severe operational struggles.",
+      "bull_case": "Intel shows recovery potential with revenue_growth of 0.209 and an attractive upside_pct of 52.1 toward the target mean price of 86.8095. Technical MACD histogram is positive at 1.1127.",
+      "bear_case": "The company suffers from a negative profit_margin of -0.2009 and a high forward_pe of 31.8114, accompanied by a trailing EPS of -2.36. Week52 position is weak at 19.9%.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1263,23 +1231,18 @@
     },
     {
       "signal": "BUY",
-      "confidence": 80,
-      "rationale": "The bull case wins clearly due to strong revenue growth, high profitability, and powerful bullish technical momentum.",
-      "rationale_zh": "由於強勁的營收成長、高獲利能力以及強大的多頭技術動能，多方論點清晰勝出。",
+      "confidence": 75,
+      "rationale": "Outstanding profit margins, strong technical momentum, and a reasonable forward PE outweigh the near-term valuation run-up.",
+      "rationale_zh": "傑出的利潤率、強勁的技術動能以及合理的 forward PE，大於近期的估值漲幅。",
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
-      "bull_case": "Meta Platforms shows robust fundamentals with 26.1% revenue growth, a 31.15% profit margin, and strong technical momentum backed by an RSI of 68.75 and a positive MACD histogram of 8.96.",
-      "bear_case": "The stock trades high at 83.5% of its 52-week range and features a forward PE of 20.72 with a PEG ratio of 1.58.",
+      "bull_case": "Meta demonstrates stellar financial health with a profit_margin of 0.3115, revenue_growth of 0.261, and a reasonable forward_pe of 20.724. RSI is strong at 68.7511 with a positive MACD histogram of 8.9591.",
+      "bear_case": "The stock trades near its 52-week high at 83.5% position, leaving limited near-term upside_pct of 14.1. Debt-to-equity stands at an elevated 42.161.",
       "sources": [
         {
           "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
           "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
           "published_ts": 1798130644
-        },
-        {
-          "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-          "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-          "published_ts": 1798027201
         }
       ],
       "social_posts": [],
@@ -1293,7 +1256,7 @@
       },
       "fundamentals_data": {
         "pe_ratio": 25.14125,
-        "forward_pe": 20.72362,
+        "forward_pe": 20.723978,
         "price_to_book": 6.914805,
         "revenue_growth": 0.261,
         "profit_margin": 0.31145,
@@ -1323,21 +1286,21 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "Oversold positioning is offset by negative trend lines and cautious sentiment.",
-      "rationale_zh": "超賣的部位被負面的趨勢線與保守的情緒所抵銷。",
+      "rationale": "Positive short-term MACD momentum is offset by a weak position relative to its yearly high.",
+      "rationale_zh": "正向的短期 MACD 動能被相對於年度高點偏弱的位置所抵消。",
       "ticker": "ETH-USD",
       "name": "Ethereum USD",
-      "bull_case": "Ethereum shows a positive MACD histogram of 31.17 and sits at 15.3% of its 52-week range, indicating an oversold recovery opportunity.",
-      "bear_case": "The MACD line is negative at -21.53, and general crypto market sentiment remains subdued.",
+      "bull_case": "Ethereum displays a supportive RSI of 51.5753 and a strong positive MACD histogram of 29.0241, signaling technical stabilization.",
+      "bear_case": "Week52 position is weak at 15.1%, remaining far below its 52-week high of 3397.8977 due to broader crypto market consolidation.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
-        "rsi": 52.09154338349387,
-        "macd_line": -21.53099464281945,
-        "macd_signal": -52.70122615337097,
-        "macd_histogram": 31.170231510551517,
-        "ma50": 1649.5148486328126,
-        "volume_ratio": 0.5864753425587272
+        "rsi": 51.57534902733625,
+        "macd_line": -16.379767741190335,
+        "macd_signal": -45.403865044214456,
+        "macd_histogram": 29.02409730302412,
+        "ma50": 1636.249755859375,
+        "volume_ratio": 0.6334004352999103
       },
       "fundamentals_data": {
         "pe_ratio": null,
@@ -1347,7 +1310,7 @@
         "profit_margin": null,
         "debt_to_equity": null,
         "target_mean_price": null,
-        "current_price": 1575.49,
+        "current_price": 1570.47,
         "fifty_two_week_low": 1245.5219,
         "fifty_two_week_high": 3397.8977,
         "trailing_eps": null,
@@ -1359,18 +1322,18 @@
         "sector": null
       },
       "undervaluation_data": {
-        "week52_position_pct": 15.3
+        "week52_position_pct": 15.1
       }
     },
     {
       "signal": "BUY",
-      "confidence": 80,
-      "rationale": "The bull case wins decisively due to a massive 106.9% upside potential, strong growth, and an attractive forward PE of 17.25.",
-      "rationale_zh": "由於高達106.9%的潛在漲幅、強勁成長以及17.25吸引人的前瞻PE，多方論點決定性勝出。",
+      "confidence": 75,
+      "rationale": "A massive 106% implied upside, solid revenue growth, and a low forward PE of 17.25 outweigh severe short-term technical downtrends.",
+      "rationale_zh": "高達 106% 的潛在上漲空間、穩健的營收成長以及 17.25 的低 forward PE，大於嚴重的短期技術下跌趨勢。",
       "ticker": "2308.TW",
       "name": "DELTA ELECTRONIC",
-      "bull_case": "Delta Electronics offers an incredible target upside of 106.9% to 2141.86, backed by a strong forward PE of 17.25, 31.1% revenue growth, and a positive MACD histogram of 13.82.",
-      "bear_case": "The stock sits at a low 52-week position of 9.9% with a negative MACD line of -50.36, reflecting weak relative performance.",
+      "bull_case": "Delta Electronics delivers impressive revenue_growth of 0.311 and an attractive forward_pe of 17.247, supported by a massive upside_pct of 106.9 toward a target of 2141.8572.",
+      "bear_case": "The stock languishes at a week52_position_pct of 9.9 with a negative MACD line of -50.3629, reflecting persistent technical weakness and heavy selling pressure.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1382,7 +1345,7 @@
         "volume_ratio": 0.6125289272351188
       },
       "fundamentals_data": {
-        "pe_ratio": 33.34407,
+        "pe_ratio": 31.137182,
         "forward_pe": 17.247046,
         "price_to_book": 8.449049,
         "revenue_growth": 0.311,
@@ -1392,7 +1355,7 @@
         "current_price": 1035.0,
         "fifty_two_week_low": 864.0,
         "fifty_two_week_high": 2585.0,
-        "trailing_eps": 31.04,
+        "trailing_eps": 33.24,
         "book_value": 122.499,
         "peg_ratio": 1.23,
         "short_name": "DELTA ELECTRONIC",
@@ -1403,23 +1366,44 @@
       "undervaluation_data": {
         "upside_pct": 106.9,
         "week52_position_pct": 9.9,
-        "graham_number": 292.49,
-        "price_vs_graham_pct": 253.9,
-        "relative_pe": 1.19,
+        "graham_number": 302.68,
+        "price_vs_graham_pct": 241.9,
+        "relative_pe": 1.11,
         "sector_pe_avg": 28.0,
         "peg_ratio": 1.23
       }
     },
     {
       "signal": "HOLD",
-      "confidence": 55,
-      "rationale": "Strong upside potential and revenue growth are weighed down by a very expensive trailing PE and an extreme PEG ratio.",
-      "rationale_zh": "強勁的潛在漲幅與營收成長，受到昂貴的歷史PE與極端PEG比率的牽制。",
+      "confidence": 60,
+      "rationale": "Strong forward earnings and high analyst targets are moderated by an elevated trailing PE and an unfavorable PEG ratio.",
+      "rationale_zh": "強勁的預期盈餘與高分析師目標價，被偏高的 trailing PE 與不利的 PEG 比率所調節。",
       "ticker": "2454.TW",
       "name": "MEDIATEK INC",
-      "bull_case": "MediaTek features solid revenue growth of 18.3%, a healthy profit margin of 16.03%, and a high target mean price of 6126.12 representing a 74.3% upside.",
-      "bear_case": "The trailing PE is elevated at 56.51 and the PEG ratio is extremely high at 108.13, alongside a negative MACD line.",
-      "sources": [],
+      "bull_case": "MediaTek benefits from robust positioning in high-end IC design and emerging PQC trends, backed by strong revenue_growth of 0.183 and an attractive forward_pe of 22.7265. Upside_pct is strong at 74.3 toward 6126.115.",
+      "bear_case": "Trailing PE is elevated at 56.5113 and the peg_ratio reaches an extreme 108.13, signaling highly priced growth expectations. Week52 position is neutral at 52.1%.",
+      "sources": [
+        {
+          "title": "CES 展下月6日登場 聚焦五大技術 點亮鴻海、上銀等台廠",
+          "url": "https://money.udn.com/money/story/5612/9965249",
+          "published_ts": 1798397023
+        },
+        {
+          "title": "資安議題升溫 後量子密碼成為新顯學 高價 IC 設計五虎強攻 PQC",
+          "url": "https://money.udn.com/money/story/5612/9965240",
+          "published_ts": 1798396154
+        },
+        {
+          "title": "隱藏版 PQC 概念股！義隆、威盛、新唐早已默默布局",
+          "url": "https://money.udn.com/money/story/5612/9965267",
+          "published_ts": 1798395910
+        },
+        {
+          "title": "高價 IC 設計搶攻 PQC 商機 信驊、瑞昱、聯發科、達發、群聯各自出招",
+          "url": "https://money.udn.com/money/story/5612/9965332",
+          "published_ts": 1798388448
+        }
+      ],
       "social_posts": [],
       "technical_data": {
         "rsi": 44.71558363460942,
@@ -1431,7 +1415,7 @@
       },
       "fundamentals_data": {
         "pe_ratio": 56.511253,
-        "forward_pe": 22.726023,
+        "forward_pe": 22.726526,
         "price_to_book": 12.062085,
         "revenue_growth": 0.183,
         "profit_margin": 0.16025999,
@@ -1461,12 +1445,12 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "Stable yield technicals are offset by the broader macroeconomic headwinds of higher interest rates.",
-      "rationale_zh": "穩健的殖利率技術面被高利率的宏觀經濟逆風所抵銷。",
+      "rationale": "Stable technical indicators are balanced by the macro pressure of elevated benchmark bond yields.",
+      "rationale_zh": "穩定的技術指標被高基準債券收益率的宏觀壓力所平衡。",
       "ticker": "^TNX",
       "name": "10-Year Bond",
-      "bull_case": "The 10-year Treasury yield maintains a stable RSI of 55.83 and a positive MACD histogram of 0.013, trading at 5.03.",
-      "bear_case": "Yields remain near high levels, which can continue to exert valuation pressure on high-multiple growth equities.",
+      "bull_case": "The 10-Year Treasury yield demonstrates stable technical footing with an RSI of 55.8271 and a positive MACD histogram, holding near 5.028.",
+      "bear_case": "High sovereign debt yields continue to create a restrictive borrowing environment for broader capital markets and equities.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1501,12 +1485,12 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "Massive revenue growth and triple-digit upside are completely counterbalanced by severe operating losses and negative forward earnings.",
-      "rationale_zh": "龐大的營收成長與三位數的潛在漲幅，完全被嚴重的營運虧損與負前瞻盈餘所抵銷。",
+      "rationale": "Massive top-line growth and staggering analyst upside are counterbalanced by heavy operating losses and negative forward earnings.",
+      "rationale_zh": "龐大的營收成長與驚人的分析師目標漲幅，被沉重的營運虧損與負的預期盈餘所抵銷。",
       "ticker": "QUBT",
       "name": "Quantum Computing Inc.",
-      "bull_case": "Quantum Computing features high revenue growth of 237.4% and an impressive target upside of 200.8% pointing to a price target of 16.67.",
-      "bear_case": "The forward PE is negative at -18.07, and a net profit margin of -171.62% highlights intense cash burn.",
+      "bull_case": "Quantum Computing achieves outstanding revenue_growth of 23.74 and features an enormous upside_pct of 200.8 toward its target mean price of 16.6667. Strong speculative momentum surrounds its cutting-edge technology.",
+      "bear_case": "The firm operates with a severe negative profit_margin of -1.7162 and a negative forward_pe of -18.065, reflecting deep unprofitability. Book value per share of 6.962 provides little near-term valuation comfort.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1542,14 +1526,14 @@
       }
     },
     {
-      "signal": "BUY",
-      "confidence": 75,
-      "rationale": "The bull case wins because a forward PE of 16.30 and 49.9% revenue growth provide a compelling entry despite debt.",
-      "rationale_zh": "多方勝出是因為1.630的前瞻PE與49.9%的營收成長，在扣除債務考量後仍具吸引力。",
+      "signal": "HOLD",
+      "confidence": 60,
+      "rationale": "Balanced fundamentals with solid forward earnings and growth are moderated by elevated debt and a high trailing PE.",
+      "rationale_zh": "具備穩健的預期盈餘與成長等平衡基本面，但被偏高的負債與偏高的 trailing PE 所修飾。",
       "ticker": "COHR",
       "name": "Coherent Corp.",
-      "bull_case": "Coherent displays strong growth with revenue expanding by 49.9%, an attractive forward PE of 16.30, and a 43.3% upside to the target mean price of 368.96.",
-      "bear_case": "The stock carries a high debt-to-equity ratio of 37.28 and a demanding PEG ratio of 3.74, alongside a moderately high trailing PE of 53.29.",
+      "bull_case": "Coherent displays solid revenue_growth of 0.499 and an attractive forward_pe of 16.3034, backed by a strong buy recommendation from 26 analysts. Upside_pct stands at a healthy 43.3 toward the 368.9601 target.",
+      "bear_case": "Trailing PE is elevated at 53.2919 with a high debt-to-equity ratio of 37.276. The peg_ratio of 3.74 suggests the stock is fully valued relative to near-term growth.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1591,13 +1575,13 @@
     },
     {
       "signal": "HOLD",
-      "confidence": 50,
-      "rationale": "Strong upside potential and revenue growth are weighed down by elevated debt levels and a high trailing PE.",
-      "rationale_zh": "強勁的潛在漲幅與營收成長，受到偏高的負債水準與高PE的牽制。",
+      "confidence": 55,
+      "rationale": "Solid fundamental growth and high analyst targets are counterweighted by a rich valuation and weak technical price action.",
+      "rationale_zh": "穩健的基本面成長與高分析師目標價，被昂貴的估值與疲弱的技術線型所抗衡。",
       "ticker": "GLW",
       "name": "Corning Incorporated",
-      "bull_case": "Corning posts positive revenue growth of 18.4% and significant upside potential of 58.7% to its target mean price of 169.94.",
-      "bear_case": "The trailing PE is elevated at 43.54 with a debt-to-equity ratio of 64.19 and a high PEG ratio of 2.21.",
+      "bull_case": "Corning demonstrates steady revenue_growth of 0.184 and a profitable margin of 0.1213, with a target mean price offering 58.7% upside. Institutional sentiment is supported by broad technological demand.",
+      "bear_case": "The stock trades at a relatively high pe_ratio of 43.3644 and forward_pe of 23.5372, alongside an elevated debt-to-equity ratio of 64.187. The week52_position_pct is depressed at 12.3, showing weak technical accumulation.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1609,8 +1593,8 @@
         "volume_ratio": 0.32622685362404463
       },
       "fundamentals_data": {
-        "pe_ratio": 43.54065,
-        "forward_pe": 23.534452,
+        "pe_ratio": 43.364372,
+        "forward_pe": 23.537193,
         "price_to_book": 7.098549,
         "revenue_growth": 0.184,
         "profit_margin": 0.12134,
@@ -1619,7 +1603,7 @@
         "current_price": 107.11,
         "fifty_two_week_low": 83.95,
         "fifty_two_week_high": 271.78,
-        "trailing_eps": 2.46,
+        "trailing_eps": 2.47,
         "book_value": 15.089,
         "peg_ratio": 2.21,
         "short_name": "Corning Incorporated",
@@ -1630,22 +1614,22 @@
       "undervaluation_data": {
         "upside_pct": 58.7,
         "week52_position_pct": 12.3,
-        "graham_number": 28.9,
-        "price_vs_graham_pct": 270.6,
-        "relative_pe": 1.56,
+        "graham_number": 28.96,
+        "price_vs_graham_pct": 269.9,
+        "relative_pe": 1.55,
         "sector_pe_avg": 28.0,
         "peg_ratio": 2.21
       }
     },
     {
       "signal": "BUY",
-      "confidence": 85,
-      "rationale": "The bull case wins comfortably due to world-class profit margins, explosive growth, and an appealing forward PE of 14.14.",
-      "rationale_zh": "憑藉世界級的利潤率、爆發性成長以及14.14吸引人的前瞻PE，多方論點舒適勝出。",
+      "confidence": 80,
+      "rationale": "An outstanding forward PE of 14.14, 51% profit margins, and 61% upside make TSMC a compelling buy despite short-term consolidation.",
+      "rationale_zh": "出色的 14.14 forward PE、51% 的利潤率以及 61% 的上漲空間，儘管面臨短期盤整，台積電仍是極具吸引力的買進標的。",
       "ticker": "2330.TW",
       "name": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-      "bull_case": "TSMC boasts exceptional operating metrics with a 51.12% profit margin, 50.9% revenue growth, an attractive forward PE of 14.14, and a 61.4% upside to a target price of 3422.71.",
-      "bear_case": "The MACD line is negative at -34.52 and the stock trades at 56.5% of its 52-week range, reflecting short-term consolidation.",
+      "bull_case": "TSMC displays phenomenal fundamentals with revenue_growth of 0.509, a profit_margin of 0.5112, and an attractive forward_pe of 14.1372. Upside_pct is robust at 61.4 toward a target of 3422.7144.",
+      "bear_case": "Price-to-book is high at 7.8562 and the stock sits at a week52_position_pct of 56.5 with a negative MACD line of -34.5193, reflecting ongoing consolidation.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1687,13 +1671,13 @@
     },
     {
       "signal": "HOLD",
-      "confidence": 50,
-      "rationale": "Stable index valuation is balanced against lackluster momentum and volume.",
-      "rationale_zh": "穩定的指數估值被乏善可陳的動能與成交量所平衡。",
+      "confidence": 55,
+      "rationale": "Stable index valuation and broad diversification are balanced by neutral short-term technical momentum.",
+      "rationale_zh": "穩定的指數估值與廣泛的分散性，被中性的短期技術動能所平衡。",
       "ticker": "0050.TW",
       "name": "YUANTA SECURITIES INV TRUST CO ",
-      "bull_case": "0050 ETF provides broad market exposure with a stable PE ratio of 23.34 and trading at 47.4% of its 52-week range.",
-      "bear_case": "The MACD line is negative at -2.46 and the volume ratio of 0.48 indicates quiet trading activity.",
+      "bull_case": "Yuanta 0050 provides broad exposure to top Taiwanese equities with a stable pe_ratio of 23.3378 and an RSI of 44.9585, showing steady accumulation near the midpoint.",
+      "bear_case": "Week52 position sits at 47.4% with a minor negative MACD line of -2.4611, reflecting lack of aggressive upward momentum in the broader market.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1729,13 +1713,13 @@
     },
     {
       "signal": "BUY",
-      "confidence": 75,
-      "rationale": "The bull case wins on triple-digit revenue growth and an inexpensive forward valuation despite negative book value.",
-      "rationale_zh": "儘管帳面價值為負，多方仍憑藉三位數的營收成長與便宜的前瞻估值勝出。",
+      "confidence": 70,
+      "rationale": "Exceptional revenue growth exceeding 100% and a low forward PE of 10.58 outweigh balance sheet book value anomalies.",
+      "rationale_zh": "超過 100% 的優異營收成長與 10.58 的低 forward PE，大於資產負債表淨值異常的問題。",
       "ticker": "DELL",
       "name": "Dell Technologies Inc.",
-      "bull_case": "Dell Technologies delivers massive revenue growth of 103.4% and an attractive forward PE of 10.58, accompanied by a 28.4% upside to the target price of 474.65.",
-      "bear_case": "The trailing PE is 15.59 and the book value is negative at -0.72 due to heavy historical leverage.",
+      "bull_case": "Dell achieves phenomenal revenue_growth of 1.034 and an attractive forward_pe of 10.5843, supported by a strong trailing EPS of 24.02. Upside_pct is healthy at 28.4 toward 474.6538.",
+      "bear_case": "The price-to-book ratio is distorted and negative at -511.3555 due to negative book value per share (-0.723), posing structural balance sheet concerns.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1747,7 +1731,7 @@
         "volume_ratio": 0.3909822974631407
       },
       "fundamentals_data": {
-        "pe_ratio": 15.586425,
+        "pe_ratio": 15.391756,
         "forward_pe": 10.5842905,
         "price_to_book": -511.35547,
         "revenue_growth": 1.034,
@@ -1757,7 +1741,7 @@
         "current_price": 369.71,
         "fifty_two_week_low": 110.22,
         "fifty_two_week_high": 595.51,
-        "trailing_eps": 23.72,
+        "trailing_eps": 24.02,
         "book_value": -0.723,
         "peg_ratio": 0.58,
         "short_name": "Dell Technologies Inc.",
@@ -1768,7 +1752,7 @@
       "undervaluation_data": {
         "upside_pct": 28.4,
         "week52_position_pct": 53.5,
-        "relative_pe": 0.56,
+        "relative_pe": 0.55,
         "sector_pe_avg": 28.0,
         "peg_ratio": 0.58
       }
@@ -1776,12 +1760,12 @@
     {
       "signal": "BUY",
       "confidence": 75,
-      "rationale": "The bull case wins because an extreme 186.3% upside and low PEG ratio outweigh weak near-term technical positioning.",
-      "rationale_zh": "由於極高的186.3%潛幅與低PEG比率勝過了疲弱的短期技術面，多方勝出。",
+      "rationale": "An extraordinary 186% implied upside, solid revenue growth, and a low PEG ratio of 0.17 justify a speculative buy despite weak technicals.",
+      "rationale_zh": "高達 186% 的潛在漲幅、穩健的營收成長以及 0.17 的低 PEG 比率，儘管技術面較弱仍支援投機性買進。",
       "ticker": "INOD",
       "name": "Innodata Inc.",
-      "bull_case": "Innodata features strong revenue growth of 52.9%, a low PEG ratio of 0.17, and a massive target upside of 186.3% pointing to 90.75.",
-      "bear_case": "The stock sits near its 52-week low at a position of 4.0% with a negative MACD line of -1.56, showing weak price action.",
+      "bull_case": "Innodata presents massive upside_pct of 186.3 toward a target of 90.75, backed by strong revenue_growth of 0.529 and a low peg_ratio of 0.17. Forward PE is attractive at 16.8408.",
+      "bear_case": "The stock languishes at a week52_position_pct of 4.0 with a negative MACD line of -1.5561, reflecting deep downward technical pressure and loss of investor confidence.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1824,12 +1808,12 @@
     {
       "signal": "HOLD",
       "confidence": 55,
-      "rationale": "Strong revenue growth and upside potential are counterbalanced by an extreme forward valuation and ongoing losses.",
-      "rationale_zh": "強勁的營收成長與潛在漲幅，被極高的前瞻估值與持續虧損所平衡。",
+      "rationale": "Strong revenue growth and analyst targets are counterbalanced by an extreme forward PE and ongoing net losses.",
+      "rationale_zh": "強勁的營收成長與分析師目標價，被極端的 forward PE 與持續的淨損所平衡。",
       "ticker": "RKLB",
       "name": "Rocket Lab Corporation",
-      "bull_case": "Rocket Lab displays strong revenue growth of 72.7% and a solid target mean price of 89.77, offering a 59.1% upside.",
-      "bear_case": "The forward PE is exceptionally high at 788.49 and profit margins are negative at -25.73%, reflecting a cash-burning growth model.",
+      "bull_case": "Rocket Lab exhibits strong revenue_growth of 0.727 and robust analyst sentiment with 22 recommendations pointing to an upside_pct of 59.1 toward 89.7727.",
+      "bear_case": "The company trades at an extreme forward_pe of 788.4884 and a negative profit_margin of -0.2573, reflecting steep unprofitability. Week52 position is weak at 13.2%.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
@@ -1867,12 +1851,12 @@
     {
       "signal": "HOLD",
       "confidence": 50,
-      "rationale": "Massive revenue growth and upside are offset by high leverage and unproven profitability.",
-      "rationale_zh": "龐大的營收成長與漲幅空間，被高財務槓桿與未證實的獲利能力所抵銷。",
+      "rationale": "Triple-digit revenue growth and high analyst upside are offset by high leverage and a negative forward PE.",
+      "rationale_zh": "三位數的營收成長與高的分析師目標漲幅，被高財務槓桿與負的 forward PE 所抵消。",
       "ticker": "ASTS",
       "name": "AST SpaceMobile, Inc.",
-      "bull_case": "AST SpaceMobile posts explosive revenue growth of 187.1% and a substantial target upside of 91.6% to a mean price of 53.32.",
-      "bear_case": "The company has a very high debt-to-equity ratio of 190.45, a negative forward PE of -18.34, and a trailing EPS of -2.12.",
+      "bull_case": "AST SpaceMobile delivers explosive revenue_growth of 1.871 and offers a substantial upside_pct of 91.6 toward the target mean price of 53.3231.",
+      "bear_case": "The firm reports a negative forward_pe of -18.3408, zero profit margin, and an extremely high debt-to-equity ratio of 190.454. Week52 position is severely depressed at 5.4%.",
       "sources": [],
       "social_posts": [],
       "technical_data": {
