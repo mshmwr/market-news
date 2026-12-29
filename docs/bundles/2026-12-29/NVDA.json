@@ -1,0 +1,65 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "description": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+        "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798478205
+      },
+      {
+        "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "description": "Nvidia could be the surprise 'contrarian' pick of 2027",
+        "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798477161
+      },
+      {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "category": "宏觀",
+        "published_ts": 1798429078
+      }
+    ],
+    "ticker": "NVDA"
+  },
+  "technical": {
+    "rsi": 47.45727575012395,
+    "macd_line": -6.6532607510173705,
+    "macd_signal": -10.183724293986987,
+    "macd_histogram": 3.530463542969617,
+    "ma50": 165.51585586547853,
+    "volume_ratio": 0.5386093204468739,
+    "ticker": "NVDA"
+  },
+  "fundamentals": {
+    "pe_ratio": 15.236305,
+    "forward_pe": 8.524317,
+    "price_to_book": 12.800036,
+    "revenue_growth": 1.032,
+    "profit_margin": 0.62535,
+    "debt_to_equity": 14.517,
+    "target_mean_price": 233.3939,
+    "current_price": 141.85,
+    "fifty_two_week_low": 118.25,
+    "fifty_two_week_high": 243.37,
+    "trailing_eps": 9.31,
+    "book_value": 11.082,
+    "peg_ratio": 0.16,
+    "short_name": "NVIDIA Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 59,
+    "sector": "Technology",
+    "ticker": "NVDA"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "NVDA",
+    "available": false
+  }
+}
