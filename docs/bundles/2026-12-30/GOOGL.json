@@ -1,0 +1,49 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+        "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798578526
+      }
+    ],
+    "ticker": "GOOGL"
+  },
+  "technical": {
+    "rsi": 53.72554255153665,
+    "macd_line": -0.6325325469559289,
+    "macd_signal": -2.9585793176353055,
+    "macd_histogram": 2.3260467706793766,
+    "ma50": null,
+    "volume_ratio": 0.7167126334839192,
+    "ticker": "GOOGL"
+  },
+  "fundamentals": {
+    "pe_ratio": 14.911227,
+    "forward_pe": 18.462614,
+    "price_to_book": 5.322857,
+    "revenue_growth": 0.247,
+    "profit_margin": 0.50031,
+    "debt_to_equity": 22.187,
+    "target_mean_price": 393.4432,
+    "current_price": 285.55,
+    "fifty_two_week_low": 259.0,
+    "fifty_two_week_high": 408.61,
+    "trailing_eps": 19.15,
+    "book_value": 53.646,
+    "peg_ratio": 0.51,
+    "short_name": "Alphabet Inc.",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 56,
+    "sector": "Communication Services",
+    "ticker": "GOOGL"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "GOOGL",
+    "available": false
+  }
+}

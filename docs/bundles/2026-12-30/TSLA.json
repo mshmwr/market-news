@@ -1,0 +1,49 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+        "description": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+        "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+        "source": "Al Jazeera",
+        "category": "宏觀",
+        "published_ts": 1798570107
+      }
+    ],
+    "ticker": "TSLA"
+  },
+  "technical": {
+    "rsi": 51.53737951409542,
+    "macd_line": 1.469153384056142,
+    "macd_signal": -0.26722642581193484,
+    "macd_histogram": 1.7363798098680767,
+    "ma50": null,
+    "volume_ratio": 0.4863533272648355,
+    "ticker": "TSLA"
+  },
+  "fundamentals": {
+    "pe_ratio": 422.24173,
+    "forward_pe": 177.86336,
+    "price_to_book": 17.010801,
+    "revenue_growth": -0.002,
+    "profit_margin": 0.031070001,
+    "debt_to_equity": 18.295,
+    "target_mean_price": 407.37326,
+    "current_price": 384.24,
+    "fifty_two_week_low": 297.38,
+    "fifty_two_week_high": 463.12,
+    "trailing_eps": 0.91,
+    "book_value": 22.588,
+    "peg_ratio": 38.03,
+    "short_name": "Tesla, Inc.",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 43,
+    "sector": "Consumer Cyclical",
+    "ticker": "TSLA"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "TSLA",
+    "available": false
+  }
+}

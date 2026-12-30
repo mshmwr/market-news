@@ -1,0 +1,40 @@
+{
+  "news": {
+    "articles": [],
+    "ticker": "MSFT"
+  },
+  "technical": {
+    "rsi": 48.45457891809054,
+    "macd_line": -9.781961174702815,
+    "macd_signal": -13.627113535552862,
+    "macd_histogram": 3.8451523608500473,
+    "ma50": null,
+    "volume_ratio": 0.4576937802088246,
+    "ticker": "MSFT"
+  },
+  "fundamentals": {
+    "pe_ratio": 24.104383,
+    "forward_pe": 19.062391,
+    "price_to_book": 7.290177,
+    "revenue_growth": 0.188,
+    "profit_margin": 0.41169998,
+    "debt_to_equity": 28.465,
+    "target_mean_price": 635.32465,
+    "current_price": 461.84,
+    "fifty_two_week_low": 349.2,
+    "fifty_two_week_high": 559.15,
+    "trailing_eps": 19.16,
+    "book_value": 63.351,
+    "peg_ratio": 1.47,
+    "short_name": "Microsoft Corporation",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 54,
+    "sector": "Technology",
+    "ticker": "MSFT"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "MSFT",
+    "available": false
+  }
+}
