@@ -1,0 +1,40 @@
+{
+  "news": {
+    "articles": [],
+    "ticker": "AAPL"
+  },
+  "technical": {
+    "rsi": 46.84357351403424,
+    "macd_line": -1.3242503246839306,
+    "macd_signal": -1.9036261826341379,
+    "macd_histogram": 0.5793758579502073,
+    "ma50": 345.5742834472656,
+    "volume_ratio": 0.6765450951693749,
+    "ticker": "AAPL"
+  },
+  "fundamentals": {
+    "pe_ratio": 37.85969,
+    "forward_pe": 32.155674,
+    "price_to_book": 44.07883,
+    "revenue_growth": 0.117,
+    "profit_margin": 0.27604,
+    "debt_to_equity": 84.286,
+    "target_mean_price": 350.33212,
+    "current_price": 339.98,
+    "fifty_two_week_low": 243.42,
+    "fifty_two_week_high": 360.83,
+    "trailing_eps": 8.98,
+    "book_value": 7.713,
+    "peg_ratio": 3.88,
+    "short_name": "Apple Inc.",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 38,
+    "sector": "Technology",
+    "ticker": "AAPL"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "AAPL",
+    "available": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Google says the Gemini hack was material. It hasn’t said why",
+        "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+        "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798655055
+      },
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "category": "宏觀",
+        "published_ts": 1798627655
+      },
+      {
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+        "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798578526
+      }
+    ],
+    "ticker": "GOOGL"
+  },
+  "technical": {
+    "rsi": 47.36086779496577,
+    "macd_line": -0.6887857484076676,
+    "macd_signal": -2.485141505113867,
+    "macd_histogram": 1.7963557567061996,
+    "ma50": 288.9497387695312,
+    "volume_ratio": 0.6861667637676571,
+    "ticker": "GOOGL"
+  },
+  "fundamentals": {
+    "pe_ratio": 14.728459,
+    "forward_pe": 18.236317,
+    "price_to_book": 5.2576146,
+    "revenue_growth": 0.247,
+    "profit_margin": 0.50031,
+    "debt_to_equity": 22.187,
+    "target_mean_price": 393.43787,
+    "current_price": 282.05,
+    "fifty_two_week_low": 259.0,
+    "fifty_two_week_high": 408.61,
+    "trailing_eps": 19.15,
+    "book_value": 53.646,
+    "peg_ratio": 0.5,
+    "short_name": "Alphabet Inc.",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 56,
+    "sector": "Communication Services",
+    "ticker": "GOOGL"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "GOOGL",
+    "available": false
+  }
+}

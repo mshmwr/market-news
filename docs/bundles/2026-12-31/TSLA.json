@@ -1,0 +1,40 @@
+{
+  "news": {
+    "articles": [],
+    "ticker": "TSLA"
+  },
+  "technical": {
+    "rsi": 52.35230914209486,
+    "macd_line": 1.5422222862015929,
+    "macd_signal": 0.07900371157314401,
+    "macd_histogram": 1.4632185746284487,
+    "ma50": 384.41639831542966,
+    "volume_ratio": 0.6237458212704157,
+    "ticker": "TSLA"
+  },
+  "fundamentals": {
+    "pe_ratio": 425.86813,
+    "forward_pe": 179.39091,
+    "price_to_book": 17.156898,
+    "revenue_growth": -0.002,
+    "profit_margin": 0.031070001,
+    "debt_to_equity": 18.295,
+    "target_mean_price": 407.37326,
+    "current_price": 387.54,
+    "fifty_two_week_low": 297.38,
+    "fifty_two_week_high": 458.34,
+    "trailing_eps": 0.91,
+    "book_value": 22.588,
+    "peg_ratio": 37.88,
+    "short_name": "Tesla, Inc.",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 43,
+    "sector": "Consumer Cyclical",
+    "ticker": "TSLA"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "TSLA",
+    "available": false
+  }
+}
