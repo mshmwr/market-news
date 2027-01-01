@@ -1,0 +1,49 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Google says the Gemini hack was material. It hasn’t said why",
+        "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+        "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798655055
+      }
+    ],
+    "ticker": "GOOGL"
+  },
+  "technical": {
+    "rsi": 47.36059719687478,
+    "macd_line": -0.689003975539606,
+    "macd_signal": -2.1261707328703174,
+    "macd_histogram": 1.4371667573307114,
+    "ma50": null,
+    "volume_ratio": 0.6927510350425122,
+    "ticker": "GOOGL"
+  },
+  "fundamentals": {
+    "pe_ratio": 14.686685,
+    "forward_pe": 18.184593,
+    "price_to_book": 5.242702,
+    "revenue_growth": 0.247,
+    "profit_margin": 0.50031,
+    "debt_to_equity": 22.187,
+    "target_mean_price": 393.43787,
+    "current_price": 281.25,
+    "fifty_two_week_low": 259.0,
+    "fifty_two_week_high": 408.61,
+    "trailing_eps": 19.15,
+    "book_value": 53.646,
+    "peg_ratio": 0.49,
+    "short_name": "Alphabet Inc.",
+    "recommendation_key": "strong_buy",
+    "number_of_analyst_opinions": 56,
+    "sector": "Communication Services",
+    "ticker": "GOOGL"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "GOOGL",
+    "available": false
+  }
+}

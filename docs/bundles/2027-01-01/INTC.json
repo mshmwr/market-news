@@ -1,0 +1,65 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "category": "宏觀",
+        "published_ts": 1798753587
+      },
+      {
+        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "description": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+        "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798751893
+      },
+      {
+        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "description": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+        "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798740395
+      }
+    ],
+    "ticker": "INTC"
+  },
+  "technical": {
+    "rsi": 45.72768704761133,
+    "macd_line": -1.540633573341509,
+    "macd_signal": -2.2339075424725814,
+    "macd_histogram": 0.6932739691310723,
+    "ma50": null,
+    "volume_ratio": 0.6774226578763665,
+    "ticker": "INTC"
+  },
+  "fundamentals": {
+    "pe_ratio": null,
+    "forward_pe": 30.94743,
+    "price_to_book": 2.5655005,
+    "revenue_growth": 0.209,
+    "profit_margin": -0.20089,
+    "debt_to_equity": 38.108,
+    "target_mean_price": 86.80952,
+    "current_price": 55.52,
+    "fifty_two_week_low": 37.76,
+    "fifty_two_week_high": 142.35,
+    "trailing_eps": -2.35,
+    "book_value": 21.641,
+    "peg_ratio": null,
+    "short_name": "Intel Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 42,
+    "sector": "Technology",
+    "ticker": "INTC"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "INTC",
+    "available": false
+  }
+}
