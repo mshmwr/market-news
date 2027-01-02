@@ -1,0 +1,57 @@
+{
+  "news": {
+    "articles": [
+      {
+        "title": "Cuba relying on China to develop drones, US intel assessment claims",
+        "description": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
+        "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+        "source": "Al Jazeera",
+        "category": "宏觀",
+        "published_ts": 1798825333
+      },
+      {
+        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "description": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+        "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+        "source": "CNBC",
+        "category": "美股",
+        "published_ts": 1798740395
+      }
+    ],
+    "ticker": "INTC"
+  },
+  "technical": {
+    "rsi": 44.008223744652156,
+    "macd_line": -1.5528195149149226,
+    "macd_signal": -2.2363447307872644,
+    "macd_histogram": 0.6835252158723417,
+    "ma50": 62.06939987182617,
+    "volume_ratio": 0.6796567922765258,
+    "ticker": "INTC"
+  },
+  "fundamentals": {
+    "pe_ratio": null,
+    "forward_pe": 30.94743,
+    "price_to_book": 2.5655005,
+    "revenue_growth": 0.209,
+    "profit_margin": -0.20089,
+    "debt_to_equity": 38.108,
+    "target_mean_price": 87.21951,
+    "current_price": 55.52,
+    "fifty_two_week_low": 37.76,
+    "fifty_two_week_high": 142.35,
+    "trailing_eps": -2.35,
+    "book_value": 21.641,
+    "peg_ratio": null,
+    "short_name": "Intel Corporation",
+    "recommendation_key": "buy",
+    "number_of_analyst_opinions": 41,
+    "sector": "Technology",
+    "ticker": "INTC"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "INTC",
+    "available": false
+  }
+}

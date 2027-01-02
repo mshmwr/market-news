@@ -1,0 +1,40 @@
+{
+  "news": {
+    "articles": [],
+    "ticker": "SPY"
+  },
+  "technical": {
+    "rsi": 48.21977811336726,
+    "macd_line": 0.5043572648211239,
+    "macd_signal": -2.1754466934786256,
+    "macd_histogram": 2.6798039582997495,
+    "ma50": 733.7931298828125,
+    "volume_ratio": 1.2414528072629551,
+    "ticker": "SPY"
+  },
+  "fundamentals": {
+    "pe_ratio": 21.94522,
+    "forward_pe": null,
+    "price_to_book": 1.685406,
+    "revenue_growth": null,
+    "profit_margin": null,
+    "debt_to_equity": null,
+    "target_mean_price": null,
+    "current_price": 723.41,
+    "fifty_two_week_low": 629.28,
+    "fifty_two_week_high": 781.62,
+    "trailing_eps": null,
+    "book_value": 429.22,
+    "peg_ratio": null,
+    "short_name": "State Street SPDR S&P 500 ETF T",
+    "recommendation_key": null,
+    "number_of_analyst_opinions": null,
+    "sector": null,
+    "ticker": "SPY"
+  },
+  "social": {
+    "posts": [],
+    "ticker": "SPY",
+    "available": false
+  }
+}
